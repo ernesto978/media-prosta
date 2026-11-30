@@ -1,6 +1,6 @@
 {
- "nota": "Fila Info Imobiliária. estado: pronto|agendado|falhou. Peças de 10 a 29/11/2026 agendadas no Planable (sem aprovar). Peças de 30/11 a 13/12/2026 prontas (por agendar).",
- "ultimo_dia_agendado_ate": "2026-11-29",
+ "nota": "Peças de 10/11 a 30/11 agendadas no Planable (sem aprovar). 30/11 a 13/12: ver estado por entrada; 30/11 ficam stories por agendar. Bloqueio a 30/11: Planable \"Storage is full\" - libertar espaço na biblioteca de media do Planable antes de retomar.",
+ "ultimo_dia_agendado_ate": "2026-11-30",
  "pecas": [
   {
    "data": "2026-11-10",
@@ -2859,10 +2859,10 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "falhou",
+   "estado": "agendado",
    "stories_estado": "por agendar",
    "titulo_youtube": "Comissão da imobiliária: quanto custa vender com 5%?",
-   "nota": "jsDelivr 403 (create e update_post) a 23/11; rascunho sem media no Planable (grupo A9xoaXnrnpKgbbJyr, ids ED3cx9JCriWfKWW4m, zSb4SkhxSwqFucnmn, k6pQAyhfx5LbFxqia, ckT7Je5jMpSK9gx7o); nao agendado",
+   "nota": "agendado a 30/11 via update_post nos 4 rascunhos de 23/11 (media anexada); titulo YouTube nao reposto no post YT",
    "planable_ids": [
     "ED3cx9JCriWfKWW4m",
     "zSb4SkhxSwqFucnmn",
@@ -2918,8 +2918,13 @@
      "scheduledAt_utc": "2026-11-30T13:03:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "sjiSLXyfkRYqmxFDj",
+    "rmM6x5G3v5sskCe6e"
+   ],
+   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel"
   },
   {
    "data": "2026-11-30",
@@ -2942,9 +2947,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Meio ponto na Euribor: quanto muda a prestação?"
+   "titulo_youtube": "Meio ponto na Euribor: quanto muda a prestação?",
+   "planable_ids": [
+    "XJ8zjZSfscQgLm8i8",
+    "KnRSPJNvJmPHRRJ8k",
+    "w59vQ29mpvNufMAps",
+    "qPw6Kc5THKK3wuwLt"
+   ]
   },
   {
    "data": "2026-11-30",
@@ -2966,8 +2977,12 @@
      "scheduledAt_utc": "2026-11-30T17:00:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "7pkBBQyRqFBpD9wHd",
+    "iJqewGJjQPPnNjucE"
+   ]
   },
   {
    "data": "2026-11-30",
@@ -2990,9 +3005,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Sala pequena: como ganhar espaço sem obras"
+   "titulo_youtube": "Sala pequena: como ganhar espaço sem obras",
+   "planable_ids": [
+    "STM74qt5Xk2XKczeQ",
+    "E2BmSQHxAJzexs9HY",
+    "Bd69iKFouBjCLfwto",
+    "ikuqym5x2gwvZYPCh"
+   ]
   },
   {
    "data": "2026-12-01",
@@ -3015,9 +3036,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Imposto do Selo do arrendamento: quanto é?"
+   "titulo_youtube": "Imposto do Selo do arrendamento: quanto é?",
+   "planable_ids": [
+    "3SxbQZKQfyjqnRsvA",
+    "Hc8CqtcKKRr6yHGym",
+    "6XhvsPTokWrYPogZX",
+    "uWoajk6dMA6yEPBKs"
+   ]
   },
   {
    "data": "2026-12-01",
@@ -3040,9 +3067,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Como definir o preço de venda da tua casa em 3 passos"
+   "titulo_youtube": "Como definir o preço de venda da tua casa em 3 passos",
+   "planable_ids": [
+    "fPAMLBi6NXcmqSKRf",
+    "g5XQwdCm3fJ6eH5ae",
+    "tTnx5omhkb5xeHdyZ",
+    "gCxF4Ndtgzvg2uaSN"
+   ]
   },
   {
    "data": "2026-12-01",
@@ -3092,8 +3125,12 @@
      "scheduledAt_utc": "2026-12-01T16:33:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "Z4f9zuzpGzdoYTQvM",
+    "6dWZgcfvRkNRTHHib"
+   ]
   },
   {
    "data": "2026-12-01",
@@ -3115,8 +3152,13 @@
      "scheduledAt_utc": "2026-12-01T17:30:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "T2nw8xu3eJGoTATuj",
+    "qXgfCKndXfd6gShy4"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-01",
@@ -3139,9 +3181,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "CPCV: o que confirmar antes de assinar"
+   "titulo_youtube": "CPCV: o que confirmar antes de assinar",
+   "planable_ids": [
+    "qSWNry9p3DNWSjYE3",
+    "mJpPpnKxwCoZ8tjqf",
+    "mgE6FmcAsTaMA8FHB",
+    "nKgH72xw7tmzQF3fm"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-02",
@@ -3166,7 +3215,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Mais-valias: só metade entra no IRS?"
+   "titulo_youtube": "Mais-valias: só metade entra no IRS?",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-02",
@@ -3217,7 +3267,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-02",
@@ -3242,7 +3293,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Senhorio não comunicou o contrato de arrendamento? O que fazer"
+   "titulo_youtube": "Senhorio não comunicou o contrato de arrendamento? O que fazer",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-02",
@@ -3265,7 +3317,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-02",
@@ -3290,7 +3343,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Erro comum: deixar passar a data de denúncia do contrato de mediação"
+   "titulo_youtube": "Erro comum: deixar passar a data de denúncia do contrato de mediação",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-03",
@@ -3313,9 +3367,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Comparar casas: porque o preço por m² conta"
+   "titulo_youtube": "Comparar casas: porque o preço por m² conta",
+   "planable_ids": [
+    "MN5pjJjstgQSun25K",
+    "m3tCxCsro2cy3CeJY",
+    "zJXco53HTeKpXC5Nj",
+    "jbdRqdKwbmRFtiTMt"
+   ]
   },
   {
    "data": "2026-12-03",
@@ -3338,9 +3398,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "IMI: quem paga, quanto e quando"
+   "titulo_youtube": "IMI: quem paga, quanto e quando",
+   "planable_ids": [
+    "4XRDisqQbRAy3geQm",
+    "sPFK6aM9cNpkva8ka",
+    "LBQpMAjH5cBqrscMQ",
+    "nfLvXHtZGrTytwGL7"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-03",
@@ -3390,8 +3457,13 @@
      "scheduledAt_utc": "2026-12-03T16:48:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "wsc5e7LcyF8XnYowB",
+    "7yFsFyAfZQ7pD7g9j"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-03",
@@ -3413,8 +3485,13 @@
      "scheduledAt_utc": "2026-12-03T17:45:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "CY8hs7nifRbmMvdes",
+    "rLdXA3HqeqvyqWyRD"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-03",
@@ -3437,9 +3514,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "O teu agente imobiliário: 5 sinais de alerta"
+   "titulo_youtube": "O teu agente imobiliário: 5 sinais de alerta",
+   "planable_ids": [
+    "u7RB8eGyMzNEGhXWF",
+    "MepArrKFWNwGbTN7p",
+    "CrZJpQdBowydxLitg",
+    "kMApgifAvYZq3n5KJ"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-04",
@@ -3462,9 +3546,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "A renda sobe: o que comunicar às Finanças?"
+   "titulo_youtube": "A renda sobe: o que comunicar às Finanças?",
+   "planable_ids": [
+    "yAx6aFnAPgD7C6c9k",
+    "LXsixJ8pE69jt4Zfn",
+    "Sd4ybbGZzfdXxnYZy",
+    "eLLWAHy3BFnkeYu3Z"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-04",
@@ -3514,8 +3605,13 @@
      "scheduledAt_utc": "2026-12-04T12:33:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "xKc42dhtEpsighfxD",
+    "jwYW2qE2izREmk8iE"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-04",
@@ -3538,9 +3634,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Mais-valias: que despesas podes deduzir na venda?"
+   "titulo_youtube": "Mais-valias: que despesas podes deduzir na venda?",
+   "planable_ids": [
+    "XyZG3Artp56s5naxQ",
+    "gWMAEY58wRudm4gBS",
+    "ENmxNePT8sfQtzYBy",
+    "igjDSQyfd8yjsQfRQ"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-04",
@@ -3562,8 +3665,13 @@
      "scheduledAt_utc": "2026-12-04T17:15:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "wHqCLtMei9n57mSiZ",
+    "MQcjei5XWubCHdKXu"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-04",
@@ -3586,9 +3694,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Casa pronta a vender: o que ter reunido"
+   "titulo_youtube": "Casa pronta a vender: o que ter reunido",
+   "planable_ids": [
+    "XubWdpLPCYA5DNgmQ",
+    "bBSmEmYr4d3bFzwbT",
+    "Kai6xSKHp3AFC9oco",
+    "LpHqaYqvsZeMqHsdP"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-05",
@@ -3611,9 +3726,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Quando é devida a comissão da imobiliária?"
+   "titulo_youtube": "Quando é devida a comissão da imobiliária?",
+   "planable_ids": [
+    "T8X2Gjz2tPw5YE7Hf",
+    "tbx6qnMpqsymevwFc",
+    "rQg48wTrFNd22vTMr",
+    "s24yM6tb5groBZwHM"
+   ]
   },
   {
    "data": "2026-12-05",
@@ -3636,9 +3757,15 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "agendado",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Vendeste uma casa herdada? Como contam as mais-valias"
+   "titulo_youtube": "Vendeste uma casa herdada? Como contam as mais-valias",
+   "planable_ids": [
+    "QvT3xdEno748LPBDR",
+    "DyQt7GA5YrajPJDPr",
+    "opHPLd2Tae4dZxwqR",
+    "ptsmEZxNgBGQk5fe3"
+   ]
   },
   {
    "data": "2026-12-05",
@@ -3688,8 +3815,13 @@
      "scheduledAt_utc": "2026-12-05T17:03:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "Ljxt86yDsqYR9LkTe",
+    "vaxrfvCHGpQxgyvK9"
+   ],
+   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel"
   },
   {
    "data": "2026-12-05",
@@ -3711,8 +3843,12 @@
      "scheduledAt_utc": "2026-12-05T16:50:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "q9b7CBT5uPKmv2QAR",
+    "YzhHg73ikQv2pYjtS"
+   ]
   },
   {
    "data": "2026-12-05",
@@ -3735,9 +3871,16 @@
      "nota": "reutiliza o mp4 (info/m/)"
     }
    ],
-   "estado": "pronto",
+   "estado": "falhou",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Euribor a 3, 6 ou 12 meses: qual conta no teu crédito?"
+   "titulo_youtube": "Euribor a 3, 6 ou 12 meses: qual conta no teu crédito?",
+   "planable_ids": [
+    "yCynYdSp5MTvuDyj4",
+    "gicRT4BqtTRR3hpZK",
+    "ZLg7iKdKADydzMDqp",
+    "ScQNujPKfCAvR55YA"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-06",
@@ -3762,7 +3905,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "IMI ou IMT: qual é qual?"
+   "titulo_youtube": "IMI ou IMT: qual é qual?",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-06",
@@ -3813,7 +3957,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-06",
@@ -3838,7 +3983,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Casas de investidores com benefícios fiscais: venda condicionada"
+   "titulo_youtube": "Casas de investidores com benefícios fiscais: venda condicionada",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-06",
@@ -3861,7 +4007,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-06",
@@ -3886,7 +4033,8 @@
    ],
    "estado": "pronto",
    "stories_estado": "por agendar",
-   "titulo_youtube": "Preço da casa: os dois erros opostos"
+   "titulo_youtube": "Preço da casa: os dois erros opostos",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-07",
@@ -3910,8 +4058,14 @@
     }
    ],
    "titulo_youtube": "Posso transferir o crédito habitação para outro banco?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "rqPxgCmkcCjc9yQ9j",
+    "Wx5FMu7xPDikAMboo",
+    "YZD3gFsR2eAhZ2dbw",
+    "Nys8iD4H74pPQaMPH"
+   ]
   },
   {
    "data": "2026-12-07",
@@ -3935,8 +4089,14 @@
     }
    ],
    "titulo_youtube": "Caução e rendas antecipadas: quanto pagas à entrada?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "oi8XW95tpFevuLmwq",
+    "f7frHNskZWK3gf8zk",
+    "JgyjbryMdChfigvNE",
+    "8v67ABc7hu3CYgaFt"
+   ]
   },
   {
    "data": "2026-12-07",
@@ -3960,8 +4120,15 @@
     }
    ],
    "titulo_youtube": "Bolor e vidros embaciados? Começa por aqui",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "vpNJaci9JpwPZWnKr",
+    "p6sNCdL3cRMCTqMuW",
+    "7Zysv29mXKZh8dqGC",
+    "etvtqtytoAabDi4rp"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-07",
@@ -4011,8 +4178,13 @@
      "scheduledAt_utc": "2026-12-07T12:33:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "9Gn4AvbvM8nThDPqW",
+    "2dYvw5gwSsZSFQgLa"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-07",
@@ -4034,8 +4206,13 @@
      "scheduledAt_utc": "2026-12-07T17:15:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "MHmyCocMDa6ThrJE4",
+    "Cog5oLjbbbdQ8PCkE"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-08",
@@ -4060,7 +4237,8 @@
    ],
    "titulo_youtube": "IRS das rendas: quando a taxa é de 10%?",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-08",
@@ -4085,7 +4263,8 @@
    ],
    "titulo_youtube": "O banco pode obrigar-me a ter seguro de vida no crédito?",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-08",
@@ -4110,7 +4289,8 @@
    ],
    "titulo_youtube": "Posso desistir da compra depois de pagar o sinal?",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-08",
@@ -4161,7 +4341,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-08",
@@ -4184,7 +4365,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-09",
@@ -4208,8 +4390,14 @@
     }
    ],
    "titulo_youtube": "Seguro da casa: o capital abaixo do custo de reconstrução",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "b5HwNrCJLngqwtm8T",
+    "NMv9wDQx7AiBe4nMc",
+    "udn5hBJDpmh8CcQy8",
+    "59NyKEy4eE5bfBQc7"
+   ]
   },
   {
    "data": "2026-12-09",
@@ -4233,8 +4421,14 @@
     }
    ],
    "titulo_youtube": "Obras no apartamento: o que não pede autorização do condomínio",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "KT2arbddJiH6zArS3",
+    "LqxrBBdBL5mRY5jJ4",
+    "KKExQ6MMsMRH3ZAhc",
+    "iXDzykPMKc2hD8Yy5"
+   ]
   },
   {
    "data": "2026-12-09",
@@ -4258,8 +4452,15 @@
     }
    ],
    "titulo_youtube": "Transferir o crédito habitação: quanto custa a comissão?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "eyymwh3DTYm6cG3DG",
+    "3g9NXRnpP28i6kk3m",
+    "g9QnNak4nj9LbmsTz",
+    "PMcBAYfZCr235vGwJ"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-09",
@@ -4309,8 +4510,13 @@
      "scheduledAt_utc": "2026-12-09T13:18:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "NB5NqBqEovshrshXW",
+    "QYrLKZXMPwrL3P8ME"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-09",
@@ -4332,8 +4538,13 @@
      "scheduledAt_utc": "2026-12-09T16:45:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "SLtPpC7MEcaEcNhG5",
+    "a46uEHkwKEHZ7WTkX"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-10",
@@ -4357,8 +4568,15 @@
     }
    ],
    "titulo_youtube": "Seguro de vida do crédito: dentro ou fora do banco?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "kFywxQuiaWNPiEeYW",
+    "hxnWXpgJjjnCPwN2b",
+    "M5JDmAqynAsCZQvpM",
+    "7r46EffT5sYgn64pq"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-10",
@@ -4382,8 +4600,15 @@
     }
    ],
    "titulo_youtube": "Caução do arrendamento: o que pode o senhorio reter?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "F78DXWFemfHwXkcmm",
+    "75PYMeqn3kJGjFf75",
+    "sjKD8J3BL7fpowJxB",
+    "2daRw9ttH4hw2k6Qr"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-10",
@@ -4407,8 +4632,15 @@
     }
    ],
    "titulo_youtube": "Erro comum: limpar o bolor e achar que o problema acabou",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "pvLnxBQEtezhuiBfz",
+    "4bNqmuqzeXsuZPiYD",
+    "rea4pK35C2anaDWZP",
+    "b8kxovpn8mTxwfzLy"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-10",
@@ -4458,8 +4690,13 @@
      "scheduledAt_utc": "2026-12-10T12:48:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "YQw6PRyL2Z6daiZDE",
+    "ZsQqgasoX3eZv2fYQ"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-10",
@@ -4481,8 +4718,13 @@
      "scheduledAt_utc": "2026-12-10T17:00:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "EazCYLNXYyEi5PZF2",
+    "M4ZeaST7J6xKQzmoL"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-11",
@@ -4506,8 +4748,14 @@
     }
    ],
    "titulo_youtube": "Rendas no IRS: que despesas podes abater?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "h54ifj8ECvAb85byu",
+    "PuGzm5Z84vhhn73Yi",
+    "cEFAnmYdziPdTJuQH",
+    "GLHsWkpHcaBprPcPf"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -4531,8 +4779,14 @@
     }
    ],
    "titulo_youtube": "Transferir o crédito: em quantos meses compensa?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "agYofs7dR2gxra2CF",
+    "iXLR6xd4wbTQPYamQ",
+    "6PHrTsBwBrTfyWhvi",
+    "mh9vWmWxHvvehreGn"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -4556,8 +4810,14 @@
     }
    ],
    "titulo_youtube": "Marquise: como se contam os dois terços na assembleia?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "EJg3mDyYKzmoZGfWG",
+    "a77PQLSQhqnTzGrY6",
+    "cX7QodNQBpuEcu3ce",
+    "2if2cQZrTJhykYzP5"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -4607,8 +4867,13 @@
      "scheduledAt_utc": "2026-12-11T16:48:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "uWGStza7ixg8wfhku",
+    "dXZasq6vRrBYnH6Qn"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-11",
@@ -4630,8 +4895,13 @@
      "scheduledAt_utc": "2026-12-11T17:30:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "aRHTvX68SEGhCwcqb",
+    "D2rxxtDzGKaAgfwsd"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-12",
@@ -4656,7 +4926,8 @@
    ],
    "titulo_youtube": "Seguro multirriscos da casa: o que cobre?",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-12",
@@ -4681,7 +4952,8 @@
    ],
    "titulo_youtube": "IRS das rendas: quanto muda a taxa no imposto?",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-12",
@@ -4706,7 +4978,8 @@
    ],
    "titulo_youtube": "Caução, renda antecipada e fiança: as diferenças",
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-12",
@@ -4757,7 +5030,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-12",
@@ -4780,7 +5054,8 @@
     }
    ],
    "estado": "pronto",
-   "stories_estado": "por agendar"
+   "stories_estado": "por agendar",
+   "nota": "nao tentado: Planable Storage is full"
   },
   {
    "data": "2026-12-13",
@@ -4804,8 +5079,14 @@
     }
    ],
    "titulo_youtube": "Seguro do crédito habitação: direito ao esquecimento",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "X9vqk45qtRsLsGMZa",
+    "HmTgS3L3cqbTNcT82",
+    "Cfze7PFJmTNCmfoTh",
+    "orNSspiZaJkwj5KuK"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -4829,8 +5110,14 @@
     }
    ],
    "titulo_youtube": "CPCV: quando o contrato-promessa nem chega a valer",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "YG7Ck642fgBYKnoQF",
+    "enahENi2iPBqYq5nn",
+    "f3aPxBHjaANzehose",
+    "dNT8Zr3eiBjXrWhBh"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -4854,8 +5141,14 @@
     }
    ],
    "titulo_youtube": "Transferir o crédito já, ou esperar pela lei do OE2027?",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "t85duMd2r7dGZMEJj",
+    "9Bnhf7LGE9GTbn6X8",
+    "s22XbQm5dBBktSPw2",
+    "MhaDvQ3B9tPSAvsLg"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -4905,8 +5198,13 @@
      "scheduledAt_utc": "2026-12-13T13:03:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "saNGp4iTB2RzHFykA",
+    "ncXj4nGTz3F3WSirg"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   },
   {
    "data": "2026-12-13",
@@ -4928,8 +5226,13 @@
      "scheduledAt_utc": "2026-12-13T16:30:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "falhou",
+   "stories_estado": "por agendar",
+   "planable_ids": [
+    "AECkppouCg3BBX6DC",
+    "rb99YN6jeEjZzMMtX"
+   ],
+   "nota": "Planable: Storage is full (availableBytes 0). Rascunho SEM media criado; reaproveitar com update_post (mediaUrls + scheduledAt + publishAtScheduledDate true), nao criar de novo"
   }
  ],
  "nota_stories": "Stories 10-16 Nov agendadas no Planable (FB+IG, nao aprovadas)."
