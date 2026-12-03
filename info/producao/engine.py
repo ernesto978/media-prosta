@@ -8,6 +8,8 @@ FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fontes", "I
 NAVY = (20, 35, 62); AMBER = (218, 142, 0); YEL = (255, 193, 7)
 BLUE = (56, 94, 158); GREY = (113, 128, 150); WHITE = (255, 255, 255)
 LIGHT = (232, 238, 245)
+LGREY = (203, 213, 226)
+_DARK = False   # True nos fundos «foto» e «navy» (texto claro)
 BG = {
     "Conta": (234, 241, 250), "O Que Muda": (255, 246, 224), "Glossário": (231, 245, 238),
     "Pergunta": (241, 237, 251), "Passo a passo": (238, 234, 228), "Guia": (238, 234, 228),
@@ -69,16 +71,16 @@ def render_el(el, sc):
         im = Image.new("RGBA", (CW, S(50)), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
         x = CW / 2 - tot / 2
         for c, w in zip(txt, ws):
-            d.text((x, S(25)), c, font=f, fill=AMBER, anchor="lm"); x += w + sp
+            d.text((x, S(25)), c, font=f, fill=(YEL if _DARK else AMBER), anchor="lm"); x += w + sp
         return im
     if k == "h":   # título
-        return text_block(el[1], "ExtraBold", el[2] if len(el) > 2 else 84, el[3] if len(el) > 3 else NAVY, 1.12)
+        return text_block(el[1], "ExtraBold", el[2] if len(el) > 2 else 84, el[3] if len(el) > 3 else (WHITE if _DARK else NAVY), 1.12)
     if k == "p":
-        return text_block(el[1], "Medium", el[2] if len(el) > 2 else 46, GREY, 1.28)
+        return text_block(el[1], "Medium", el[2] if len(el) > 2 else 46, (LGREY if _DARK else GREY), 1.28)
     if k == "pn":  # parágrafo navy
-        return text_block(el[1], "SemiBold", el[2] if len(el) > 2 else 52, NAVY, 1.22)
+        return text_block(el[1], "SemiBold", el[2] if len(el) > 2 else 52, (WHITE if _DARK else NAVY), 1.22)
     if k == "num":
-        return text_block(el[1], "ExtraBold", el[2] if len(el) > 2 else 150, el[3] if len(el) > 3 else AMBER, 1.05)
+        return text_block(el[1], "ExtraBold", el[2] if len(el) > 2 else 150, el[3] if len(el) > 3 else (YEL if _DARK else AMBER), 1.05)
     if k == "card":  # [titulo], texto
         title, body = el[1], el[2]
         pad = S(36); inner = CW - 2 * pad
@@ -142,6 +144,44 @@ def dur_of(elems):
     n = sum(len(" ".join(str(x) for x in e[1:3] if isinstance(x, str))) for e in elems)
     return max(3.4, min(6.8, 2.0 + 0.045 * n + 0.25 * len(elems)))
 
+
+# ---------- fundos variados (foto, navy, topo, solido) ----------
+# spec["fundo"] = {"modo": "solido|foto|navy|topo", "foto": "foto-08.jpg", "foco": 0.5}  (omitido = solido)
+FOTOS = os.path.join(HERE, "fotos")
+_pc = {}
+def _foto(nome):
+    if nome not in _pc: _pc[nome] = Image.open(os.path.join(FOTOS, nome)).convert("RGB")
+    return _pc[nome]
+def _cover(im, w, h, foco=0.5):
+    r = max(w / im.width, h / im.height)
+    nw, nh = int(im.width * r + 0.5), int(im.height * r + 0.5)
+    im = im.resize((nw, nh), Image.LANCZOS)
+    x = int((nw - w) * foco); y = (nh - h) // 2
+    return im.crop((x, y, x + w, y + h))
+def _modo(fundo): return (fundo or {}).get("modo", "solido")
+def set_tema(fundo):
+    global _DARK; _DARK = _modo(fundo) in ("foto", "navy")
+def fundo_base(series, fundo, w, h, band, dark_alpha=0.76):
+    from PIL import ImageFilter
+    m = _modo(fundo)
+    if m == "navy":
+        return Image.new("RGBA", (w, h), (17, 30, 54, 255))
+    if m == "foto":
+        ph = _cover(_foto(fundo["foto"]), w, h, fundo.get("foco", 0.5)).filter(ImageFilter.GaussianBlur(3))
+        ov = Image.new("RGB", (w, h), (14, 26, 48))
+        return Image.blend(ph, ov, dark_alpha).convert("RGBA")
+    if m == "topo":
+        im = Image.new("RGBA", (w, h), BG[series] + (255,))
+        im.paste(_cover(_foto(fundo["foto"]), w, band, fundo.get("foco", 0.5)), (0, 0))
+        return im
+    return Image.new("RGBA", (w, h), BG[series] + (255,))
+def cola_logo(im, fundo, logo_w, logo_y):
+    lg = logo(logo_w); x = (im.width - lg.width) // 2
+    if _modo(fundo) != "solido":
+        pad = 26; d = ImageDraw.Draw(im)
+        d.rounded_rectangle((x - pad - 14, logo_y - pad, x + lg.width + pad + 14, logo_y + lg.height + pad), radius=34, fill=(255, 255, 255, 255))
+    im.alpha_composite(lg, (x, logo_y))
+
 # ---------- vídeo ----------
 W, H, FPS = 1080, 1920, 30
 def video_scenes(spec):
@@ -163,19 +203,20 @@ def render_el(el, sc):  # noqa: F811  (extensão: botão)
     if el[0] == "btn":
         S = lambda v: int(v * sc)
         im = Image.new("RGBA", (CW, S(150)), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-        d.rounded_rectangle((20, 0, CW - 20, S(150) - 1), radius=S(75), fill=NAVY)
-        d.text((CW / 2, S(75)), el[1], font=font("Bold", S(58)), fill=WHITE, anchor="mm"); return im
+        d.rounded_rectangle((20, 0, CW - 20, S(150) - 1), radius=S(75), fill=(YEL if _DARK else NAVY))
+        d.text((CW / 2, S(75)), el[1], font=font("Bold", S(58)), fill=(NAVY if _DARK else WHITE), anchor="mm"); return im
     return _orig(el, sc)
 
-def base_frame(bg, logo_w=380, logo_y=175):
-    im = Image.new("RGBA", (W, H), bg + (255,))
-    lg = logo(logo_w); im.alpha_composite(lg, ((W - lg.width) // 2, logo_y)); return im
+def base_frame(bg, logo_w=380, logo_y=175, series=None, fundo=None):
+    im = fundo_base(series, fundo, W, H, 430) if series else Image.new("RGBA", (W, H), bg + (255,))
+    cola_logo(im, fundo, logo_w, logo_y); return im
 
 def render_video(spec, out, still=None, audio=None):
+    fundo = spec.get("fundo"); set_tema(fundo)
     bg, scenes = video_scenes(spec)
     total = sum(s["dur"] for s in scenes)
     for s in scenes: s["lay"] = layout(s["elems"], 470, 1400)
-    base = base_frame(bg)
+    base = base_frame(bg, series=spec["series"], fundo=fundo)
     foot = spec["foot"]
     def frame(t):
         acc = 0
@@ -184,8 +225,8 @@ def render_video(spec, out, still=None, audio=None):
             acc += s["dur"]
         lt = t - acc; last = s is scenes[-1]
         f = base.copy(); d = ImageDraw.Draw(f)
-        d.rounded_rectangle((90, 120, 990, 126), radius=3, fill=LIGHT)
-        d.rounded_rectangle((90, 120, 90 + max(6, int(900 * t / total)), 126), radius=3, fill=NAVY)
+        d.rounded_rectangle((90, 120, 990, 126), radius=3, fill=((255, 255, 255, 70) if _DARK else LIGHT))
+        d.rounded_rectangle((90, 120, 90 + max(6, int(900 * t / total)), 126), radius=3, fill=(YEL if _DARK else NAVY))
         out_a = 1.0 if last else 1 - ease((lt - (s["dur"] - 0.25)) / 0.25)
         for i, (im, y) in enumerate(s["lay"]):
             p = ease((lt - (0.15 + 0.38 * i)) / 0.5)
@@ -196,7 +237,7 @@ def render_video(spec, out, still=None, audio=None):
             f.alpha_composite(lay, (100 + (CW - im.width) // 2, y + int((1 - p) * 40)))
         d = ImageDraw.Draw(f)
         ff = font("Medium", 28); fl = wrap(foot, ff, W - 120)
-        for li, ln in enumerate(fl): d.text((W / 2, 1480 + 36 * (li - (len(fl) - 1) / 2)), ln, font=ff, fill=GREY, anchor="mm")
+        for li, ln in enumerate(fl): d.text((W / 2, 1480 + 36 * (li - (len(fl) - 1) / 2)), ln, font=ff, fill=(LGREY if _DARK else GREY), anchor="mm")
         return f.convert("RGB")
     if still is not None:
         frame(still).save(out); return total
@@ -228,10 +269,11 @@ def add_music(video, track, total, vol=0.35, fade=1.5):
 
 # ---------- estático ----------
 SW, SH = 1080, 1350
-def static_slide(series, label, elems, foot, idx=None, n=None, cta=False):
+def static_slide(series, label, elems, foot, idx=None, n=None, cta=False, fundo=None):
+    set_tema(fundo)
     bg = BG[series]
-    im = Image.new("RGBA", (SW, SH), bg + (255,)); d = ImageDraw.Draw(im)
-    lg = logo(300); im.alpha_composite(lg, ((SW - lg.width) // 2, 70))
+    im = fundo_base(series, fundo, SW, SH, 190, 0.68 if (n and idx == 0) else 0.8); d = ImageDraw.Draw(im)
+    cola_logo(im, fundo, 300, 70)
     global _FIXTITLE
     if n and idx and label:
         kk = render_el(("kick", label), 1.2)
@@ -249,13 +291,13 @@ def static_slide(series, label, elems, foot, idx=None, n=None, cta=False):
     if n:
         for i in range(n):
             x = SW / 2 + (i - (n - 1) / 2) * 34
-            d.ellipse((x - 9, 1196 - 9, x + 9, 1196 + 9), fill=NAVY if i == idx else LIGHT)
+            d.ellipse((x - 9, 1196 - 9, x + 9, 1196 + 9), fill=(WHITE if _DARK else NAVY) if i == idx else ((255, 255, 255, 90) if _DARK else LIGHT))
         if idx < n - 1:
-            d.text((SW - 90, 1196), "Desliza →", font=font("Bold", 30), fill=AMBER, anchor="rm")
+            d.text((SW - 90, 1196), "Desliza →", font=font("Bold", 30), fill=(YEL if _DARK else AMBER), anchor="rm")
     ff = font("Medium", 24); fl = wrap(foot, ff, SW - 100)
     if len(fl) > 2: ff = font("Medium", 20); fl = wrap(foot, ff, SW - 100)
-    for li, ln in enumerate(fl): d.text((SW / 2, 1262 + 27 * (li - (len(fl) - 1) / 2)), ln, font=ff, fill=GREY, anchor="mm")
-    d.text((SW / 2, 1306), "infoimobiliaria.com · by OMNI", font=font("Bold", 28), fill=NAVY, anchor="mm")
+    for li, ln in enumerate(fl): d.text((SW / 2, 1262 + 27 * (li - (len(fl) - 1) / 2)), ln, font=ff, fill=(LGREY if _DARK else GREY), anchor="mm")
+    d.text((SW / 2, 1306), "infoimobiliaria.com · by OMNI", font=font("Bold", 28), fill=(WHITE if _DARK else NAVY), anchor="mm")
     return im.convert("RGB")
 
 def render_static(spec, outprefix):
@@ -263,6 +305,6 @@ def render_static(spec, outprefix):
     sl = spec["slides"]; n = len(sl) if spec["kind"] == "carousel" else None
     for i, s in enumerate(sl):
         p = f"{outprefix}-{i + 1}.png" if n else f"{outprefix}.png"
-        static_slide(spec["series"], spec["label"] if i == 0 else spec.get("label2"), s, spec["foot"], i, n).save(p)
+        static_slide(spec["series"], spec["label"] if i == 0 else spec.get("label2"), s, spec["foot"], i, n, fundo=spec.get("fundo")).save(p)
         paths.append(p)
     return paths

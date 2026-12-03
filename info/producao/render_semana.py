@@ -13,6 +13,24 @@ from modelos import walk
 mod, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True)
 D = walk(importlib.import_module(mod).D)
+import json, formatos
+def _ordem(D):
+    """chaves por hora de publicação (lida da fila, se existir); sem fila, ordem das chaves."""
+    h = {}
+    try:
+        for p in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "fila", "fila.json")))["pecas"]:
+            f = p["ficheiros"][0]; m = re.match(r"infoimobiliaria-(\d{8})-(video-(\d)|carrossel-1\.jpg|imagem\.jpg)", f)
+            if m:
+                k = m.group(1) + ("v" + m.group(3) if m.group(3) else "c" if "carrossel" in f else "i"); h[k] = p["scheduledAt_utc"]
+    except Exception: pass
+    return sorted(D, key=lambda k: (h.get(k, "9"), k))
+if not any("fundo" in v for v in D.values()):
+    _ord = _ordem(D); _ult = os.environ.get("FORMATO_ANTERIOR") or None
+    for k, f in formatos.atribui(_ord, D, ultimo=_ult).items(): D[k]["fundo"] = f
+    print("formatos:", " ".join(f"{k}={D[k]['fundo']['modo']}" for k in _ord), flush=True)
+def _pad(spec, im):
+    m = (spec.get("fundo") or {}).get("modo", "solido")
+    return (17, 30, 54) if m in ("foto", "navy") else e.BG[spec["series"]]
 HERE = os.path.dirname(os.path.abspath(__file__))
 M = sorted(os.listdir(os.path.join(HERE, "musica")))
 T = [os.path.join(HERE, "musica", m) for m in M]
@@ -27,7 +45,7 @@ for k, spec in D.items():
     if "kind" in spec:
         pre = os.path.join(out, f"tmp-{k}")
         for i, p in enumerate(e.render_static(spec, pre), 1):
-            im = Image.open(p).convert("RGB"); bg = im.getpixel((5, 5))
+            im = Image.open(p).convert("RGB"); bg = _pad(spec, im)
             base = f"infoimobiliaria-{d}-" + (f"carrossel-{i}" if t == "c" else "imagem")
             im.save(os.path.join(out, base + ".jpg"), quality=84, optimize=True)
             s = Image.new("RGB", (1080, 1920), bg); s.paste(im, (0, (1920 - im.height) // 2))
