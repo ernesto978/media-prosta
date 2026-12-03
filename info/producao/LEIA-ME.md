@@ -37,3 +37,18 @@ Páginas: Facebook 6Ph4fgFpnPJsbWgxQ, Instagram BcGXHC36eR33sDkZa, TikTok CxTdN6
 ## Fila (info/fila/fila.json)
 Uma entrada por peça: data, hora_lisboa, scheduledAt_utc, tipo (video|carrossel|imagem), assunto, fonte, ficheiros (nomes), commit (SHA completo), titulo_youtube (vídeos), legenda, stories (lista de {ficheiros, scheduledAt_utc}), estado (pronto|agendado|falhou) e planable_ids.
 `ultimo_dia_agendado_ate` no topo do ficheiro regista o último dia já tratado.
+
+## Formatos de capa (desde 3/12/2026)
+
+Cada peça usa um de quatro fundos, definidos em spec["fundo"] = {"modo", "foto", "foco"}.
+- solido: cor pastel da série (o look original).
+- foto: fotografia do banco, desfocada e escurecida, com texto claro.
+- navy: azul escuro liso, com texto claro.
+- topo: faixa de fotografia no topo e fundo sólido por baixo.
+
+Banco de fotos: info/producao/fotos/foto-01.jpg a foto-24.jpg (fotos do site).
+Rotação automática: formatos.py (CICLO foto, solido, topo, navy; POOL de fotos por tema).
+Regra: nunca duas peças consecutivas com o mesmo formato, e não repetir foto nas últimas 8.
+O render_semana.py atribui os formatos pela ordem de publicação da fila quando nenhuma spec traz "fundo".
+Para continuar a rotação entre semanas, definir a variável de ambiente FORMATO_ANTERIOR com o modo da última peça já publicada.
+Se o jsDelivr devolver 403 num ficheiro novo, usar raw.githubusercontent.com com o mesmo commit.
