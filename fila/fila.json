@@ -1760,6 +1760,589 @@
    "estado": "pronto",
    "capa": "capa-prevencao-cistoscopia.jpg",
    "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+  },
+  {
+   "data": "2026-12-10",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-10T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "papas de aveia: 4 ingredientes",
+   "fonte_site": "papas-de-aveia-com-banana",
+   "ficheiros": [
+    "img-alimentacao-papas-4-ingredientes.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Papas de aveia: 4 ingredientes, 10 minutos\n4 colheres de sopa de flocos de aveia simples (cerca de 40 g) e 200 ml de leite meio-gordo ou de água.\n1 banana madura em rodelas e 1 pitada de canela.\nCozinhe 4 a 5 minutos, mexendo de vez em quando, até ficar cremoso.\nNão leva açúcar nem mel: a banana madura e a canela dão o sabor doce.\nA receita não trata nem previne doenças da próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #papasdeaveia #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-10",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-10T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "HoLEP: a recuperação semana a semana",
+   "fonte_site": "cirurgia-laser-prostata-holep",
+   "ficheiros": [
+    "car-tratamento-holep-recuperacao-01.jpg",
+    "car-tratamento-holep-recuperacao-02.jpg",
+    "car-tratamento-holep-recuperacao-03.jpg",
+    "car-tratamento-holep-recuperacao-04.jpg",
+    "car-tratamento-holep-recuperacao-05.jpg",
+    "car-tratamento-holep-recuperacao-06.jpg",
+    "car-tratamento-holep-recuperacao-07.jpg",
+    "car-tratamento-holep-recuperacao-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "HoLEP: a recuperação semana a semana\nFaz-se por dentro da uretra, sem cortes na pele.\nFica com sonda de 1 dia até cerca de uma semana.\nA maioria volta ao trabalho em 1 a 2 semanas.\nEvite esforços, peso e desporto durante 4 semanas.\nMuito sangue na urina ou coágulos: fale com o médico.\nFonte: hospitais do NHS (RU). Os pormenores variam de hospital para hospital.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #HoLEP #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-10",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-10T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "ressonância da próstata: como se prepara",
+   "fonte_site": "ressonancia-magnetica-da-prostata-o-que-esperar",
+   "ficheiros": [
+    "vid-prevencao-ressonancia-preparacao.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Ressonância da próstata: como se prepara\nA ressonância não usa radiação e não dói.\nIntestino e bexiga vazios dão imagens mais nítidas.\nDiga à equipa se tem metal no corpo, claustrofobia, alergias ou problemas de rins.\nRetire joias, piercings, relógio e tudo o que tiver nos bolsos.\nSó a biópsia confirma o diagnóstico: a ressonância não dá certezas.\nFonte: NHS e Cancer Research UK (RU). As instruções mudam de hospital para hospital.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #ressonância #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-ressonancia-preparacao.jpg"
+  },
+  {
+   "data": "2026-12-11",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-11T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "afrontamentos na hormonoterapia",
+   "fonte_site": "afrontamentos-hormonoterapia-prostata",
+   "ficheiros": [
+    "img-tratamento-afrontamentos.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Afrontamentos na hormonoterapia: o que ajuda\nCada afrontamento dura de 2 a 30 minutos.\nResultam da descida da testosterona causada pela hormonoterapia.\nMantenha o quarto fresco e use roupa de cama leve.\nPrefira roupa larga de fibras naturais e duches mornos, não quentes.\nFale com a equipa se perturbarem o sono ou a rotina.\nFonte: Cancer Research UK e Prostate Cancer UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #hormonoterapia #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-11T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "rastreio da próstata: o que propõe a APU",
+   "fonte_site": "rastreio-cancro-da-prostata-portugal",
+   "ficheiros": [
+    "car-prevencao-rastreio-apu-01.jpg",
+    "car-prevencao-rastreio-apu-02.jpg",
+    "car-prevencao-rastreio-apu-03.jpg",
+    "car-prevencao-rastreio-apu-04.jpg",
+    "car-prevencao-rastreio-apu-05.jpg",
+    "car-prevencao-rastreio-apu-06.jpg",
+    "car-prevencao-rastreio-apu-07.jpg",
+    "car-prevencao-rastreio-apu-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Rastreio da próstata: o que propõe a APU\nEm Portugal não existe rastreio sistemático do cancro da próstata.\nExiste rastreio oportunista, com decisão partilhada com o médico.\nA Associação Portuguesa de Urologia propõe rastreio sistemático dos 55 aos 70 anos.\nCom história familiar ou mutação BRCA2, começaria 5 anos mais cedo.\nQualquer homem, depois de informado, pode optar por não fazer.\nFonte: Associação Portuguesa de Urologia (APU).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #rastreio #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-11",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-11T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "salada de feijão: 3 truques para pouco sal",
+   "fonte_site": "salada-de-feijao-com-tomate",
+   "ficheiros": [
+    "vid-alimentacao-salada-feijao-pouco-sal.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Salada de feijão: 3 truques para pouco sal\nDá 2 doses e fica pronta em cerca de 10 minutos, sem forno.\nLavar o feijão de conserva ajuda a tirar o líquido, que costuma levar sal.\nMisture feijão, tomate, cebola e pimento; junte ervas, azeite, limão e pimenta.\nAcrescente a pitada de sal só se achar necessário.\nNão é uma receita para a próstata: nenhum alimento sozinho a protege.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #receita #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-salada-feijao-pouco-sal.jpg"
+  },
+  {
+   "data": "2026-12-12",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-12T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "sangue na urina: o que fazer",
+   "fonte_site": "sangue-na-urina-quando-procurar-ajuda",
+   "ficheiros": [
+    "img-prevencao-sangue-urina-o-que-fazer.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Sangue na urina: o que fazer\nO sangue pode dar à urina uma cor rosa-viva, vermelha ou castanho-escura.\nMesmo em pequena quantidade, procure avaliação médica.\nPeça consulta urgente ao médico de família ou ligue para o SNS 24 (808 24 24 24).\nCausas possíveis: infeção urinária, pedras nos rins e aumento da próstata.\nNão espere para ver se passa.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #sangueNaUrina #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-12T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "sopa de grão em 5 passos",
+   "fonte_site": "sopa-de-legumes-com-grao",
+   "ficheiros": [
+    "car-alimentacao-sopa-grao-passos-01.jpg",
+    "car-alimentacao-sopa-grao-passos-02.jpg",
+    "car-alimentacao-sopa-grao-passos-03.jpg",
+    "car-alimentacao-sopa-grao-passos-04.jpg",
+    "car-alimentacao-sopa-grao-passos-05.jpg",
+    "car-alimentacao-sopa-grao-passos-06.jpg",
+    "car-alimentacao-sopa-grao-passos-07.jpg",
+    "car-alimentacao-sopa-grao-passos-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Sopa de grão em 5 passos\nDá 4 doses e fica pronta em cerca de 40 minutos, num só tacho.\nLave o grão de conserva: o líquido costuma levar sal.\nAlourar a cebola no azeite 5 minutos; juntar legumes, louro e água e cozer 20 minutos.\nAdicionar couve e grão e cozinhar mais 10 minutos; triturar só uma parte.\nA sopa não trata nem previne doenças da próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #sopa #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-12",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-12T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "radioterapia: bexiga cheia, intestino vazio",
+   "fonte_site": "radioterapia-cancro-da-prostata-efeitos-secundarios",
+   "ficheiros": [
+    "vid-tratamento-radioterapia-bexiga-cheia.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Radioterapia: bexiga cheia, intestino vazio\nA radioterapia externa faz-se em ambulatório, nos dias úteis, durante 2 a 8 semanas.\nA TAC de planeamento faz-se com a bexiga cheia e o intestino vazio.\nCada visita demora cerca de 15 minutos; a radiação não se sente.\nOs efeitos começam 1 a 2 semanas após o início e melhoram cerca de 2 semanas depois do fim.\nDor ao urinar pode ser sinal de infeção: avise o médico.\nFonte: Cancer Research UK e Prostate Cancer UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #radioterapia #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-radioterapia-bexiga-cheia.jpg"
+  },
+  {
+   "data": "2026-12-13",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-13T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "tomate: o que o estudo não prova",
+   "fonte_site": "tomate-licopeno-prostata-estudo",
+   "ficheiros": [
+    "img-alimentacao-tomate-estudo.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Tomate e próstata: o que o estudo não prova\nEstudo britânico: 1806 homens com cancro da próstata comparados com 12 005 sem cancro.\nQuem comia mais de 10 porções por semana de tomate e derivados tinha risco 18% menor.\nÉ uma associação: não prova que o tomate evite o cancro.\nOs estudos analisaram o cancro, não os sintomas urinários da próstata aumentada.\nNão é preciso comer 10 porções por semana: o número descreve o grupo do estudo.\nFonte: Universidade de Bristol e outras (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #tomate #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-13T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "fita ou esfíncter artificial: o que mostra o estudo",
+   "fonte_site": "esfincter-urinario-artificial-fita-sling-homem",
+   "ficheiros": [
+    "car-tratamento-fita-ou-esfincter-01.jpg",
+    "car-tratamento-fita-ou-esfincter-02.jpg",
+    "car-tratamento-fita-ou-esfincter-03.jpg",
+    "car-tratamento-fita-ou-esfincter-04.jpg",
+    "car-tratamento-fita-ou-esfincter-05.jpg",
+    "car-tratamento-fita-ou-esfincter-06.jpg",
+    "car-tratamento-fita-ou-esfincter-07.jpg",
+    "car-tratamento-fita-ou-esfincter-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Fita ou esfíncter artificial: o que mostra o estudo\nA fita masculina funciona logo depois da operação; o esfíncter só é ativado cerca de seis semanas depois.\nEstudo MASTER: 380 homens, em 28 hospitais.\nMelhoria da continência aos 12 meses: fita 69%, esfíncter 68%.\nNova cirurgia para melhorar a continência: fita 10%, esfíncter 2%.\nA recuperação tende a estabilizar por volta dos 12 meses.\nFonte: BAUS e NIHR Evidence (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #incontinência #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-13",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-13T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "pingar depois de urinar: o que ajuda",
+   "fonte_site": "pingar-depois-de-urinar-homem",
+   "ficheiros": [
+    "vid-prevencao-pingar-depois-urinar.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Pingar depois de urinar: o que ajuda\nCostuma ser urina retida na curva da uretra que sai depois.\nPressão suave por trás do escroto, a deslizar para a frente, repetida duas vezes.\nContrações longas: aperte até 10 segundos, relaxe contando até 4, até 10 vezes.\nContrações curtas: aperte 1 segundo e solte, até 10 vezes.\nSe vier com demora a começar, vontade muito frequente ou urgência, fale com o médico.\nFonte: hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #pavimentopélvico #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-pingar-depois-urinar.jpg"
+  },
+  {
+   "data": "2026-12-14",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-14T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "jato fraco nem sempre é da próstata",
+   "fonte_site": "estenose-da-uretra-homem",
+   "ficheiros": [
+    "img-tratamento-estenose-uretra.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Jato fraco nem sempre é da próstata\nA estenose da uretra é um estreitamento do canal da urina, provocado por tecido cicatricial.\nO sinal mais comum é o jato fraco, muitas vezes com esforço para urinar.\nNão existem medicamentos que tratem a estenose.\nA dilatação não é cura definitiva e é comum repetir.\nSe não consegue urinar, procure ajuda urgente: em emergência, ligue 112.\nFonte: MedlinePlus (EUA), Patient.info e NHS (RU).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #uretra #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-14T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "uroflowmetria: como se prepara",
+   "fonte_site": "uroflowmetria-estudo-urodinamico-homem",
+   "ficheiros": [
+    "car-prevencao-uroflowmetria-01.jpg",
+    "car-prevencao-uroflowmetria-02.jpg",
+    "car-prevencao-uroflowmetria-03.jpg",
+    "car-prevencao-uroflowmetria-04.jpg",
+    "car-prevencao-uroflowmetria-05.jpg",
+    "car-prevencao-uroflowmetria-06.jpg",
+    "car-prevencao-uroflowmetria-07.jpg",
+    "car-prevencao-uroflowmetria-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Uroflowmetria: como se prepara\nA uroflowmetria mede quanta urina sai, a rapidez do jato e o tempo que demora.\nNão urine durante pelo menos 2 horas antes do exame.\nTente urinar pelo menos 150 ml: com esse volume o teste é mais exato.\nO exame demora menos de 30 minutos e não há riscos conhecidos.\nO resultado lê-se com os sintomas e o exame físico, não sozinho.\nFonte: MedlinePlus e NIDDK (EUA). Os pormenores variam de serviço para serviço.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #uroflowmetria #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-14",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-14T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "prisão de ventre e jato fraco: há ligação?",
+   "fonte_site": "prisao-de-ventre-sintomas-urinarios-homem",
+   "ficheiros": [
+    "vid-alimentacao-prisao-ventre-jato.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Prisão de ventre e jato fraco: há ligação?\nO reto fica atrás da bexiga: cheio de fezes, pode pressionar a bexiga.\nEstudo americano com 3077 homens: 37% tinham pelo menos um sintoma urinário.\nO estudo não prova que uma coisa cause a outra.\nO NHS aconselha aumentar a fibra gradualmente, não de um dia para o outro.\nBeba cerca de 1,5 a 2 litros de líquidos por dia.\nFonte: NHS (RU) e Journal of Urology (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #fibra #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-prisao-ventre-jato.jpg"
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-15T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "PSA: como se prepara",
+   "fonte_site": "psa-prostata-o-que-e-resultado",
+   "ficheiros": [
+    "img-prevencao-psa-preparacao.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "PSA: como se prepara\nO PSA é uma análise ao sangue: pode comer e beber normalmente.\nNas 48 horas antes, evite ejaculação, sexo anal, exercício até ficar sem fôlego e bicicleta.\nDepois de uma infeção urinária, o NHS recomenda esperar 4 a 6 semanas.\nUm PSA alto não quer dizer, por si só, que existe cancro.\nOs resultados costumam chegar em 1 a 2 semanas.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #PSA #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-15T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "alimentação: os números do NHS que convém saber",
+   "fonte_site": "alimentacao-equilibrada-8-dicas-nhs",
+   "ficheiros": [
+    "car-alimentacao-numeros-nhs-01.jpg",
+    "car-alimentacao-numeros-nhs-02.jpg",
+    "car-alimentacao-numeros-nhs-03.jpg",
+    "car-alimentacao-numeros-nhs-04.jpg",
+    "car-alimentacao-numeros-nhs-05.jpg",
+    "car-alimentacao-numeros-nhs-06.jpg",
+    "car-alimentacao-numeros-nhs-07.jpg",
+    "car-alimentacao-numeros-nhs-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Alimentação: os números do NHS que convém saber\nPelo menos 5 porções de fruta e legumes por dia; uma porção são 80 g.\nAdultos: não mais de 6 g de sal por dia, cerca de uma colher de chá.\nHomens: não mais de 30 g de gordura saturada por dia.\nBeba 6 a 8 copos de líquidos por dia.\nO NHS não afirma que exista dieta que previne ou trate doenças da próstata.\nFonte: NHS, 8 dicas para uma alimentação saudável (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #alimentaçãosaudável #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-15T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "treino da bexiga: aprender a esperar",
+   "fonte_site": "treino-da-bexiga-homem",
+   "ficheiros": [
+    "vid-tratamento-treino-da-bexiga.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Treino da bexiga: aprender a esperar\nO treino da bexiga serve para frequência, urgência e perdas por urgência.\nComece por um diário de 2 a 3 dias, com a hora e a quantidade de urina.\nNão vá à casa de banho «só por precaução»: impede a bexiga de esticar.\nAs melhorias surgem em poucas semanas, mas o treino completo pode levar meses.\nJato fraco ou dificuldade em começar a urinar: o treino não é a resposta, fale com o médico.\nFonte: BAUS e hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #bexiga #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-treino-da-bexiga.jpg"
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-16T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "sardinha: quanto peixe gordo por semana",
+   "fonte_site": "peixe-gordo-sardinha-prostata",
+   "ficheiros": [
+    "img-alimentacao-sardinha-porcoes.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Sardinha: quanto peixe gordo por semana?\nO NHS aconselha pelo menos 2 porções de peixe por semana, uma delas de peixe gordo.\nUma porção de peixe gordo são cerca de 140 g depois de cozinhado.\nA maioria das pessoas não chega a este valor.\nPrefira peixe cozido, assado ou grelhado ao frito.\nO peixe gordo é um bom hábito alimentar, não um tratamento para a próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #sardinha #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-16T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "HIFU: o dia do tratamento e a recuperação",
+   "fonte_site": "hifu-terapia-focal-cancro-da-prostata",
+   "ficheiros": [
+    "car-tratamento-hifu-recuperacao-01.jpg",
+    "car-tratamento-hifu-recuperacao-02.jpg",
+    "car-tratamento-hifu-recuperacao-03.jpg",
+    "car-tratamento-hifu-recuperacao-04.jpg",
+    "car-tratamento-hifu-recuperacao-05.jpg",
+    "car-tratamento-hifu-recuperacao-06.jpg",
+    "car-tratamento-hifu-recuperacao-07.jpg",
+    "car-tratamento-hifu-recuperacao-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "HIFU: o dia do tratamento e a recuperação\nO HIFU usa ultrassons focados para aquecer e destruir células cancerosas dentro da próstata.\nO HIFU focal demora entre 1 e 2 horas e a maioria dos homens vai para casa no mesmo dia.\nA sonda urinária costuma ficar até cerca de uma semana.\nA eficácia do HIFU além dos 10 anos ainda não é conhecida.\nSe não conseguir urinar de todo, contacte o centro ou vá às urgências.\nFonte: Prostate Cancer UK e Macmillan (RU). A disponibilidade em Portugal deve ser confirmada com o urologista.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #HIFU #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-16T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "diário miccional: como preencher",
+   "fonte_site": "diario-miccional-como-preencher",
+   "ficheiros": [
+    "vid-prevencao-diario-miccional.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Diário miccional: como preencher\nO diário regista as horas a que urina, a quantidade, as perdas e o que bebe.\nFaz-se, no mínimo, durante 3 dias, de dia e de noite.\nMeça com um copo ou jarro graduado; se não conseguir, registe com um visto.\nEscreva tudo o que beber, com a hora.\nLeve a folha preenchida à consulta.\nFonte: NICE e hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #diáriomiccional #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-diario-miccional.jpg"
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-17T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "vigilância ativa ou espera vigilante",
+   "fonte_site": "vigilancia-ativa-cancro-da-prostata",
+   "ficheiros": [
+    "img-tratamento-vigilancia-ou-espera.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Vigilância ativa ou espera vigilante?\nVigilância ativa: no hospital, com exames e imagens regulares.\nEspera vigilante: no centro de saúde, com consultas de rotina e análises ao sangue.\nAmbas se aplicam a cancros pequenos que não causam sintomas.\nVigilância ativa não é «não fazer nada»: há consultas e exames regulares.\nPergunte à equipa que exames faz e de quanto em quanto tempo.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #vigilânciaativa #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-17T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "ardor ao urinar: quando ir ao médico",
+   "fonte_site": "dor-ardor-ao-urinar-homem",
+   "ficheiros": [
+    "car-prevencao-ardor-ao-urinar-01.jpg",
+    "car-prevencao-ardor-ao-urinar-02.jpg",
+    "car-prevencao-ardor-ao-urinar-03.jpg",
+    "car-prevencao-ardor-ao-urinar-04.jpg",
+    "car-prevencao-ardor-ao-urinar-05.jpg",
+    "car-prevencao-ardor-ao-urinar-06.jpg",
+    "car-prevencao-ardor-ao-urinar-07.jpg",
+    "car-prevencao-ardor-ao-urinar-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Ardor ao urinar: quando ir ao médico\nDor ou ardor ao urinar chama-se disúria: é um sintoma, não um diagnóstico.\nCausas comuns no homem: infeção urinária, prostatite e uretrite.\nFebre, dor nas costas ou no flanco, náuseas ou sangue na urina pedem ajuda depressa.\nTome o antibiótico até ao fim, mesmo que se sinta melhor.\nSe não consegue urinar, é urgência.\nFonte: NHS (RU) e Cleveland Clinic (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #disúria #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-17T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "engordei na hormonoterapia: por onde começar",
+   "fonte_site": "peso-hormonoterapia-alimentacao",
+   "ficheiros": [
+    "vid-alimentacao-peso-hormonoterapia.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Engordei na hormonoterapia: por onde começar\nA hormonoterapia baixa a testosterona e pode causar perda de músculo e ganho de peso na cintura.\nContinue a tomar a hormonoterapia, mesmo que tenha engordado.\nA Macmillan sugere perder 0,5 a 1 kg por semana, ou 5 a 10% do peso em 3 a 6 meses.\nMeta geral de atividade: 30 minutos, 5 dias por semana.\nEvite dietas radicais e fale com a equipa antes de mudar muito a alimentação.\nFonte: Macmillan, Prostate Cancer UK e Cancer Research UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #hormonoterapia #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-peso-hormonoterapia.jpg"
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-18T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "acordar de noite para urinar: o que é normal",
+   "fonte_site": "quantas-vezes-normal-levantar-noite-urinar",
+   "ficheiros": [
+    "img-prevencao-acordar-de-noite.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Acordar de noite para urinar: o que é normal\nÉ normal um adulto acordar uma vez por noite para urinar.\nCom mais de 80 anos, até três vezes por noite pode ainda ser normal.\nExemplo: tomar a última bebida às 20h em vez de às 22h.\nMarque consulta se se levanta mais do que o esperado para a sua idade ou se isso o incomoda.\nSangue na urina, dor ao urinar ou não conseguir urinar: ajuda urgente.\nFonte: NHS e BAUS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #noctúria #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-18T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "hormonoterapia e ossos: cálcio, sol e exercício",
+   "fonte_site": "ossos-hormonoterapia-prostata-osteoporose",
+   "ficheiros": [
+    "car-alimentacao-ossos-hormonoterapia-01.jpg",
+    "car-alimentacao-ossos-hormonoterapia-02.jpg",
+    "car-alimentacao-ossos-hormonoterapia-03.jpg",
+    "car-alimentacao-ossos-hormonoterapia-04.jpg",
+    "car-alimentacao-ossos-hormonoterapia-05.jpg",
+    "car-alimentacao-ossos-hormonoterapia-06.jpg",
+    "car-alimentacao-ossos-hormonoterapia-07.jpg",
+    "car-alimentacao-ossos-hormonoterapia-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Hormonoterapia e ossos: cálcio, sol e exercício\nA perda de osso é mais rápida nos primeiros 6 a 12 meses de hormonoterapia.\nExercício com carga: caminhadas, jardinagem, subir escadas, tai chi.\nUm adulto precisa, em geral, de 700 mg de cálcio por dia.\nFontes de cálcio: lacticínios, legumes de folha verde, soja e conservas de peixe com espinhas.\nSuplementos de cálcio ou vitamina D: quanto e durante quanto tempo é decisão do médico.\nFonte: Cancer Research UK e Macmillan (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #ossos #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-18T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "hormonoterapia: injeções, comprimidos e duração",
+   "fonte_site": "hormonoterapia-cancro-da-prostata-efeitos-secundarios",
+   "ficheiros": [
+    "vid-tratamento-hormonoterapia-formas.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Hormonoterapia: injeções, comprimidos e duração\nDá-se por injeções ou comprimidos; a remoção dos testículos é uma opção menos comum.\nLeuprorrelina e goserrelina dão-se de 4 em 4 ou de 12 em 12 semanas.\nA bicalutamida toma-se em comprimido, uma vez por dia.\nA equipa vigia o tratamento com análises de PSA.\nNunca deixe o tratamento por sua conta: decida sempre com o médico.\nFonte: Cancer Research UK e Macmillan (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #hormonoterapia #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-hormonoterapia-formas.jpg"
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-19T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "beber menos à noite, mas não cortar de mais",
+   "fonte_site": "cafe-alcool-liquidos-sintomas-urinarios",
+   "ficheiros": [
+    "img-alimentacao-beber-menos-noite.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Beber menos à noite, mas não cortar de mais\nA cafeína (café, chá, cola) aumenta a produção de urina e pode irritar a bexiga.\nO álcool também pode fazer urinar mais vezes.\nLimite do NHS: 14 unidades de álcool por semana.\nBeba menos nas horas antes de se deitar e o suficiente no resto do dia.\nEstas medidas não tratam a próstata aumentada: ajudam a controlar sintomas.\nFonte: NHS (RU). As unidades de álcool são britânicas. As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #hidratação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-19T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "cancro da próstata: o mapa das opções",
+   "fonte_site": "tratamentos-cancro-da-prostata-opcoes",
+   "ficheiros": [
+    "car-tratamento-mapa-das-opcoes-01.jpg",
+    "car-tratamento-mapa-das-opcoes-02.jpg",
+    "car-tratamento-mapa-das-opcoes-03.jpg",
+    "car-tratamento-mapa-das-opcoes-04.jpg",
+    "car-tratamento-mapa-das-opcoes-05.jpg",
+    "car-tratamento-mapa-das-opcoes-06.jpg",
+    "car-tratamento-mapa-das-opcoes-07.jpg",
+    "car-tratamento-mapa-das-opcoes-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Cancro da próstata: o mapa das opções\nO cancro da próstata nem sempre precisa de tratamento imediato.\nAs opções incluem cirurgia, radioterapia, hormonoterapia e quimioterapia, isoladas ou combinadas.\nA cirurgia remove a próstata e pode causar perda de urina e disfunção erétil.\nHIFU e crioterapia podem não estar disponíveis em todo o lado.\nOs tratamentos podem ter efeitos secundários graves e duradouros: peça que lhe expliquem os riscos.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #cancrodaprostata #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-19T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "próstata aumentada: quando é perigosa",
+   "fonte_site": "prostata-aumentada-e-perigosa",
+   "ficheiros": [
+    "vid-prevencao-prostata-aumentada-perigosa.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Próstata aumentada: quando é perigosa\nA próstata aumentada é muito comum e, em regra, não é grave.\nNão é cancro e não aumenta o risco de ter cancro da próstata.\nComplicações raras: retenção de urina, infeções, pedras na bexiga, sangue na urina e lesão nos rins.\nRetenção aguda: cerca de 1 em cada 100 homens com próstata aumentada por ano.\nSe de repente não consegue urinar, procure ajuda urgente.\nFonte: NHS (RU) e NIDDK (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #próstataaumentada #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-prostata-aumentada-perigosa.jpg"
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-20T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "pedras na bexiga: o elo com a próstata",
+   "fonte_site": "pedras-na-bexiga-homem",
+   "ficheiros": [
+    "img-tratamento-pedras-bexiga.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Pedras na bexiga: o elo com a próstata\nSintomas: dor na parte baixa da barriga, dor ao urinar, urinar mais vezes, sangue na urina.\nAlgumas pedras pequenas saem sozinhas; beber bastante água ajuda.\nAs maiores costumam ser partidas e retiradas por cistoscópio, sem cortes.\nTirar a pedra não basta: a causa de fundo também tem de ser tratada.\nFebre, arrepios, sangue na urina ou dor intensa: ajuda urgente.\nFonte: NHS (RU) e MedlinePlus (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #bexiga #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-20T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "prostatite: aguda, crónica e urgências",
+   "fonte_site": "prostatite-sintomas-causas-tratamento",
+   "ficheiros": [
+    "car-prevencao-prostatite-01.jpg",
+    "car-prevencao-prostatite-02.jpg",
+    "car-prevencao-prostatite-03.jpg",
+    "car-prevencao-prostatite-04.jpg",
+    "car-prevencao-prostatite-05.jpg",
+    "car-prevencao-prostatite-06.jpg",
+    "car-prevencao-prostatite-07.jpg",
+    "car-prevencao-prostatite-08.jpg"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Prostatite: aguda, crónica e urgências\nA prostatite é a inflamação da próstata, geralmente causada por infeção. Não é cancro.\nSintomas: dor ao urinar, dor genital ou anal, dor ao ejacular e febre.\nA forma aguda trata-se com antibióticos, tomados até ao fim.\nProstatite crónica: sintomas durante 3 meses ou mais.\nSem melhoria ao fim de 48 horas de antibiótico, ou a piorar: ajuda urgente (SNS 24: 808 24 24 24).\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #prostatite #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-20T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "urinar muito de noite pode não ser só a próstata",
+   "fonte_site": "diabetes-problemas-urinarios-homem",
+   "ficheiros": [
+    "vid-alimentacao-diabetes-urinar-noite.mp4"
+   ],
+   "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
+   "legenda": "Urinar muito de noite? Pode não ser só a próstata\nUrinar mais, sobretudo à noite, e ter muita sede estão entre os sinais mais comuns de diabetes.\nCansaço fora do normal e perda de peso sem querer também são sintomas comuns.\nNos homens, os sintomas da diabetes confundem-se com os da próstata aumentada.\nAs infeções urinárias são mais frequentes em quem tem diabetes.\nMuita sede, cansaço, vómitos, dor de barriga ou confusão: emergência, ligue 112.\nFonte: NIDDK e Mayo Clinic (EUA), NHS e Diabetes UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #diabetes #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-diabetes-urinar-noite.jpg"
   }
  ]
 }
