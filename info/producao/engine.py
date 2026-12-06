@@ -211,7 +211,7 @@ def base_frame(bg, logo_w=380, logo_y=175, series=None, fundo=None):
     im = fundo_base(series, fundo, W, H, 430) if series else Image.new("RGBA", (W, H), bg + (255,))
     cola_logo(im, fundo, logo_w, logo_y); return im
 
-def render_video(spec, out, still=None, audio=None):
+def render_video(spec, out, still=None, audio=None, audio_start=0):
     fundo = spec.get("fundo"); set_tema(fundo)
     bg, scenes = video_scenes(spec)
     total = sum(s["dur"] for s in scenes)
@@ -255,13 +255,13 @@ def render_video(spec, out, still=None, audio=None):
     for _ in range(int(HOLD * FPS)): p.stdin.write(cb)
     for i in range(int(total * FPS)): p.stdin.write(frame(i / FPS).tobytes())
     p.stdin.close(); p.wait()
-    if audio: add_music(out, audio, total + HOLD)
+    if audio: add_music(out, audio, total + HOLD, start=audio_start)
     return total + HOLD
 
-def add_music(video, track, total, vol=0.35, fade=1.5):
+def add_music(video, track, total, vol=0.35, fade=1.5, start=0):
     """Junta a faixa ao vídeo (sem recodificar a imagem): volume 0,35 e fade-out de 1,5 s."""
     tmp = video + ".tmp.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-stream_loop", "-1", "-i", track,
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-stream_loop", "-1", "-ss", f"{start:.2f}", "-i", track,
         "-filter_complex", f"[1:a]volume={vol},afade=t=in:d=0.5,afade=t=out:st={max(0, total - fade):.2f}:d={fade}[a]",
         "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.2f}",
         "-movflags", "+faststart", tmp], check=True)

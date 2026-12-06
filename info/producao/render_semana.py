@@ -34,6 +34,11 @@ def _pad(spec, im):
 HERE = os.path.dirname(os.path.abspath(__file__))
 M = sorted(os.listdir(os.path.join(HERE, "musica")))
 T = [os.path.join(HERE, "musica", m) for m in M]
+import subprocess
+def _dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
+def musica(vi):
+    """faixa e ponto de partida: roda as faixas e muda o trecho a cada volta, para os vídeos não soarem sempre iguais"""
+    t = T[vi % len(T)]; return t, (vi // len(T) * 23 + (vi % len(T)) * 11) % int(_dur(t))
 def nome(k, suf):
     m = re.fullmatch(r"(\d{8})(v[123]|c|i)", k)
     assert m, f"chave inválida: {k}"
@@ -54,6 +59,6 @@ for k, spec in D.items():
     else:
         n = t[1]
         f = os.path.join(out, f"infoimobiliaria-{d}-video-{n}.mp4")
-        dur = e.render_video(spec, f, audio=T[vi % len(T)]); vi += 1
+        _t, _s = musica(vi); dur = e.render_video(spec, f, audio=_t, audio_start=_s); vi += 1
         print(k, round(dur, 1), "s", flush=True)
 print("FIM")
