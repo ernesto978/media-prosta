@@ -5,7 +5,7 @@ Uso:  python3 render.py spec.json saida/
 O spec.json tem uma lista "pecas". Ver LEIA-ME.md para o formato.
 Requer: Pillow, numpy, ffmpeg. Fontes em ./fontes (Poppins).
 """
-import json, os, sys, math, subprocess, struct, wave, shutil
+import json, os, sys, math, subprocess, struct, wave, shutil, zlib
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import numpy as np
 
@@ -175,15 +175,37 @@ def scene_frame(p, sc, out, cover=False):
     img.save(out)
 
 
+# Predefinições musicais: cada vídeo usa uma diferente (escolhida pelo campo "musica" do spec ou, por omissão, pelo nome da peça).
+MAJ, MIN, SUS = [1, 1.26, 1.5], [1, 1.2, 1.5], [1, 1.335, 1.5]
+PRESETS = [
+    dict(roots=[196.0, 220.0, 174.61, 196.0], ch=[MAJ, MIN, MAJ, MAJ], arp=[1, 1.26, 1.5, 2, 1.5, 1.26, 1, 1.26], wave="sine"),
+    dict(roots=[220.0, 174.61, 130.81, 196.0], ch=[MIN, MAJ, MAJ, MAJ], arp=[1, 1.5, 2, 1.5, 1.2, 1.5, 1, 1.2], wave="tri"),
+    dict(roots=[174.61, 196.0, 220.0, 196.0], ch=[MAJ, MAJ, MIN, MAJ], arp=[2, 1.5, 1.26, 1, 1.26, 1.5, 2, 1.5], wave="sine"),
+    dict(roots=[146.83, 196.0, 164.81, 220.0], ch=[MIN, MAJ, MIN, MAJ], arp=[1, 1.2, 1.5, 1.2, 2, 1.5, 1.2, 1.5], wave="tri"),
+    dict(roots=[130.81, 174.61, 196.0, 164.81], ch=[MAJ, MAJ, SUS, MIN], arp=[1, 1.26, 1.5, 1.26, 2, 1.26, 1.5, 1.26], wave="soft"),
+    dict(roots=[196.0, 164.81, 174.61, 130.81], ch=[MAJ, MIN, MAJ, MAJ], arp=[1.5, 1, 1.26, 1.5, 2, 1.5, 1.26, 1], wave="sine"),
+    dict(roots=[164.81, 146.83, 130.81, 146.83], ch=[MIN, MIN, MAJ, MIN], arp=[1, 1.2, 1.5, 2, 1.5, 1.2, 1.5, 1.2], wave="soft"),
+    dict(roots=[220.0, 196.0, 174.61, 196.0], ch=[MAJ, MAJ, MAJ, MAJ], arp=[1, 1.5, 1.26, 2, 1, 1.5, 1.26, 2], wave="tri"),
+]
+
+
+def _osc(kind, f, tt):
+    ph = 2 * np.pi * f * tt
+    if kind == "tri":
+        return (2 / np.pi) * np.arcsin(np.sin(ph))
+    if kind == "soft":
+        return np.sin(ph) + 0.25 * np.sin(2 * ph)
+    return np.sin(ph)
+
+
 def music(path, dur, bpm, seed=0):
     sr = 44100
     n = int(sr * dur)
     t = np.arange(n) / sr
     beat = 60.0 / bpm
     out = np.zeros(n)
-    roots = [196.0, 220.0, 174.61, 196.0]  # G A F G (Hz), tom maior alegre
-    chords = [[1, 1.26, 1.5], [1, 1.2, 1.5], [1, 1.26, 1.5], [1, 1.26, 1.5]]
-    arp = [1, 1.26, 1.5, 2, 1.5, 1.26, 1, 1.26]
+    pr = PRESETS[seed % len(PRESETS)]
+    roots, chords, arp, wv = pr["roots"], pr["ch"], pr["arp"], pr["wave"]
     def env(length, a=0.01, r=0.12):
         e = np.ones(length)
         na, nr = int(a * sr), int(r * sr)
@@ -200,10 +222,10 @@ def music(path, dur, bpm, seed=0):
             break
         tt = np.arange(L) / sr
         if b % 2 == 0:  # baixo
-            out[s:s + L] += 0.30 * np.sin(2 * np.pi * root / 2 * tt) * env(L)
+            out[s:s + L] += 0.30 * _osc(wv, root / 2, tt) * env(L)
         if b % 2 == 1:  # acorde em contratempo
             for r_ in chords[bar]:
-                out[s:s + L] += 0.07 * np.sin(2 * np.pi * root * r_ * tt) * env(L, r=0.2)
+                out[s:s + L] += 0.07 * _osc(wv, root * r_, tt) * env(L, r=0.2)
         for k in range(2):  # arpejo em colcheias
             s2 = s + int(k * beat / 2 * sr)
             L2 = int(beat / 2 * sr * 0.85)
@@ -211,7 +233,7 @@ def music(path, dur, bpm, seed=0):
                 break
             tt2 = np.arange(L2) / sr
             f = root * 2 * arp[(b * 2 + k) % 8]
-            out[s2:s2 + L2] += 0.09 * np.sin(2 * np.pi * f * tt2) * env(L2, r=0.08)
+            out[s2:s2 + L2] += 0.09 * _osc(wv, f, tt2) * env(L2, r=0.08)
     out *= np.minimum(1, np.minimum(t / 1.0, (dur - t) / 1.5))
     out = np.clip(out / max(1e-6, np.abs(out).max()) * 0.55, -1, 1)
     with wave.open(path, "w") as w:
@@ -239,7 +261,7 @@ def render_video(p, out, tmp):
         filt.append(f"{cur}[{i}:v]xfade=transition=fade:duration={xd}:offset={off - xd:.2f}[v{i}]")
         cur = f"[v{i}]"
     total = off + durs[-1]
-    music(f"{tmp}/m.wav", total, p.get("bpm", 112))
+    music(f"{tmp}/m.wav", total, p.get("bpm", 112), p.get("musica", zlib.crc32(p["chave"].encode())))
     # barra de progresso
     bar = Image.new("RGB", (1080, 12), CREAM)
     bar.save(f"{tmp}/bar.png")
