@@ -1494,8 +1494,8 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Próstata aumentada ou cancro?\nOs sintomas urinários são muito parecidos: jato fraco, urgência, acordar de noite.\nSó os exames permitem distinguir uma próstata aumentada de um cancro.\nUm jato urinário normal não exclui a doença.\nPode ter as duas situações ao mesmo tempo.\nSangue na urina ou no sémen exige observação urgente.\nFontes: NHS (RU), Temple Health (EUA) e outras. O médico decide os exames.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #próstataaumentada #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "falhou",
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
@@ -1517,8 +1517,8 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Peixe e cancro da próstata: o que dizem os estudos\nO NHS aconselha pelo menos 2 porções de peixe por semana, 1 de peixe gordo.\nContam como gordos: sardinha, cavala, salmão, arenque, espadilha e truta. O atum não conta.\nUma meta-análise de 2010 não encontrou prova forte de que comer peixe reduza o número de casos.\nNum estudo de 2025 com 30 552 homens, a diferença nos casos desapareceu depois do ajuste.\nNenhum estudo permite dizer que a sardinha protege a próstata, nem que faz mal.\nFontes: NHS (RU), American Journal of Clinical Nutrition (2010), Frontiers in Nutrition (2025).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #peixe #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "falhou",
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
@@ -1533,9 +1533,9 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "TURP: o que pode correr menos bem\nA TURP é a cirurgia mais comum na próstata aumentada: retira parte da próstata por um tubo fino.\nSangue na urina durante alguns dias é comum e pode voltar 10 a 14 dias depois.\nComplicações possíveis: problemas urinários persistentes, hemorragia forte e disfunção erétil.\nMais raras: incontinência ou sonda permanentes; a operação pode ter de ser repetida.\nO sémen deixa de sair na ejaculação, embora a sensação não mude.\nFonte: NHS (RU). Nem toda a gente tem complicações. Em Portugal, pergunte ao urologista o que está disponível.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #TURP #prostatapt",
-   "estado": "pronto",
+   "estado": "falhou",
    "capa": "capa-tratamento-turp-complicacoes.jpg",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-06",
@@ -1550,8 +1550,8 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Peixe em conserva: atenção ao sal\nO NHS avisa que o peixe em conserva e o fumado podem ter muito sal.\nO atum em lata não conta como peixe gordo.\nAs sardinhas e o salmão em conserva têm espinhas comestíveis, com cálcio e fósforo.\nFontes: NHS (RU). As práticas e os rótulos em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #peixe #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "falhou",
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-06",
@@ -1573,8 +1573,8 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Ejaculação retrógrada: causas e o que fazer\nNa ejaculação retrógrada, o esperma vai para a bexiga em vez de sair pelo pénis; o orgasmo mantém-se.\nSinais: pouco ou nenhum esperma e urina turva na primeira micção depois do sexo.\nNão faz mal à saúde, mas pode dificultar ter filhos.\nCausas: cirurgia à próstata ou à bexiga, diabetes, doenças do sistema nervoso e alguns medicamentos.\nNunca pare um medicamento sozinho: fale com o médico.\nFontes: NHS (RU), Mayo Clinic (EUA), Cancer Research UK e outras. Só o médico distingue os vários tipos de alteração da ejaculação.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #ejaculação #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "falhou",
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-06",
@@ -1589,9 +1589,9 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Ressonância magnética da próstata: o que esperar\nA ressonância não usa radiação e demora até 10 minutos.\nO resultado costuma sair em 1 a 2 semanas.\nO contraste pode causar enjoo, dor de cabeça, calor ou sabor metálico.\nSozinha, a ressonância não confirma o cancro: a confirmação vem da biópsia.\nFebre ou impossibilidade de urinar depois dos exames: ligue para o SNS 24 (808 24 24 24).\nFontes: NHS, Cancer Research UK e um folheto de um hospital do RU. A prática em Portugal pode ser diferente.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #ressonância #prostatapt",
-   "estado": "pronto",
+   "estado": "falhou",
    "capa": "capa-prevencao-ressonancia-biopsia.jpg",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "nota": "hora já passada"
   },
   {
    "data": "2026-12-07",
@@ -1606,8 +1606,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "PSA a subir depois do tratamento\nDepois da cirurgia, o PSA costuma ficar indetetável (abaixo de 0,1 ng/ml) em 4 a 8 semanas.\nUma subida costuma ser o primeiro sinal de recidiva, antes de haver sintomas.\nUma análise isolada raramente chega para decidir.\nFontes: Cancer Research UK, Prostate Cancer UK e Macmillan (RU). Em Portugal, o calendário e os limites do seu médico podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #PSA #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "TJMgfWPuFn3QL7txH",
+    "Dm4REZC3Sf46dGAcC",
+    "D9xEofkhWC5GLSkvN"
+   ]
   },
   {
    "data": "2026-12-07",
@@ -1629,8 +1633,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "História familiar e genes BRCA: quando fazem diferença\nPai ou irmão com cancro da próstata: risco cerca de 2,5 vezes superior, segundo a Prostate Cancer UK.\nSão médias de grandes grupos e não dizem o que vai acontecer a cada homem.\nSó cerca de 1 em cada 300 a 400 pessoas tem uma variante nos genes BRCA.\nA maior parte dos cancros da próstata não tem ligação a genes herdados.\nCom mais de 40 anos e história familiar forte, marque consulta.\nFontes: NHS, Prostate Cancer UK e Cancer Research UK (RU). As regras de teste e rastreio são do Reino Unido; o acesso ao teste genético em Portugal não foi verificado.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #genética #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "APY8q7um9QG7ANuYf",
+    "HjBfpoHakadtDv3T3",
+    "TRYYRjMTH4jheSwBY"
+   ]
   },
   {
    "data": "2026-12-07",
@@ -1645,9 +1653,13 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Pescada no forno com tomate e legumes\nPara 2 pessoas: 2 postas de pescada (cerca de 150 g cada), tomate, curgete, pimento, cebola e alho.\nMisture os legumes com azeite e louro e leve ao forno a 200 °C durante 15 minutos.\nJunte o tomate, ponha a pescada por cima e regue com limão.\nVolte ao forno 15 a 20 minutos, até o peixe ficar opaco e em lascas.\nFonte: NHS. Nenhum alimento trata nem previne doenças da próstata; os tempos variam com o forno.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #receita #prostatapt",
-   "estado": "pronto",
+   "estado": "agendado",
    "capa": "capa-alimentacao-pescada-tabuleiro.jpg",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "planable_ids": [
+    "KpYMkm3oKePAt7Ew7",
+    "Aba3iudqxNJin5chR",
+    "vmNpKXgBCnZyN32LE"
+   ]
   },
   {
    "data": "2026-12-08",
@@ -1662,8 +1674,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Dificuldade em começar a urinar\nA causa mais comum nos homens mais velhos é a próstata aumentada.\nHá outras causas: infeção, medicamentos, doenças dos nervos ou ansiedade.\nMesmo que seja ligeira, vale a pena falar com o médico.\nNão consegue urinar de todo? Peça ajuda de imediato.\nFontes: NHS (RU), MedlinePlus (EUA) e outras. Só uma avaliação médica diz qual é a causa.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #sintomasurinários #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "Sw3f4CD5JXdDbJjXi",
+    "yBx5NWm7RvRfC7PEH",
+    "xN3sWfdpTk6KAWBTy"
+   ]
   },
   {
    "data": "2026-12-08",
@@ -1685,8 +1701,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Sardinhas assadas com salada de tomate\nPara 2 pessoas: 6 sardinhas frescas, azeite, limão e sal grosso. Salada: 3 tomates, meio pepino, meia cebola roxa e salsa.\nForno a 220 °C; asse as sardinhas 12 a 15 minutos, virando a meio.\nTempere a salada com ervas, azeite, vinagre e pimenta e deixe repousar 5 minutos.\nAcompanhe com batata cozida com casca ou pão integral.\nFonte: NHS (RU). Nenhum alimento trata nem previne doenças da próstata; os tempos variam com o forno.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #receita #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "4TzKi7h8RgA4hcwFy",
+    "v6aZgsgkYhTHaiBTh",
+    "2WQvMqhqttjG3kt7X"
+   ]
   },
   {
    "data": "2026-12-08",
@@ -1701,9 +1721,13 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Exercícios do pavimento pélvico: o que se sabe\nOs exercícios de Kegel também são para homens: sugerem-se em sintomas urinários e antes ou depois de cirurgia à próstata.\nContraia 3 a 5 segundos e relaxe por completo, a respirar normalmente.\nOs efeitos podem demorar cerca de 12 semanas.\nDepois da prostatectomia, a revisão Cochrane considera a prova contraditória e incerta.\nFeitos em excesso ou mal, podem dar dor pélvica: fale antes com o médico ou fisioterapeuta.\nFontes: CUF, Cleveland Clinic, Cochrane e NHS. As fontes diferem no esquema de exercícios; o médico define o seu.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #pavimentopélvico #prostatapt",
-   "estado": "pronto",
+   "estado": "agendado",
    "capa": "capa-tratamento-pavimento-pelvico-evidencia.jpg",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "planable_ids": [
+    "oGBgCoacDLd9EGw7a",
+    "9MhtLn59Wsrqm8Lgh",
+    "G5zwwHathyALjeaPe"
+   ]
   },
   {
    "data": "2026-12-09",
@@ -1718,8 +1742,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Mediterrânica e próstata: o que se sabe\nUma revisão de 21 estudos de coorte e 12 caso-controlo encontrou cerca de 4% menos risco com maior adesão à dieta mediterrânica.\nÉ uma diferença pequena e observacional: não prova causa e efeito.\nNenhum alimento isolado está provado.\nFontes: Frontiers in Nutrition (2017), Prostate Cancer UK e Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #dietamediterrânica #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "gyB4BYdXGf46qLaid",
+    "LH7nLBf4wWRgCj9p3",
+    "tbGbMgBqjMYJhqibS"
+   ]
   },
   {
    "data": "2026-12-09",
@@ -1741,8 +1769,12 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Estádios do cancro da próstata: o que significam\nO estádio diz onde está o cancro e até onde chegou; o grau (Gleason) diz como as células parecem ao microscópio.\nLocalizado: só dentro da próstata. Localmente avançado: saiu da cápsula, sem metástases à distância.\nMetastático: chegou a gânglios fora da pelve, aos ossos ou a outros órgãos.\nO prognóstico varia muito: se não percebeu o estádio, peça uma nova explicação ao médico.\nFontes: Cancer Research UK, Prostate Cancer UK e Macmillan (RU). O sistema de risco usado em Portugal deve ser confirmado com a equipa.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #estádio #prostatapt",
-   "estado": "pronto",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "estado": "agendado",
+   "planable_ids": [
+    "6F9TQWfuDAQzDq8yL",
+    "DDg9AjDFhvrZdEY7v",
+    "RMinpDWPFQvGDmGzy"
+   ]
   },
   {
    "data": "2026-12-09",
@@ -1757,9 +1789,13 @@
    ],
    "commit": "ae33b153bee460939f211dbd1657f47b960909d2",
    "legenda": "Cistoscopia: o que esperar\nHá dois tipos: flexível, com gel anestésico local, ou rígida, geralmente com anestesia geral.\nA flexível demora 5 a 10 minutos, tem alta no próprio dia e pode conduzir.\nDepois, ardor e algum sangue ao urinar são comuns.\nAvise antes se toma anticoagulantes ou tem válvula cardíaca, stent ou pacemaker.\nFebre, sangramento intenso ou impossibilidade de urinar: contacte o médico.\nFonte: folhetos de hospitais do NHS (RU). Os pormenores variam de hospital para hospital.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #cistoscopia #prostatapt",
-   "estado": "pronto",
+   "estado": "agendado",
    "capa": "capa-prevencao-cistoscopia.jpg",
-   "nota": "Nao agendada em 30/11: o jsDelivr voltou a dar 403 em ficheiros do commit ae33b153 (intermitente: 3 e 4/12 funcionaram em parte); parei para nao criar mais rascunhos sem media."
+   "planable_ids": [
+    "D2zbwLGxLBygwrZH4",
+    "HJwr9YKsbFH7Dukgy",
+    "rECkYexRxePHh7iE5"
+   ]
   },
   {
    "data": "2026-12-10",
@@ -1774,7 +1810,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Papas de aveia: 4 ingredientes, 10 minutos\n4 colheres de sopa de flocos de aveia simples (cerca de 40 g) e 200 ml de leite meio-gordo ou de água.\n1 banana madura em rodelas e 1 pitada de canela.\nCozinhe 4 a 5 minutos, mexendo de vez em quando, até ficar cremoso.\nNão leva açúcar nem mel: a banana madura e a canela dão o sabor doce.\nA receita não trata nem previne doenças da próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #papasdeaveia #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "yt8pexsjw22rpfvQH",
+    "XBGYBBiCgPN922FH6",
+    "h9WNFuffWkCiRKkKz"
+   ]
   },
   {
    "data": "2026-12-10",
@@ -1796,7 +1837,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "HoLEP: a recuperação semana a semana\nFaz-se por dentro da uretra, sem cortes na pele.\nFica com sonda de 1 dia até cerca de uma semana.\nA maioria volta ao trabalho em 1 a 2 semanas.\nEvite esforços, peso e desporto durante 4 semanas.\nMuito sangue na urina ou coágulos: fale com o médico.\nFonte: hospitais do NHS (RU). Os pormenores variam de hospital para hospital.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #HoLEP #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "HDeq4q3xgwvyF362y",
+    "2mzDkNjfwji8xGqWC",
+    "exQhCvrHApohaTFGF"
+   ]
   },
   {
    "data": "2026-12-10",
@@ -1811,8 +1857,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Ressonância da próstata: como se prepara\nA ressonância não usa radiação e não dói.\nIntestino e bexiga vazios dão imagens mais nítidas.\nDiga à equipa se tem metal no corpo, claustrofobia, alergias ou problemas de rins.\nRetire joias, piercings, relógio e tudo o que tiver nos bolsos.\nSó a biópsia confirma o diagnóstico: a ressonância não dá certezas.\nFonte: NHS e Cancer Research UK (RU). As instruções mudam de hospital para hospital.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #ressonância #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-ressonancia-preparacao.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-ressonancia-preparacao.jpg",
+   "planable_ids": [
+    "xDA7gHrE5gQ7DX9PF",
+    "jLxsyEJLD4pYPQfiH",
+    "p6p5JPxLBhQD63MvF"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -1827,7 +1878,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Afrontamentos na hormonoterapia: o que ajuda\nCada afrontamento dura de 2 a 30 minutos.\nResultam da descida da testosterona causada pela hormonoterapia.\nMantenha o quarto fresco e use roupa de cama leve.\nPrefira roupa larga de fibras naturais e duches mornos, não quentes.\nFale com a equipa se perturbarem o sono ou a rotina.\nFonte: Cancer Research UK e Prostate Cancer UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #hormonoterapia #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "QYYKQtTejWexWqWT3",
+    "gJmxEBDBtztwEiQcQ",
+    "yML8qc6yscvNwi2t4"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -1849,7 +1905,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Rastreio da próstata: o que propõe a APU\nEm Portugal não existe rastreio sistemático do cancro da próstata.\nExiste rastreio oportunista, com decisão partilhada com o médico.\nA Associação Portuguesa de Urologia propõe rastreio sistemático dos 55 aos 70 anos.\nCom história familiar ou mutação BRCA2, começaria 5 anos mais cedo.\nQualquer homem, depois de informado, pode optar por não fazer.\nFonte: Associação Portuguesa de Urologia (APU).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #rastreio #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "T8RKL5tm58P2rwyEj",
+    "hzSueW33ZiCH9MKeK",
+    "tp4gwr6FXLkWDieN2"
+   ]
   },
   {
    "data": "2026-12-11",
@@ -1864,8 +1925,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Salada de feijão: 3 truques para pouco sal\nDá 2 doses e fica pronta em cerca de 10 minutos, sem forno.\nLavar o feijão de conserva ajuda a tirar o líquido, que costuma levar sal.\nMisture feijão, tomate, cebola e pimento; junte ervas, azeite, limão e pimenta.\nAcrescente a pitada de sal só se achar necessário.\nNão é uma receita para a próstata: nenhum alimento sozinho a protege.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #receita #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-salada-feijao-pouco-sal.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-salada-feijao-pouco-sal.jpg",
+   "planable_ids": [
+    "brhBnkAfN3z6kQ3eY",
+    "PZsYSFQD55YuNPibn",
+    "iiaX9mu3KCzDMSSPi"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -1880,7 +1946,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Sangue na urina: o que fazer\nO sangue pode dar à urina uma cor rosa-viva, vermelha ou castanho-escura.\nMesmo em pequena quantidade, procure avaliação médica.\nPeça consulta urgente ao médico de família ou ligue para o SNS 24 (808 24 24 24).\nCausas possíveis: infeção urinária, pedras nos rins e aumento da próstata.\nNão espere para ver se passa.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #sangueNaUrina #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "ruoZ7AxcBmjo68T3X",
+    "t92Y5dJ2u363QY4KC",
+    "74vg6QF6ifBB9T8Kf"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -1902,7 +1973,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Sopa de grão em 5 passos\nDá 4 doses e fica pronta em cerca de 40 minutos, num só tacho.\nLave o grão de conserva: o líquido costuma levar sal.\nAlourar a cebola no azeite 5 minutos; juntar legumes, louro e água e cozer 20 minutos.\nAdicionar couve e grão e cozinhar mais 10 minutos; triturar só uma parte.\nA sopa não trata nem previne doenças da próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #sopa #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "DGvrmaAtr8CLE6ja7",
+    "au8gF3PPhWjXgnffM",
+    "WK9bmgm3XoPyDerwu"
+   ]
   },
   {
    "data": "2026-12-12",
@@ -1917,8 +1993,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Radioterapia: bexiga cheia, intestino vazio\nA radioterapia externa faz-se em ambulatório, nos dias úteis, durante 2 a 8 semanas.\nA TAC de planeamento faz-se com a bexiga cheia e o intestino vazio.\nCada visita demora cerca de 15 minutos; a radiação não se sente.\nOs efeitos começam 1 a 2 semanas após o início e melhoram cerca de 2 semanas depois do fim.\nDor ao urinar pode ser sinal de infeção: avise o médico.\nFonte: Cancer Research UK e Prostate Cancer UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #radioterapia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-radioterapia-bexiga-cheia.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-radioterapia-bexiga-cheia.jpg",
+   "planable_ids": [
+    "pxaML5AHEgq9QBMXE",
+    "wLGrSNJRNauxzdXYn",
+    "bZfzEDJ7qtivY4xNi"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -1933,7 +2014,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Tomate e próstata: o que o estudo não prova\nEstudo britânico: 1806 homens com cancro da próstata comparados com 12 005 sem cancro.\nQuem comia mais de 10 porções por semana de tomate e derivados tinha risco 18% menor.\nÉ uma associação: não prova que o tomate evite o cancro.\nOs estudos analisaram o cancro, não os sintomas urinários da próstata aumentada.\nNão é preciso comer 10 porções por semana: o número descreve o grupo do estudo.\nFonte: Universidade de Bristol e outras (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #tomate #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "CZuwbkargeWY45dNH",
+    "GabbgADCNGk9R7AKn",
+    "2yuixwMzYXA3zT8YR"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -1955,7 +2041,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Fita ou esfíncter artificial: o que mostra o estudo\nA fita masculina funciona logo depois da operação; o esfíncter só é ativado cerca de seis semanas depois.\nEstudo MASTER: 380 homens, em 28 hospitais.\nMelhoria da continência aos 12 meses: fita 69%, esfíncter 68%.\nNova cirurgia para melhorar a continência: fita 10%, esfíncter 2%.\nA recuperação tende a estabilizar por volta dos 12 meses.\nFonte: BAUS e NIHR Evidence (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #incontinência #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "8NbDGy54qdfTZkP8S",
+    "Dwdv7tGAB4CKSNcQk",
+    "nkscB892v3dBmynKs"
+   ]
   },
   {
    "data": "2026-12-13",
@@ -1970,8 +2061,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Pingar depois de urinar: o que ajuda\nCostuma ser urina retida na curva da uretra que sai depois.\nPressão suave por trás do escroto, a deslizar para a frente, repetida duas vezes.\nContrações longas: aperte até 10 segundos, relaxe contando até 4, até 10 vezes.\nContrações curtas: aperte 1 segundo e solte, até 10 vezes.\nSe vier com demora a começar, vontade muito frequente ou urgência, fale com o médico.\nFonte: hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #pavimentopélvico #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-pingar-depois-urinar.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-pingar-depois-urinar.jpg",
+   "planable_ids": [
+    "QdwEefoFAqfbdMQz5",
+    "LwGCmKEjfmJr3HhDQ",
+    "kdwLLRoCB7tyDWD59"
+   ]
   },
   {
    "data": "2026-12-14",
@@ -1986,7 +2082,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Jato fraco nem sempre é da próstata\nA estenose da uretra é um estreitamento do canal da urina, provocado por tecido cicatricial.\nO sinal mais comum é o jato fraco, muitas vezes com esforço para urinar.\nNão existem medicamentos que tratem a estenose.\nA dilatação não é cura definitiva e é comum repetir.\nSe não consegue urinar, procure ajuda urgente: em emergência, ligue 112.\nFonte: MedlinePlus (EUA), Patient.info e NHS (RU).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #uretra #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "PdCCLqkpTmws2cgBN",
+    "ywiCMjHyTkAoXCETa",
+    "HZgDgrMSg3DGKvttN"
+   ]
   },
   {
    "data": "2026-12-14",
@@ -2008,7 +2109,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Uroflowmetria: como se prepara\nA uroflowmetria mede quanta urina sai, a rapidez do jato e o tempo que demora.\nNão urine durante pelo menos 2 horas antes do exame.\nTente urinar pelo menos 150 ml: com esse volume o teste é mais exato.\nO exame demora menos de 30 minutos e não há riscos conhecidos.\nO resultado lê-se com os sintomas e o exame físico, não sozinho.\nFonte: MedlinePlus e NIDDK (EUA). Os pormenores variam de serviço para serviço.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #uroflowmetria #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "7RYteeTPF7YxJz8gB",
+    "5zb5Ture4DZk7ZAnQ",
+    "uDAySDHKBReSjJyxH"
+   ]
   },
   {
    "data": "2026-12-14",
@@ -2023,8 +2129,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Prisão de ventre e jato fraco: há ligação?\nO reto fica atrás da bexiga: cheio de fezes, pode pressionar a bexiga.\nEstudo americano com 3077 homens: 37% tinham pelo menos um sintoma urinário.\nO estudo não prova que uma coisa cause a outra.\nO NHS aconselha aumentar a fibra gradualmente, não de um dia para o outro.\nBeba cerca de 1,5 a 2 litros de líquidos por dia.\nFonte: NHS (RU) e Journal of Urology (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #fibra #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-prisao-ventre-jato.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-prisao-ventre-jato.jpg",
+   "planable_ids": [
+    "z4eTJHH9wnsktqYhC",
+    "RkXaPPp4E3bsvcWEF",
+    "92zgLt6oobGbSqBNg"
+   ]
   },
   {
    "data": "2026-12-15",
@@ -2039,7 +2150,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "PSA: como se prepara\nO PSA é uma análise ao sangue: pode comer e beber normalmente.\nNas 48 horas antes, evite ejaculação, sexo anal, exercício até ficar sem fôlego e bicicleta.\nDepois de uma infeção urinária, o NHS recomenda esperar 4 a 6 semanas.\nUm PSA alto não quer dizer, por si só, que existe cancro.\nOs resultados costumam chegar em 1 a 2 semanas.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #PSA #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "XGTQg3bRzmNfu5efY",
+    "5XdtKMtPr9W2Ad6rZ",
+    "t5FBqkKNnEqd3GEAb"
+   ]
   },
   {
    "data": "2026-12-15",
@@ -2061,7 +2177,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Alimentação: os números do NHS que convém saber\nPelo menos 5 porções de fruta e legumes por dia; uma porção são 80 g.\nAdultos: não mais de 6 g de sal por dia, cerca de uma colher de chá.\nHomens: não mais de 30 g de gordura saturada por dia.\nBeba 6 a 8 copos de líquidos por dia.\nO NHS não afirma que exista dieta que previne ou trate doenças da próstata.\nFonte: NHS, 8 dicas para uma alimentação saudável (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #alimentaçãosaudável #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "ZbGRdYZ2SNG88zj88",
+    "hCoBYdj3k3qmmB3LH",
+    "45pDwcejykRGqwLoA"
+   ]
   },
   {
    "data": "2026-12-15",
@@ -2076,8 +2197,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Treino da bexiga: aprender a esperar\nO treino da bexiga serve para frequência, urgência e perdas por urgência.\nComece por um diário de 2 a 3 dias, com a hora e a quantidade de urina.\nNão vá à casa de banho «só por precaução»: impede a bexiga de esticar.\nAs melhorias surgem em poucas semanas, mas o treino completo pode levar meses.\nJato fraco ou dificuldade em começar a urinar: o treino não é a resposta, fale com o médico.\nFonte: BAUS e hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #bexiga #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-treino-da-bexiga.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-treino-da-bexiga.jpg",
+   "planable_ids": [
+    "HCLG7CgLbKpdJHkrQ",
+    "sAN9bBKY6brAtgBBK",
+    "j7gJEPQ7Kj2vxrb7P"
+   ]
   },
   {
    "data": "2026-12-16",
@@ -2092,7 +2218,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Sardinha: quanto peixe gordo por semana?\nO NHS aconselha pelo menos 2 porções de peixe por semana, uma delas de peixe gordo.\nUma porção de peixe gordo são cerca de 140 g depois de cozinhado.\nA maioria das pessoas não chega a este valor.\nPrefira peixe cozido, assado ou grelhado ao frito.\nO peixe gordo é um bom hábito alimentar, não um tratamento para a próstata.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #sardinha #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "GmBkdyYr9KJHYqxg8",
+    "L8whchmjLjhRvns3o",
+    "tf8TkoYT9WS4oZ66W"
+   ]
   },
   {
    "data": "2026-12-16",
@@ -2114,7 +2245,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "HIFU: o dia do tratamento e a recuperação\nO HIFU usa ultrassons focados para aquecer e destruir células cancerosas dentro da próstata.\nO HIFU focal demora entre 1 e 2 horas e a maioria dos homens vai para casa no mesmo dia.\nA sonda urinária costuma ficar até cerca de uma semana.\nA eficácia do HIFU além dos 10 anos ainda não é conhecida.\nSe não conseguir urinar de todo, contacte o centro ou vá às urgências.\nFonte: Prostate Cancer UK e Macmillan (RU). A disponibilidade em Portugal deve ser confirmada com o urologista.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #HIFU #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "yvpZpcyYy9NuFNKrn",
+    "KbHheQXdMajABpGS5",
+    "TwQQSNC4a3WaekYKB"
+   ]
   },
   {
    "data": "2026-12-16",
@@ -2129,8 +2265,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Diário miccional: como preencher\nO diário regista as horas a que urina, a quantidade, as perdas e o que bebe.\nFaz-se, no mínimo, durante 3 dias, de dia e de noite.\nMeça com um copo ou jarro graduado; se não conseguir, registe com um visto.\nEscreva tudo o que beber, com a hora.\nLeve a folha preenchida à consulta.\nFonte: NICE e hospitais do NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #diáriomiccional #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-diario-miccional.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-diario-miccional.jpg",
+   "planable_ids": [
+    "WzkzS9BtrZMgiDYZk",
+    "wadT3u49jPXT2XCJb",
+    "FPpMTWdM9ucrHco3f"
+   ]
   },
   {
    "data": "2026-12-17",
@@ -2145,7 +2286,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Vigilância ativa ou espera vigilante?\nVigilância ativa: no hospital, com exames e imagens regulares.\nEspera vigilante: no centro de saúde, com consultas de rotina e análises ao sangue.\nAmbas se aplicam a cancros pequenos que não causam sintomas.\nVigilância ativa não é «não fazer nada»: há consultas e exames regulares.\nPergunte à equipa que exames faz e de quanto em quanto tempo.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #vigilânciaativa #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "GNerd523PMKPMAh6E",
+    "A8SaG545z86KBM6rW",
+    "Wpr8yqnYBnaKMYjdS"
+   ]
   },
   {
    "data": "2026-12-17",
@@ -2167,7 +2313,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Ardor ao urinar: quando ir ao médico\nDor ou ardor ao urinar chama-se disúria: é um sintoma, não um diagnóstico.\nCausas comuns no homem: infeção urinária, prostatite e uretrite.\nFebre, dor nas costas ou no flanco, náuseas ou sangue na urina pedem ajuda depressa.\nTome o antibiótico até ao fim, mesmo que se sinta melhor.\nSe não consegue urinar, é urgência.\nFonte: NHS (RU) e Cleveland Clinic (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #disúria #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "DEeNBFaGmkLyuekkc",
+    "sqxG6jt8q8jJoA8Mb",
+    "pgqPmGMjQPkXP3xR8"
+   ]
   },
   {
    "data": "2026-12-17",
@@ -2182,8 +2333,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Engordei na hormonoterapia: por onde começar\nA hormonoterapia baixa a testosterona e pode causar perda de músculo e ganho de peso na cintura.\nContinue a tomar a hormonoterapia, mesmo que tenha engordado.\nA Macmillan sugere perder 0,5 a 1 kg por semana, ou 5 a 10% do peso em 3 a 6 meses.\nMeta geral de atividade: 30 minutos, 5 dias por semana.\nEvite dietas radicais e fale com a equipa antes de mudar muito a alimentação.\nFonte: Macmillan, Prostate Cancer UK e Cancer Research UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #hormonoterapia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-peso-hormonoterapia.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-peso-hormonoterapia.jpg",
+   "planable_ids": [
+    "QWXMPaMp5ARiNCf5v",
+    "ZLSs6JzkywPFXg77G",
+    "2BiQTRXd4jKemLS6f"
+   ]
   },
   {
    "data": "2026-12-18",
@@ -2198,7 +2354,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Acordar de noite para urinar: o que é normal\nÉ normal um adulto acordar uma vez por noite para urinar.\nCom mais de 80 anos, até três vezes por noite pode ainda ser normal.\nExemplo: tomar a última bebida às 20h em vez de às 22h.\nMarque consulta se se levanta mais do que o esperado para a sua idade ou se isso o incomoda.\nSangue na urina, dor ao urinar ou não conseguir urinar: ajuda urgente.\nFonte: NHS e BAUS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #noctúria #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "2K6Ge7YELNhHBcko6",
+    "ZkTRck3aoeykX2smP",
+    "BTzYcgrnszZnghYDp"
+   ]
   },
   {
    "data": "2026-12-18",
@@ -2220,7 +2381,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Hormonoterapia e ossos: cálcio, sol e exercício\nA perda de osso é mais rápida nos primeiros 6 a 12 meses de hormonoterapia.\nExercício com carga: caminhadas, jardinagem, subir escadas, tai chi.\nUm adulto precisa, em geral, de 700 mg de cálcio por dia.\nFontes de cálcio: lacticínios, legumes de folha verde, soja e conservas de peixe com espinhas.\nSuplementos de cálcio ou vitamina D: quanto e durante quanto tempo é decisão do médico.\nFonte: Cancer Research UK e Macmillan (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #ossos #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "nfqGiSj2Nvqbf9zPc",
+    "WSwJXsxbY9cwzRDGj",
+    "pNfdQfwaKPbrHDRJY"
+   ]
   },
   {
    "data": "2026-12-18",
@@ -2235,8 +2401,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Hormonoterapia: injeções, comprimidos e duração\nDá-se por injeções ou comprimidos; a remoção dos testículos é uma opção menos comum.\nLeuprorrelina e goserrelina dão-se de 4 em 4 ou de 12 em 12 semanas.\nA bicalutamida toma-se em comprimido, uma vez por dia.\nA equipa vigia o tratamento com análises de PSA.\nNunca deixe o tratamento por sua conta: decida sempre com o médico.\nFonte: Cancer Research UK e Macmillan (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #hormonoterapia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-hormonoterapia-formas.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-hormonoterapia-formas.jpg",
+   "planable_ids": [
+    "JwC9zMcAv6q9pgtTX",
+    "Rc3RfQ58qHdtcoSro",
+    "2GwZr2YuoJxD9bCp5"
+   ]
   },
   {
    "data": "2026-12-19",
@@ -2251,7 +2422,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Beber menos à noite, mas não cortar de mais\nA cafeína (café, chá, cola) aumenta a produção de urina e pode irritar a bexiga.\nO álcool também pode fazer urinar mais vezes.\nLimite do NHS: 14 unidades de álcool por semana.\nBeba menos nas horas antes de se deitar e o suficiente no resto do dia.\nEstas medidas não tratam a próstata aumentada: ajudam a controlar sintomas.\nFonte: NHS (RU). As unidades de álcool são britânicas. As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #hidratação #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "d5AjGxBhmfdsuzsmp",
+    "anJaAguMhcoDB8jEL",
+    "SWkNmTMtZ5RZtrBWP"
+   ]
   },
   {
    "data": "2026-12-19",
@@ -2273,7 +2449,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Cancro da próstata: o mapa das opções\nO cancro da próstata nem sempre precisa de tratamento imediato.\nAs opções incluem cirurgia, radioterapia, hormonoterapia e quimioterapia, isoladas ou combinadas.\nA cirurgia remove a próstata e pode causar perda de urina e disfunção erétil.\nHIFU e crioterapia podem não estar disponíveis em todo o lado.\nOs tratamentos podem ter efeitos secundários graves e duradouros: peça que lhe expliquem os riscos.\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #cancrodaprostata #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "8p2obkXjtgydm7Kxd",
+    "bEYCWh32MA8gzbdht",
+    "vba7dH4sfiqWqE9kK"
+   ]
   },
   {
    "data": "2026-12-19",
@@ -2288,8 +2469,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Próstata aumentada: quando é perigosa\nA próstata aumentada é muito comum e, em regra, não é grave.\nNão é cancro e não aumenta o risco de ter cancro da próstata.\nComplicações raras: retenção de urina, infeções, pedras na bexiga, sangue na urina e lesão nos rins.\nRetenção aguda: cerca de 1 em cada 100 homens com próstata aumentada por ano.\nSe de repente não consegue urinar, procure ajuda urgente.\nFonte: NHS (RU) e NIDDK (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #próstataaumentada #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-prostata-aumentada-perigosa.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-prostata-aumentada-perigosa.jpg",
+   "planable_ids": [
+    "hjpTvMzqihrLfgv6q",
+    "HbCrm9Pa54Y48jCx2",
+    "WyuJivqrG5mxdm6NJ"
+   ]
   },
   {
    "data": "2026-12-20",
@@ -2304,7 +2490,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Pedras na bexiga: o elo com a próstata\nSintomas: dor na parte baixa da barriga, dor ao urinar, urinar mais vezes, sangue na urina.\nAlgumas pedras pequenas saem sozinhas; beber bastante água ajuda.\nAs maiores costumam ser partidas e retiradas por cistoscópio, sem cortes.\nTirar a pedra não basta: a causa de fundo também tem de ser tratada.\nFebre, arrepios, sangue na urina ou dor intensa: ajuda urgente.\nFonte: NHS (RU) e MedlinePlus (EUA). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #bexiga #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "BLdGDXGvKaTmaYAfR",
+    "PNb29xormjAJ6yDqE",
+    "h6jbn8P6NNTXPkQxc"
+   ]
   },
   {
    "data": "2026-12-20",
@@ -2326,7 +2517,12 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Prostatite: aguda, crónica e urgências\nA prostatite é a inflamação da próstata, geralmente causada por infeção. Não é cancro.\nSintomas: dor ao urinar, dor genital ou anal, dor ao ejacular e febre.\nA forma aguda trata-se com antibióticos, tomados até ao fim.\nProstatite crónica: sintomas durante 3 meses ou mais.\nSem melhoria ao fim de 48 horas de antibiótico, ou a piorar: ajuda urgente (SNS 24: 808 24 24 24).\nFonte: NHS (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #prostatite #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "3qPLWp2amNJE6xuZF",
+    "4bkFZMWeG4gW94Tye",
+    "r23axvGQDh6vRr7ib"
+   ]
   },
   {
    "data": "2026-12-20",
@@ -2341,8 +2537,13 @@
    ],
    "commit": "489a7d3161570d824e55bb873648cf22b76fa987",
    "legenda": "Urinar muito de noite? Pode não ser só a próstata\nUrinar mais, sobretudo à noite, e ter muita sede estão entre os sinais mais comuns de diabetes.\nCansaço fora do normal e perda de peso sem querer também são sintomas comuns.\nNos homens, os sintomas da diabetes confundem-se com os da próstata aumentada.\nAs infeções urinárias são mais frequentes em quem tem diabetes.\nMuita sede, cansaço, vómitos, dor de barriga ou confusão: emergência, ligue 112.\nFonte: NIDDK e Mayo Clinic (EUA), NHS e Diabetes UK (RU). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #diabetes #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-diabetes-urinar-noite.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-diabetes-urinar-noite.jpg",
+   "planable_ids": [
+    "7hREHKvhrFeLRhTca",
+    "caKAKuNZAdGoE3LPR",
+    "EfFfeDzebLaxGFx9B"
+   ]
   }
  ]
 }
