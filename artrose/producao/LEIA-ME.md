@@ -29,3 +29,13 @@ Igual ao do prostata.pt (ver `producao/LEIA-ME.md`), mas com estes temas:
 - Não afirmar que suplementos (glucosamina, condroitina, colagénio, curcuma) funcionam ou não, além do que o artigo publicado diz.
 - Legendas: primeira linha = título; 3 a 5 linhas curtas com factos (uma frase por linha); linha da fonte; fecho «Saiba mais em artrose.pt (link na bio).» (ou «Faça o teste em artrose.pt (link na bio).» se o teste estiver publicado) e «Informação geral. Não substitui a consulta com um médico.»; hashtags `#artrose`, uma ou duas do tema, `#artrosept`.
 - Escrever «e-mail» com hífen, se aparecer. Sem travessões longos (usar «-»).
+
+## Música dos vídeos (regra do Marco, 14/12/2026)
+
+A música tem de variar. Em cada vídeo, pôr no spec o campo `"musica"` (0 a 7, um dos 8 presets do render.py) e um `"bpm"` (entre 88 e 124).
+Nunca repetir o preset do vídeo anterior: ver o último `"musica"` na fila/fila.json e escolher outro; numa semana, usar presets diferentes nos 7 vídeos sempre que possível.
+Guardar o preset usado no campo `musica` da entrada da fila.
+
+## Ligações de media
+
+Se o jsDelivr der 403 num ficheiro acabado de enviar, usar para os .jpg o URL raw.githubusercontent.com/ernesto978/media-prosta/<SHA>/artrose/m/<ficheiro>. Os .mp4 continuam no jsDelivr@SHA.
