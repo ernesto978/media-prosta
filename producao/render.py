@@ -175,70 +175,19 @@ def scene_frame(p, sc, out, cover=False):
     img.save(out)
 
 
-# Predefinições musicais: cada vídeo usa uma diferente (escolhida pelo campo "musica" do spec ou, por omissão, pelo nome da peça).
-MAJ, MIN, SUS = [1, 1.26, 1.5], [1, 1.2, 1.5], [1, 1.335, 1.5]
-PRESETS = [
-    dict(roots=[196.0, 220.0, 174.61, 196.0], ch=[MAJ, MIN, MAJ, MAJ], arp=[1, 1.26, 1.5, 2, 1.5, 1.26, 1, 1.26], wave="sine"),
-    dict(roots=[220.0, 174.61, 130.81, 196.0], ch=[MIN, MAJ, MAJ, MAJ], arp=[1, 1.5, 2, 1.5, 1.2, 1.5, 1, 1.2], wave="tri"),
-    dict(roots=[174.61, 196.0, 220.0, 196.0], ch=[MAJ, MAJ, MIN, MAJ], arp=[2, 1.5, 1.26, 1, 1.26, 1.5, 2, 1.5], wave="sine"),
-    dict(roots=[146.83, 196.0, 164.81, 220.0], ch=[MIN, MAJ, MIN, MAJ], arp=[1, 1.2, 1.5, 1.2, 2, 1.5, 1.2, 1.5], wave="tri"),
-    dict(roots=[130.81, 174.61, 196.0, 164.81], ch=[MAJ, MAJ, SUS, MIN], arp=[1, 1.26, 1.5, 1.26, 2, 1.26, 1.5, 1.26], wave="soft"),
-    dict(roots=[196.0, 164.81, 174.61, 130.81], ch=[MAJ, MIN, MAJ, MAJ], arp=[1.5, 1, 1.26, 1.5, 2, 1.5, 1.26, 1], wave="sine"),
-    dict(roots=[164.81, 146.83, 130.81, 146.83], ch=[MIN, MIN, MAJ, MIN], arp=[1, 1.2, 1.5, 2, 1.5, 1.2, 1.5, 1.2], wave="soft"),
-    dict(roots=[220.0, 196.0, 174.61, 196.0], ch=[MAJ, MAJ, MAJ, MAJ], arp=[1, 1.5, 1.26, 2, 1, 1.5, 1.26, 2], wave="tri"),
-]
+# Música: faixas reais em <repo>/musica/ (escolhidas pelo Marco a 14/12/2026). Ver musica/escolha.py.
+sys.path.insert(0, os.path.join(HERE, "..", "..", "musica") if os.path.basename(os.path.dirname(HERE)) == "artrose" else os.path.join(HERE, "..", "musica"))
+import escolha
 
 
-def _osc(kind, f, tt):
-    ph = 2 * np.pi * f * tt
-    if kind == "tri":
-        return (2 / np.pi) * np.arcsin(np.sin(ph))
-    if kind == "soft":
-        return np.sin(ph) + 0.25 * np.sin(2 * ph)
-    return np.sin(ph)
-
-
-def music(path, dur, bpm, seed=0):
-    sr = 44100
-    n = int(sr * dur)
-    t = np.arange(n) / sr
-    beat = 60.0 / bpm
-    out = np.zeros(n)
-    pr = PRESETS[seed % len(PRESETS)]
-    roots, chords, arp, wv = pr["roots"], pr["ch"], pr["arp"], pr["wave"]
-    def env(length, a=0.01, r=0.12):
-        e = np.ones(length)
-        na, nr = int(a * sr), int(r * sr)
-        e[:na] = np.linspace(0, 1, na)
-        e[-nr:] = np.linspace(1, 0, nr)
-        return e
-    nb = int(dur / beat) + 1
-    for b in range(nb):
-        s = int(b * beat * sr)
-        bar = (b // 4) % 4
-        root = roots[bar]
-        L = int(beat * sr * 0.9)
-        if s + L > n:
-            break
-        tt = np.arange(L) / sr
-        if b % 2 == 0:  # baixo
-            out[s:s + L] += 0.30 * _osc(wv, root / 2, tt) * env(L)
-        if b % 2 == 1:  # acorde em contratempo
-            for r_ in chords[bar]:
-                out[s:s + L] += 0.07 * _osc(wv, root * r_, tt) * env(L, r=0.2)
-        for k in range(2):  # arpejo em colcheias
-            s2 = s + int(k * beat / 2 * sr)
-            L2 = int(beat / 2 * sr * 0.85)
-            if s2 + L2 > n:
-                break
-            tt2 = np.arange(L2) / sr
-            f = root * 2 * arp[(b * 2 + k) % 8]
-            out[s2:s2 + L2] += 0.09 * _osc(wv, f, tt2) * env(L2, r=0.08)
-    out *= np.minimum(1, np.minimum(t / 1.0, (dur - t) / 1.5))
-    out = np.clip(out / max(1e-6, np.abs(out).max()) * 0.55, -1, 1)
-    with wave.open(path, "w") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
-        w.writeframes((out * 32767).astype("<i2").tobytes())
+def music(path, dur, p):
+    """Corta a faixa escolhida para a duração do vídeo, com entrada e saída suaves."""
+    faixa, ini = escolha.escolhe("prostata", data=p.get("data"), chave=p["chave"], faixa=p.get("faixa"))
+    p["_faixa"] = os.path.basename(faixa)
+    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-ss", f"{ini:.2f}", "-stream_loop", "-1", "-i", faixa,
+                    "-t", f"{dur:.2f}", "-af", f"volume=0.8,afade=t=in:d=0.4,afade=t=out:st={max(0, dur - 1.5):.2f}:d=1.5",
+                    "-ar", "44100", "-ac", "2", path], check=True)
+    print("   música:", p["_faixa"], "a partir de", ini, "s")
 
 
 def render_video(p, out, tmp):
@@ -261,7 +210,7 @@ def render_video(p, out, tmp):
         filt.append(f"{cur}[{i}:v]xfade=transition=fade:duration={xd}:offset={off - xd:.2f}[v{i}]")
         cur = f"[v{i}]"
     total = off + durs[-1]
-    music(f"{tmp}/m.wav", total, p.get("bpm", 112), p.get("musica", zlib.crc32(p["chave"].encode())))
+    music(f"{tmp}/m.wav", total, p)
     # barra de progresso
     bar = Image.new("RGB", (1080, 12), CREAM)
     bar.save(f"{tmp}/bar.png")

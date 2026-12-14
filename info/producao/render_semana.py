@@ -5,7 +5,7 @@ Saída (nomes finais, prontos a publicar):
   infoimobiliaria-AAAAMMDD-video-N.mp4  (+ -capa.jpg, só para ver)
   infoimobiliaria-AAAAMMDD-carrossel-N.jpg e infoimobiliaria-AAAAMMDD-imagem.jpg (1080x1350)
   versões para stories (1080x1920): ...-story.jpg
-Os vídeos levam música (volume 0,35) e a capa é o fotograma dos 3 s."""
+Os vídeos levam música (volume 0,35, faixas de <repo>/musica/) e a capa é o fotograma dos 3 s."""
 import sys, os, importlib, re
 from PIL import Image
 import engine as e
@@ -32,13 +32,11 @@ def _pad(spec, im):
     m = (spec.get("fundo") or {}).get("modo", "solido")
     return (17, 30, 54) if m in ("foto", "navy") else e.BG[spec["series"]]
 HERE = os.path.dirname(os.path.abspath(__file__))
-M = sorted(os.listdir(os.path.join(HERE, "musica")))
-T = [os.path.join(HERE, "musica", m) for m in M]
-import subprocess
-def _dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
-def musica(vi):
-    """faixa e ponto de partida: roda as faixas e muda o trecho a cada volta, para os vídeos não soarem sempre iguais"""
-    t = T[vi % len(T)]; return t, (vi // len(T) * 23 + (vi % len(T)) * 11) % int(_dur(t))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "musica"))
+import escolha  # faixas reais em <repo>/musica/ (escolhidas pelo Marco a 14/12/2026)
+def musica(d, n):
+    """faixa e ponto de partida pela data de publicação e n.º do vídeo no dia: nunca a mesma faixa em vídeos seguidos"""
+    return escolha.escolhe("info", data=f"{d[:4]}-{d[4:6]}-{d[6:]}", n=int(n) - 1)
 def nome(k, suf):
     m = re.fullmatch(r"(\d{8})(v[123]|c|i)", k)
     assert m, f"chave inválida: {k}"
@@ -59,6 +57,6 @@ for k, spec in D.items():
     else:
         n = t[1]
         f = os.path.join(out, f"infoimobiliaria-{d}-video-{n}.mp4")
-        _t, _s = musica(vi); dur = e.render_video(spec, f, audio=_t, audio_start=_s); vi += 1
+        _t, _s = musica(d, n); print('   música:', os.path.basename(_t), _s); dur = e.render_video(spec, f, audio=_t, audio_start=_s); vi += 1
         print(k, round(dur, 1), "s", flush=True)
 print("FIM")

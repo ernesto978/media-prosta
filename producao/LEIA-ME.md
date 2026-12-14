@@ -1,6 +1,6 @@
 # Produção de peças para as redes do prostata.pt
 
-Método para criar imagens (1080x1350), carrosséis (1080x1350, 6 a 8 slides) e vídeos (1080x1920, com capa de 0,6 s e música gerada por código).
+Método para criar imagens (1080x1350), carrosséis (1080x1350, 6 a 8 slides) e vídeos (1080x1920, com capa de 0,6 s e música real da pasta `musica/` na raiz do repositório).
 
 ## Como se usa
 1. Escrever um `spec.json` (formato abaixo) numa pasta de trabalho, com as fotos de fundo ao lado.
@@ -15,12 +15,13 @@ Método para criar imagens (1080x1350), carrosséis (1080x1350, 6 a 8 slides) e 
   "titulo":"...","texto":["parágrafo", {"destaque":"parágrafo a creme"}],"fonte":"Fonte: NHS"},
  {"chave":"car-tratamento-x","tipo":"carrossel","tema":"tratamento","fundo":"x.jpg",
   "slides":[{"titulo":"capa"},{"titulo":"2. ...","texto":"..."},{"titulo":"Faça o teste de sintomas em prostata.pt"}]},
- {"chave":"vid-prevencao-y","tipo":"video","tema":"prevencao","fundo":"y.jpg","capa":"Título da capa","bpm":112,
+ {"chave":"vid-prevencao-y","tipo":"video","tema":"prevencao","fundo":"y.jpg","capa":"Título da capa","data":"2026-12-21",
   "cenas":[{"titulo":"...","sub":"...","seg":5},{"titulo":"Faça o teste em prostata.pt","seg":4}]}
 ]}
 ```
 - `tema`: `alimentacao` (verde), `tratamento` (azul), `prevencao` (laranja).
 - Nomes de ficheiro: `img-<tema>-<assunto>.jpg`, `car-<tema>-<assunto>-NN.jpg`, `vid-<tema>-<assunto>.mp4` (a capa sai como `capa-...jpg`).
+- Vídeos: pôr SEMPRE `"data"` (AAAA-MM-DD do dia em que o vídeo sai); o render.py escolhe a faixa de `musica/` por essa data, para nunca repetir em vídeos seguidos. Não usar outras músicas.
 - Os vídeos devem ter 25 a 35 s (cenas de 4 a 6 s). O último slide/cena convida a fazer o teste de sintomas em prostata.pt.
 
 ## Fotos de fundo

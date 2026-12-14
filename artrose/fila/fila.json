@@ -1,444 +1,444 @@
 {
-  "nota": "Fila das peças de redes do artrose.pt. Criadas ao domingo (estado pronto), agendadas no Planable à segunda (estado agendado).",
-  "pecas": [
-    {
-      "data": "2026-12-14",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-14T19:30:00Z",
-      "tipo": "video",
-      "tema": "diaadia",
-      "assunto": "4 mitos sobre a artrose",
-      "fonte_site": "o-que-e-a-artrose",
-      "ficheiros": [
-        "vid-diaadia-mitos-artrose.mp4"
-      ],
-      "commit": "1cadf3687a049115a3468c2456c455e0c99cfc45",
-      "musica": 0,
-      "titulo_youtube": "4 mitos sobre a artrose que convém esquecer",
-      "estado": "agendado",
-      "planable_ids": [
-        "cH3JzpiK2zwRSE4kD",
-        "bCvsyrgGMChmEm2oQ",
-        "4egYNThaxwng6b6CJ",
-        "qwiDhr4NSMFQ3tpix"
-      ],
-      "legenda": "4 mitos sobre a artrose\n\"É só da idade.\" A idade conta, mas também o peso, as lesões, a genética e ser mulher.\n\"O melhor é repouso.\" O exercício adaptado é um dos tratamentos principais.\n\"É preciso raio-X.\" Na maioria dos casos, o diagnóstico é clínico.\n\"Acaba sempre em prótese.\" A cirurgia só é necessária numa pequena parte dos casos.\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #mitos #saudearticular #artrosept"
-    },
-    {
-      "data": "2026-12-15",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-15T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "tratamento",
-      "assunto": "Artrose sem raio-X? Muitas vezes, sim",
-      "fonte_site": "como-se-diagnostica-a-artrose",
-      "ficheiros": [
-        "img-tratamento-diagnostico-sem-raiox.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Artrose sem raio-X? Muitas vezes, sim\nNa maior parte dos adultos com mais de 45 anos, a artrose diagnostica-se pela conversa e pela observação.\nOs três critérios: 45 anos ou mais.\nDor que piora com a atividade.\nRigidez da manhã ausente ou de 30 minutos ou menos.\nO raio-X nem sempre ajuda: alterações pequenas podem doer muito e grandes podem doer pouco.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #diagnostico #saudearticular #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "tC4TseTfBJ5E2TbFP",
-        "xLsK2534Z7QnccJab",
-        "zPnworv9fyDNztNnh"
-      ]
-    },
-    {
-      "data": "2026-12-15",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-15T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "exercicio",
-      "assunto": "Artrose da anca: 3 tipos de exercício",
-      "fonte_site": "artrose-da-anca",
-      "ficheiros": [
-        "car-exercicio-anca-tres-tipos-01.jpg",
-        "car-exercicio-anca-tres-tipos-02.jpg",
-        "car-exercicio-anca-tres-tipos-03.jpg",
-        "car-exercicio-anca-tres-tipos-04.jpg",
-        "car-exercicio-anca-tres-tipos-05.jpg",
-        "car-exercicio-anca-tres-tipos-06.jpg",
-        "car-exercicio-anca-tres-tipos-07.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Artrose da anca: 3 tipos de exercício\nFortalecimento muscular pelo menos 2 dias por semana.\nExercício aeróbico 2 horas e 30 minutos por semana, que podem ser repartidas.\nExercícios de amplitude de movimento, regularmente.\nO exercício na água alivia o peso sobre a anca e é uma boa forma de começar.\nFonte: Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #exercicio #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "FQLSG4MjGP368u4YH",
-        "xKJB3F293pwJCaxce",
-        "EmfPL2CXQsbRwNgFN"
-      ]
-    },
-    {
-      "data": "2026-12-15",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-15T19:30:00Z",
-      "tipo": "video",
-      "tema": "alimentacao",
-      "assunto": "Artrose do joelho: cada quilo conta",
-      "fonte_site": "peso-e-artrose",
-      "ficheiros": [
-        "vid-alimentacao-cada-quilo-conta.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Artrose do joelho: cada quilo conta\nNum estudo, cada quilo perdido reduziu cerca de quatro vezes essa quantidade na carga sobre o joelho, em cada passo.\nNo ensaio IDEA, quem perdeu 10% ou mais do peso teve benefícios claros.\nNão precisa de chegar a um peso ideal para sentir diferença.\nAlimentação e exercício juntos são a forma mais estudada de o conseguir.\nFonte: estudos publicados na Arthritis & Rheumatism (2005) e Arthritis Care & Research (2018).\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #artrosedojoelho #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "Artrose do joelho: cada quilo perdido conta",
-      "musica": 3,
-      "planable_ids": [
-        "mW8Kxs6mygntxfikh",
-        "27F8o4vWW5puq8gbS",
-        "SeTFPNvkQukEko3pb",
-        "RLxkYvfiwHLhqzuWH"
-      ]
-    },
-    {
-      "data": "2026-12-16",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-16T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "diaadia",
-      "assunto": "Escadas com artrose do joelho",
-      "fonte_site": "artrose-do-joelho",
-      "ficheiros": [
-        "img-diaadia-escadas-joelho.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Escadas com artrose do joelho\nUse o corrimão.\nSuba com a perna boa primeiro.\nDesça com a perna com dor primeiro.\nUsar o joelho dentro do tolerável faz parte do tratamento.\nFonte: Arthritis UK e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #diaadia #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "YFN5smQknqtQiiRe9",
-        "2ruWbPW8xyqYXDwoz",
-        "ehqmQ7rqsX66w8t34"
-      ]
-    },
-    {
-      "data": "2026-12-16",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-16T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "tratamento",
-      "assunto": "Os 5 degraus do tratamento da artrose",
-      "fonte_site": "tratamento-da-artrose",
-      "ficheiros": [
-        "car-tratamento-cinco-degraus-01.jpg",
-        "car-tratamento-cinco-degraus-02.jpg",
-        "car-tratamento-cinco-degraus-03.jpg",
-        "car-tratamento-cinco-degraus-04.jpg",
-        "car-tratamento-cinco-degraus-05.jpg",
-        "car-tratamento-cinco-degraus-06.jpg",
-        "car-tratamento-cinco-degraus-07.jpg",
-        "car-tratamento-cinco-degraus-08.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Os 5 degraus do tratamento da artrose\n1. Base: exercício, controlo do peso, informação e calçado adequado.\n2. Alívio da dor: cremes anti-inflamatórios, comprimidos, calor ou frio.\n3. Apoio: fisioterapia, palmilhas, joelheiras, bengala, talas.\n4. Infiltrações de corticoide, quando o resto não resulta.\n5. Cirurgia, só num pequeno número de casos.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #tratamento #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "MSxjQPNpZL2br9o8a",
-        "hhjbFGt7Kkft89gWb",
-        "kWuMoBJBhZwBBMawL"
-      ]
-    },
-    {
-      "data": "2026-12-16",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-16T19:30:00Z",
-      "tipo": "video",
-      "tema": "exercicio",
-      "assunto": "Joelho com artrose? Comece pela coxa",
-      "fonte_site": "artrose-do-joelho",
-      "ficheiros": [
-        "vid-exercicio-joelho-coxa.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Joelho com artrose? Comece pela coxa\nFortalecer os músculos da coxa ajuda a proteger o joelho e a reduzir a dor.\nCaminhar, nadar ou andar de bicicleta melhora a condição física.\nA dor pode aumentar um pouco no início, o que não quer dizer que esteja a fazer mal.\nMantenha os exercícios mesmo quando o joelho melhora.\nFonte: Arthritis UK e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #exercicio #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "Artrose do joelho: porque é que a coxa faz diferença",
-      "musica": 5,
-      "planable_ids": [
-        "fuokqwh8kvuhEvtR2",
-        "6QgKALLu7THRQGJQa",
-        "nEXyiPKwDPYKRRfgo",
-        "7YuN9GeTfwrd84dTh"
-      ]
-    },
-    {
-      "data": "2026-12-17",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-17T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "alimentacao",
-      "assunto": "Peixe: 2 vezes por semana",
-      "fonte_site": "cavala-no-forno-batata-doce-brocolos",
-      "ficheiros": [
-        "img-alimentacao-peixe-gordo.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Peixe: 2 vezes por semana\nO NHS aconselha pelo menos 2 porções de peixe por semana, uma delas de peixe gordo.\nCavala, sardinha, salmão e truta contam como peixe gordo.\nNenhum alimento trata a artrose.\nUma alimentação equilibrada ajuda a controlar o peso, que alivia a carga sobre o joelho e a anca.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #alimentacao #peixe #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "AQdAZPMyvwQy4DuZa",
-        "4d3nnm58qfY5uhgu6",
-        "qTBcZemzLSEtpMDZm"
-      ]
-    },
-    {
-      "data": "2026-12-17",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-17T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "diaadia",
-      "assunto": "Artrose: os sinais mais comuns",
-      "fonte_site": "sintomas-da-artrose",
-      "ficheiros": [
-        "car-diaadia-primeiros-sinais-01.jpg",
-        "car-diaadia-primeiros-sinais-02.jpg",
-        "car-diaadia-primeiros-sinais-03.jpg",
-        "car-diaadia-primeiros-sinais-04.jpg",
-        "car-diaadia-primeiros-sinais-05.jpg",
-        "car-diaadia-primeiros-sinais-06.jpg",
-        "car-diaadia-primeiros-sinais-07.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Artrose: os sinais mais comuns\nA dor piora com o esforço e ao fim do dia, e alivia com o repouso.\nA rigidez da manhã costuma ser curta: até cerca de meia hora.\nOs sintomas vão e vêm, com fases melhores e piores.\nUma articulação de repente quente, vermelha e muito inchada deve ser vista com urgência.\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #sintomas #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "nZ6Xb74KbSNFQBJFi",
-        "y5yMES3xNz7LaEB9x",
-        "jN6NKJADhQ6EAWrkt"
-      ]
-    },
-    {
-      "data": "2026-12-17",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-17T19:30:00Z",
-      "tipo": "video",
-      "tema": "tratamento",
-      "assunto": "Infiltrações no joelho: o que saber",
-      "fonte_site": "artrose-do-joelho",
-      "ficheiros": [
-        "vid-tratamento-infiltracoes-joelho.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Infiltrações no joelho: o que saber\nA infiltração de corticoide pode aliviar a dor e o inchaço quando o resto não chega.\nO alívio é temporário: 2 a 10 semanas, segundo o NICE.\nSó pode ser repetida algumas vezes no mesmo joelho.\nO NICE recomenda que o ácido hialurónico não seja oferecido, por falta de boa evidência de benefício.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #tratamento #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "Infiltrações no joelho com artrose: corticoide e ácido hialurónico",
-      "musica": 1,
-      "planable_ids": [
-        "eAjNmEMjmCbRMMoju",
-        "4JrzsLm3H7Goxznf8",
-        "vockunjoFFMPez8JY",
-        "peWZYNRRsTEqmXAPX"
-      ]
-    },
-    {
-      "data": "2026-12-18",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-18T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "exercicio",
-      "assunto": "Mãos com artrose: mexa-as",
-      "fonte_site": "artrose-das-maos",
-      "ficheiros": [
-        "img-exercicio-maos-bola.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Mãos com artrose: mexa-as\nExercícios suaves ajudam a manter as articulações a mexer.\nTambém aliviam a rigidez e melhoram a força.\nApertar uma bola macia pode aliviar o desconforto.\nÁgua morna nas mãos, sobretudo de manhã, ajuda na rigidez.\nFonte: Arthritis UK e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedasmaos #exercicio #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "cgz9aimhX2iKBv6Bf",
-        "K8aqCrhC5MY8zz4x5",
-        "tywcWdEqHXNkY8iwX"
-      ]
-    },
-    {
-      "data": "2026-12-18",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-18T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "tratamento",
-      "assunto": "Medicamentos na artrose do joelho",
-      "fonte_site": "artrose-do-joelho",
-      "ficheiros": [
-        "car-tratamento-medicamentos-joelho-01.jpg",
-        "car-tratamento-medicamentos-joelho-02.jpg",
-        "car-tratamento-medicamentos-joelho-03.jpg",
-        "car-tratamento-medicamentos-joelho-04.jpg",
-        "car-tratamento-medicamentos-joelho-05.jpg",
-        "car-tratamento-medicamentos-joelho-06.jpg",
-        "car-tratamento-medicamentos-joelho-07.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Medicamentos na artrose do joelho\nO anti-inflamatório em creme ou gel é o primeiro passo recomendado pelo NICE no joelho.\nOs comprimidos usam-se na menor dose e pelo menor tempo possíveis, com proteção do estômago.\nO paracetamol não é recomendado por rotina, porque o benefício é pequeno.\nOs opioides fortes são desaconselhados.\nFale com o médico ou o farmacêutico antes de tomar qualquer medicamento.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #medicamentos #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "g3a9MkyGota5MzZ6f",
-        "FSNaNzAQe63Kem8De",
-        "t3SawQTXCejY4aChD"
-      ]
-    },
-    {
-      "data": "2026-12-18",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-18T19:30:00Z",
-      "tipo": "video",
-      "tema": "diaadia",
-      "assunto": "Artrose da anca: onde dói?",
-      "fonte_site": "artrose-da-anca",
-      "ficheiros": [
-        "vid-diaadia-anca-onde-doi.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Artrose da anca: onde dói?\nA dor sente-se sobretudo na virilha.\nTambém na nádega e na parte de baixo das costas.\nPode descer pela coxa até ao joelho.\nPode custar calçar meias e sapatos ou entrar e sair do carro.\nFonte: Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #coxartrose #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "Artrose da anca: onde dói e que sinais notar",
-      "musica": 6,
-      "planable_ids": [
-        "saKgAtSgerxncLtyx",
-        "xpFe2XZppmYovp6p7",
-        "gowCqWn2nejtzKe5u",
-        "iDiYDgcJfbyy23CtA"
-      ]
-    },
-    {
-      "data": "2026-12-19",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-19T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "tratamento",
-      "assunto": "Prótese do joelho: menos comum do que parece",
-      "fonte_site": "artrose-do-joelho",
-      "ficheiros": [
-        "img-tratamento-protese-1-em-10.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Prótese do joelho: menos comum do que parece\nSó cerca de 1 em cada 10 pessoas com artrose do joelho chega a fazer uma prótese.\nConsidera-se quando os sintomas afetam muito a vida e o tratamento sem cirurgia não resulta.\nAté 8 em cada 10 próteses do joelho podem durar 25 anos.\nFonte: Arthritis UK e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #protese #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "9Sijj9xxpDFtQFXCu",
-        "EcfSgcWiMKf62AGdu",
-        "LJDJQsWAng3NqpLKb"
-      ]
-    },
-    {
-      "data": "2026-12-19",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-19T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "alimentacao",
-      "assunto": "Quanto peso perder? Faça as contas",
-      "fonte_site": "peso-e-artrose",
-      "ficheiros": [
-        "car-alimentacao-quanto-perder-01.jpg",
-        "car-alimentacao-quanto-perder-02.jpg",
-        "car-alimentacao-quanto-perder-03.jpg",
-        "car-alimentacao-quanto-perder-04.jpg",
-        "car-alimentacao-quanto-perder-05.jpg",
-        "car-alimentacao-quanto-perder-06.jpg",
-        "car-alimentacao-quanto-perder-07.jpg",
-        "car-alimentacao-quanto-perder-08.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Quanto peso perder? Faça as contas\nCom 70 kg, 10% são 7 kg.\nCom 90 kg, 10% são 9 kg.\nNo ensaio IDEA, quem perdeu 10% ou mais do peso teve benefícios claros, ao longo de 18 meses.\nDefina um objetivo realista com o médico, o enfermeiro de família ou um nutricionista.\nFonte: Arthritis Care & Research (2018) e NIH (EUA).\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #alimentacao #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "3eLGF4L7TweHqBWhL",
-        "Gb7gAkhAg24oX9NpP",
-        "2wuiuaENd5ZKk3vcc"
-      ]
-    },
-    {
-      "data": "2026-12-19",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-19T19:30:00Z",
-      "tipo": "video",
-      "tema": "diaadia",
-      "assunto": "O frio piora a artrose?",
-      "fonte_site": "sintomas-da-artrose",
-      "ficheiros": [
-        "vid-diaadia-frio-artrose.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "O frio piora a artrose?\nMuitas pessoas notam mais dor com o tempo frio e húmido.\nO frio não causa artrose nem muda a sua evolução a longo prazo.\nCalor para a dor e a rigidez, frio para o inchaço.\nSempre embrulhados num pano.\nFonte: NHS, NICE e Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #inverno #diaadia #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "O frio piora a artrose? O que se sabe e o que ajuda",
-      "musica": 2,
-      "planable_ids": [
-        "E4oe3HcR6BXy8ynkg",
-        "nZfuWtQMisNsLGvCg",
-        "v6vmyWbWRQm9SSB2h",
-        "6BpTh55tmRuNWKmiS"
-      ]
-    },
-    {
-      "data": "2026-12-20",
-      "hora_lisboa": "10:30",
-      "scheduledAt_utc": "2026-12-20T10:30:00Z",
-      "tipo": "imagem",
-      "tema": "tratamento",
-      "assunto": "Isto não é típico da artrose",
-      "fonte_site": "sintomas-da-artrose",
-      "ficheiros": [
-        "img-tratamento-sinais-urgencia.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Isto não é típico da artrose\nUma articulação de repente quente, vermelha e muito inchada deve ser vista com urgência.\nFebre com dor numa articulação pode indicar uma infeção.\nA artrose não dá febre.\nEm caso de dúvida, ligue para o SNS 24 (808 24 24 24).\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #sintomas #saude #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "yoRo46A2zSwsobWr4",
-        "SRz3ypZXKgu8tGvyi",
-        "uYtRh5ZgGYXou8oWG"
-      ]
-    },
-    {
-      "data": "2026-12-20",
-      "hora_lisboa": "14:00",
-      "scheduledAt_utc": "2026-12-20T14:00:00Z",
-      "tipo": "carrossel",
-      "tema": "exercicio",
-      "assunto": "Com artrose, mexer faz parte do tratamento",
-      "fonte_site": "o-que-e-a-artrose",
-      "ficheiros": [
-        "car-exercicio-mexer-faz-parte-01.jpg",
-        "car-exercicio-mexer-faz-parte-02.jpg",
-        "car-exercicio-mexer-faz-parte-03.jpg",
-        "car-exercicio-mexer-faz-parte-04.jpg",
-        "car-exercicio-mexer-faz-parte-05.jpg",
-        "car-exercicio-mexer-faz-parte-06.jpg",
-        "car-exercicio-mexer-faz-parte-07.jpg"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Com artrose, mexer faz parte do tratamento\nO exercício adaptado é um dos tratamentos principais.\nO repouso prolongado enfraquece os músculos.\nA atividade moderada fortalece os músculos e não acelera a artrose.\nCaminhar, nadar ou andar de bicicleta são boas opções.\nFonte: NHS, NICE e Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #exercicio #artrosept",
-      "estado": "agendado",
-      "planable_ids": [
-        "qxQwZoAExFTFcM4L6",
-        "pF9kE9BSq5df934ge",
-        "KPZQSR8tbaD5nDTTE"
-      ]
-    },
-    {
-      "data": "2026-12-20",
-      "hora_lisboa": "19:30",
-      "scheduledAt_utc": "2026-12-20T19:30:00Z",
-      "tipo": "video",
-      "tema": "alimentacao",
-      "assunto": "Cavala no forno, num só tabuleiro",
-      "fonte_site": "cavala-no-forno-batata-doce-brocolos",
-      "ficheiros": [
-        "vid-alimentacao-cavala-tabuleiro.mp4"
-      ],
-      "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
-      "legenda": "Cavala no forno, num só tabuleiro\nForno a 200 °C: batata-doce e cebola 15 minutos.\nJunte os brócolos e a cavala temperada com alho, limão e ervas.\nMais 15 a 20 minutos, até o peixe se soltar com facilidade.\nDá 2 doses em cerca de 40 minutos.\nNenhum alimento trata a artrose, mas peixe gordo, legumes e pouco sal fazem parte de uma alimentação equilibrada.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #receitas #peixe #artrosept",
-      "estado": "agendado",
-      "titulo_youtube": "Cavala no forno com batata-doce e brócolos: receita simples num tabuleiro",
-      "musica": 4,
-      "planable_ids": [
-        "3mzLTmzaYsrW5kjnP",
-        "kfSqPWpqi4TiMhLmE",
-        "mFW4vFL3Hysy8rMJg",
-        "SHhFaG5eKkGCoc5ha"
-      ]
-    }
-  ]
+ "nota": "Fila das peças de redes do artrose.pt. Criadas ao domingo (estado pronto), agendadas no Planable à segunda (estado agendado).",
+ "pecas": [
+  {
+   "data": "2026-12-14",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-14T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "4 mitos sobre a artrose",
+   "fonte_site": "o-que-e-a-artrose",
+   "ficheiros": [
+    "vid-diaadia-mitos-artrose.mp4"
+   ],
+   "commit": "1cadf3687a049115a3468c2456c455e0c99cfc45",
+   "musica": "11-audioknap-emotional-648199.mp3",
+   "titulo_youtube": "4 mitos sobre a artrose que convém esquecer",
+   "estado": "agendado",
+   "planable_ids": [
+    "cH3JzpiK2zwRSE4kD",
+    "bCvsyrgGMChmEm2oQ",
+    "4egYNThaxwng6b6CJ",
+    "qwiDhr4NSMFQ3tpix"
+   ],
+   "legenda": "4 mitos sobre a artrose\n\"É só da idade.\" A idade conta, mas também o peso, as lesões, a genética e ser mulher.\n\"O melhor é repouso.\" O exercício adaptado é um dos tratamentos principais.\n\"É preciso raio-X.\" Na maioria dos casos, o diagnóstico é clínico.\n\"Acaba sempre em prótese.\" A cirurgia só é necessária numa pequena parte dos casos.\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #mitos #saudearticular #artrosept"
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-15T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Artrose sem raio-X? Muitas vezes, sim",
+   "fonte_site": "como-se-diagnostica-a-artrose",
+   "ficheiros": [
+    "img-tratamento-diagnostico-sem-raiox.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Artrose sem raio-X? Muitas vezes, sim\nNa maior parte dos adultos com mais de 45 anos, a artrose diagnostica-se pela conversa e pela observação.\nOs três critérios: 45 anos ou mais.\nDor que piora com a atividade.\nRigidez da manhã ausente ou de 30 minutos ou menos.\nO raio-X nem sempre ajuda: alterações pequenas podem doer muito e grandes podem doer pouco.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #diagnostico #saudearticular #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "tC4TseTfBJ5E2TbFP",
+    "xLsK2534Z7QnccJab",
+    "zPnworv9fyDNztNnh"
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-15T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "exercicio",
+   "assunto": "Artrose da anca: 3 tipos de exercício",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "car-exercicio-anca-tres-tipos-01.jpg",
+    "car-exercicio-anca-tres-tipos-02.jpg",
+    "car-exercicio-anca-tres-tipos-03.jpg",
+    "car-exercicio-anca-tres-tipos-04.jpg",
+    "car-exercicio-anca-tres-tipos-05.jpg",
+    "car-exercicio-anca-tres-tipos-06.jpg",
+    "car-exercicio-anca-tres-tipos-07.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Artrose da anca: 3 tipos de exercício\nFortalecimento muscular pelo menos 2 dias por semana.\nExercício aeróbico 2 horas e 30 minutos por semana, que podem ser repartidas.\nExercícios de amplitude de movimento, regularmente.\nO exercício na água alivia o peso sobre a anca e é uma boa forma de começar.\nFonte: Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #exercicio #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "FQLSG4MjGP368u4YH",
+    "xKJB3F293pwJCaxce",
+    "EmfPL2CXQsbRwNgFN"
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-15T19:30:00Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "Artrose do joelho: cada quilo conta",
+   "fonte_site": "peso-e-artrose",
+   "ficheiros": [
+    "vid-alimentacao-cada-quilo-conta.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Artrose do joelho: cada quilo conta\nNum estudo, cada quilo perdido reduziu cerca de quatro vezes essa quantidade na carga sobre o joelho, em cada passo.\nNo ensaio IDEA, quem perdeu 10% ou mais do peso teve benefícios claros.\nNão precisa de chegar a um peso ideal para sentir diferença.\nAlimentação e exercício juntos são a forma mais estudada de o conseguir.\nFonte: estudos publicados na Arthritis & Rheumatism (2005) e Arthritis Care & Research (2018).\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #artrosedojoelho #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "Artrose do joelho: cada quilo perdido conta",
+   "musica": "12-alexzavesa-light-house-main-version-648459.mp3",
+   "planable_ids": [
+    "mW8Kxs6mygntxfikh",
+    "27F8o4vWW5puq8gbS",
+    "SeTFPNvkQukEko3pb",
+    "RLxkYvfiwHLhqzuWH"
+   ]
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-16T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "diaadia",
+   "assunto": "Escadas com artrose do joelho",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "img-diaadia-escadas-joelho.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Escadas com artrose do joelho\nUse o corrimão.\nSuba com a perna boa primeiro.\nDesça com a perna com dor primeiro.\nUsar o joelho dentro do tolerável faz parte do tratamento.\nFonte: Arthritis UK e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #diaadia #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "YFN5smQknqtQiiRe9",
+    "2ruWbPW8xyqYXDwoz",
+    "ehqmQ7rqsX66w8t34"
+   ]
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-16T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Os 5 degraus do tratamento da artrose",
+   "fonte_site": "tratamento-da-artrose",
+   "ficheiros": [
+    "car-tratamento-cinco-degraus-01.jpg",
+    "car-tratamento-cinco-degraus-02.jpg",
+    "car-tratamento-cinco-degraus-03.jpg",
+    "car-tratamento-cinco-degraus-04.jpg",
+    "car-tratamento-cinco-degraus-05.jpg",
+    "car-tratamento-cinco-degraus-06.jpg",
+    "car-tratamento-cinco-degraus-07.jpg",
+    "car-tratamento-cinco-degraus-08.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Os 5 degraus do tratamento da artrose\n1. Base: exercício, controlo do peso, informação e calçado adequado.\n2. Alívio da dor: cremes anti-inflamatórios, comprimidos, calor ou frio.\n3. Apoio: fisioterapia, palmilhas, joelheiras, bengala, talas.\n4. Infiltrações de corticoide, quando o resto não resulta.\n5. Cirurgia, só num pequeno número de casos.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #tratamento #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "MSxjQPNpZL2br9o8a",
+    "hhjbFGt7Kkft89gWb",
+    "kWuMoBJBhZwBBMawL"
+   ]
+  },
+  {
+   "data": "2026-12-16",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-16T19:30:00Z",
+   "tipo": "video",
+   "tema": "exercicio",
+   "assunto": "Joelho com artrose? Comece pela coxa",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "vid-exercicio-joelho-coxa.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Joelho com artrose? Comece pela coxa\nFortalecer os músculos da coxa ajuda a proteger o joelho e a reduzir a dor.\nCaminhar, nadar ou andar de bicicleta melhora a condição física.\nA dor pode aumentar um pouco no início, o que não quer dizer que esteja a fazer mal.\nMantenha os exercícios mesmo quando o joelho melhora.\nFonte: Arthritis UK e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #exercicio #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "Artrose do joelho: porque é que a coxa faz diferença",
+   "musica": "13-ebunny-celtic-dream-guitar-loop-647116.mp3",
+   "planable_ids": [
+    "fuokqwh8kvuhEvtR2",
+    "6QgKALLu7THRQGJQa",
+    "nEXyiPKwDPYKRRfgo",
+    "7YuN9GeTfwrd84dTh"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-17T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "Peixe: 2 vezes por semana",
+   "fonte_site": "cavala-no-forno-batata-doce-brocolos",
+   "ficheiros": [
+    "img-alimentacao-peixe-gordo.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Peixe: 2 vezes por semana\nO NHS aconselha pelo menos 2 porções de peixe por semana, uma delas de peixe gordo.\nCavala, sardinha, salmão e truta contam como peixe gordo.\nNenhum alimento trata a artrose.\nUma alimentação equilibrada ajuda a controlar o peso, que alivia a carga sobre o joelho e a anca.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #alimentacao #peixe #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "AQdAZPMyvwQy4DuZa",
+    "4d3nnm58qfY5uhgu6",
+    "qTBcZemzLSEtpMDZm"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-17T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Artrose: os sinais mais comuns",
+   "fonte_site": "sintomas-da-artrose",
+   "ficheiros": [
+    "car-diaadia-primeiros-sinais-01.jpg",
+    "car-diaadia-primeiros-sinais-02.jpg",
+    "car-diaadia-primeiros-sinais-03.jpg",
+    "car-diaadia-primeiros-sinais-04.jpg",
+    "car-diaadia-primeiros-sinais-05.jpg",
+    "car-diaadia-primeiros-sinais-06.jpg",
+    "car-diaadia-primeiros-sinais-07.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Artrose: os sinais mais comuns\nA dor piora com o esforço e ao fim do dia, e alivia com o repouso.\nA rigidez da manhã costuma ser curta: até cerca de meia hora.\nOs sintomas vão e vêm, com fases melhores e piores.\nUma articulação de repente quente, vermelha e muito inchada deve ser vista com urgência.\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #sintomas #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "nZ6Xb74KbSNFQBJFi",
+    "y5yMES3xNz7LaEB9x",
+    "jN6NKJADhQ6EAWrkt"
+   ]
+  },
+  {
+   "data": "2026-12-17",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-17T19:30:00Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "Infiltrações no joelho: o que saber",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "vid-tratamento-infiltracoes-joelho.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Infiltrações no joelho: o que saber\nA infiltração de corticoide pode aliviar a dor e o inchaço quando o resto não chega.\nO alívio é temporário: 2 a 10 semanas, segundo o NICE.\nSó pode ser repetida algumas vezes no mesmo joelho.\nO NICE recomenda que o ácido hialurónico não seja oferecido, por falta de boa evidência de benefício.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #tratamento #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "Infiltrações no joelho com artrose: corticoide e ácido hialurónico",
+   "musica": "14-poradovskyi-acoustic-guitar-music-646686.mp3",
+   "planable_ids": [
+    "eAjNmEMjmCbRMMoju",
+    "4JrzsLm3H7Goxznf8",
+    "vockunjoFFMPez8JY",
+    "peWZYNRRsTEqmXAPX"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-18T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "exercicio",
+   "assunto": "Mãos com artrose: mexa-as",
+   "fonte_site": "artrose-das-maos",
+   "ficheiros": [
+    "img-exercicio-maos-bola.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Mãos com artrose: mexa-as\nExercícios suaves ajudam a manter as articulações a mexer.\nTambém aliviam a rigidez e melhoram a força.\nApertar uma bola macia pode aliviar o desconforto.\nÁgua morna nas mãos, sobretudo de manhã, ajuda na rigidez.\nFonte: Arthritis UK e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedasmaos #exercicio #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "cgz9aimhX2iKBv6Bf",
+    "K8aqCrhC5MY8zz4x5",
+    "tywcWdEqHXNkY8iwX"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-18T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Medicamentos na artrose do joelho",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "car-tratamento-medicamentos-joelho-01.jpg",
+    "car-tratamento-medicamentos-joelho-02.jpg",
+    "car-tratamento-medicamentos-joelho-03.jpg",
+    "car-tratamento-medicamentos-joelho-04.jpg",
+    "car-tratamento-medicamentos-joelho-05.jpg",
+    "car-tratamento-medicamentos-joelho-06.jpg",
+    "car-tratamento-medicamentos-joelho-07.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Medicamentos na artrose do joelho\nO anti-inflamatório em creme ou gel é o primeiro passo recomendado pelo NICE no joelho.\nOs comprimidos usam-se na menor dose e pelo menor tempo possíveis, com proteção do estômago.\nO paracetamol não é recomendado por rotina, porque o benefício é pequeno.\nOs opioides fortes são desaconselhados.\nFale com o médico ou o farmacêutico antes de tomar qualquer medicamento.\nFonte: NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #medicamentos #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "g3a9MkyGota5MzZ6f",
+    "FSNaNzAQe63Kem8De",
+    "t3SawQTXCejY4aChD"
+   ]
+  },
+  {
+   "data": "2026-12-18",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-18T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "Artrose da anca: onde dói?",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "vid-diaadia-anca-onde-doi.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Artrose da anca: onde dói?\nA dor sente-se sobretudo na virilha.\nTambém na nádega e na parte de baixo das costas.\nPode descer pela coxa até ao joelho.\nPode custar calçar meias e sapatos ou entrar e sair do carro.\nFonte: Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #coxartrose #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "Artrose da anca: onde dói e que sinais notar",
+   "musica": "15-denis-pavlov-music-jazz-coffee-cozy-soothing-relaxing-atmosphere-642377.mp3",
+   "planable_ids": [
+    "saKgAtSgerxncLtyx",
+    "xpFe2XZppmYovp6p7",
+    "gowCqWn2nejtzKe5u",
+    "iDiYDgcJfbyy23CtA"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-19T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Prótese do joelho: menos comum do que parece",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "img-tratamento-protese-1-em-10.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Prótese do joelho: menos comum do que parece\nSó cerca de 1 em cada 10 pessoas com artrose do joelho chega a fazer uma prótese.\nConsidera-se quando os sintomas afetam muito a vida e o tratamento sem cirurgia não resulta.\nAté 8 em cada 10 próteses do joelho podem durar 25 anos.\nFonte: Arthritis UK e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #protese #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "9Sijj9xxpDFtQFXCu",
+    "EcfSgcWiMKf62AGdu",
+    "LJDJQsWAng3NqpLKb"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-19T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "Quanto peso perder? Faça as contas",
+   "fonte_site": "peso-e-artrose",
+   "ficheiros": [
+    "car-alimentacao-quanto-perder-01.jpg",
+    "car-alimentacao-quanto-perder-02.jpg",
+    "car-alimentacao-quanto-perder-03.jpg",
+    "car-alimentacao-quanto-perder-04.jpg",
+    "car-alimentacao-quanto-perder-05.jpg",
+    "car-alimentacao-quanto-perder-06.jpg",
+    "car-alimentacao-quanto-perder-07.jpg",
+    "car-alimentacao-quanto-perder-08.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Quanto peso perder? Faça as contas\nCom 70 kg, 10% são 7 kg.\nCom 90 kg, 10% são 9 kg.\nNo ensaio IDEA, quem perdeu 10% ou mais do peso teve benefícios claros, ao longo de 18 meses.\nDefina um objetivo realista com o médico, o enfermeiro de família ou um nutricionista.\nFonte: Arthritis Care & Research (2018) e NIH (EUA).\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #alimentacao #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "3eLGF4L7TweHqBWhL",
+    "Gb7gAkhAg24oX9NpP",
+    "2wuiuaENd5ZKk3vcc"
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-19T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "O frio piora a artrose?",
+   "fonte_site": "sintomas-da-artrose",
+   "ficheiros": [
+    "vid-diaadia-frio-artrose.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "O frio piora a artrose?\nMuitas pessoas notam mais dor com o tempo frio e húmido.\nO frio não causa artrose nem muda a sua evolução a longo prazo.\nCalor para a dor e a rigidez, frio para o inchaço.\nSempre embrulhados num pano.\nFonte: NHS, NICE e Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #inverno #diaadia #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "O frio piora a artrose? O que se sabe e o que ajuda",
+   "musica": "16-twisterium-summer-music-649366.mp3",
+   "planable_ids": [
+    "E4oe3HcR6BXy8ynkg",
+    "nZfuWtQMisNsLGvCg",
+    "v6vmyWbWRQm9SSB2h",
+    "6BpTh55tmRuNWKmiS"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-20T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Isto não é típico da artrose",
+   "fonte_site": "sintomas-da-artrose",
+   "ficheiros": [
+    "img-tratamento-sinais-urgencia.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Isto não é típico da artrose\nUma articulação de repente quente, vermelha e muito inchada deve ser vista com urgência.\nFebre com dor numa articulação pode indicar uma infeção.\nA artrose não dá febre.\nEm caso de dúvida, ligue para o SNS 24 (808 24 24 24).\nFonte: NHS e NICE (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #sintomas #saude #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "yoRo46A2zSwsobWr4",
+    "SRz3ypZXKgu8tGvyi",
+    "uYtRh5ZgGYXou8oWG"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-20T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "exercicio",
+   "assunto": "Com artrose, mexer faz parte do tratamento",
+   "fonte_site": "o-que-e-a-artrose",
+   "ficheiros": [
+    "car-exercicio-mexer-faz-parte-01.jpg",
+    "car-exercicio-mexer-faz-parte-02.jpg",
+    "car-exercicio-mexer-faz-parte-03.jpg",
+    "car-exercicio-mexer-faz-parte-04.jpg",
+    "car-exercicio-mexer-faz-parte-05.jpg",
+    "car-exercicio-mexer-faz-parte-06.jpg",
+    "car-exercicio-mexer-faz-parte-07.jpg"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Com artrose, mexer faz parte do tratamento\nO exercício adaptado é um dos tratamentos principais.\nO repouso prolongado enfraquece os músculos.\nA atividade moderada fortalece os músculos e não acelera a artrose.\nCaminhar, nadar ou andar de bicicleta são boas opções.\nFonte: NHS, NICE e Arthritis UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #exercicio #artrosept",
+   "estado": "agendado",
+   "planable_ids": [
+    "qxQwZoAExFTFcM4L6",
+    "pF9kE9BSq5df934ge",
+    "KPZQSR8tbaD5nDTTE"
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-20T19:30:00Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "Cavala no forno, num só tabuleiro",
+   "fonte_site": "cavala-no-forno-batata-doce-brocolos",
+   "ficheiros": [
+    "vid-alimentacao-cavala-tabuleiro.mp4"
+   ],
+   "commit": "fcc17d2ca9a1d2c1a17626cb2df3c4da96306e2f",
+   "legenda": "Cavala no forno, num só tabuleiro\nForno a 200 °C: batata-doce e cebola 15 minutos.\nJunte os brócolos e a cavala temperada com alho, limão e ervas.\nMais 15 a 20 minutos, até o peixe se soltar com facilidade.\nDá 2 doses em cerca de 40 minutos.\nNenhum alimento trata a artrose, mas peixe gordo, legumes e pouco sal fazem parte de uma alimentação equilibrada.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #receitas #peixe #artrosept",
+   "estado": "agendado",
+   "titulo_youtube": "Cavala no forno com batata-doce e brócolos: receita simples num tabuleiro",
+   "musica": "17-fugu_vibes-meditative-drawing-circles-ambient-version-646315.mp3",
+   "planable_ids": [
+    "3mzLTmzaYsrW5kjnP",
+    "kfSqPWpqi4TiMhLmE",
+    "mFW4vFL3Hysy8rMJg",
+    "SHhFaG5eKkGCoc5ha"
+   ]
+  }
+ ]
 }

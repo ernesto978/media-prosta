@@ -32,9 +32,9 @@ Igual ao do prostata.pt (ver `producao/LEIA-ME.md`), mas com estes temas:
 
 ## Música dos vídeos (regra do Marco, 14/12/2026)
 
-A música tem de variar. Em cada vídeo, pôr no spec o campo `"musica"` (0 a 7, um dos 8 presets do render.py) e um `"bpm"` (entre 88 e 124).
-Nunca repetir o preset do vídeo anterior: ver o último `"musica"` na fila/fila.json e escolher outro; numa semana, usar presets diferentes nos 7 vídeos sempre que possível.
-Guardar o preset usado no campo `musica` da entrada da fila.
+A música são faixas reais na pasta `musica/` da raiz do repositório (23 faixas do Pixabay escolhidas pelo Marco). Nunca usar outras.
+O render.py escolhe a faixa sozinho pela data de publicação: pôr SEMPRE no spec de cada vídeo o campo `"data": "AAAA-MM-DD"` (dia em que o vídeo sai). Assim, vídeos seguidos nunca repetem a faixa.
+Não usar `"bpm"` nem `"musica"` (eram dos presets antigos, já não existem). Na fila, guardar no campo `musica` o nome do ficheiro que o render.py mostra («música: ...»).
 
 ## Ligações de media
 

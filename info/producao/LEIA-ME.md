@@ -12,7 +12,7 @@ Stories: vídeo +25 min depois do post; imagem +30 min; carrossel: slide 1 a +30
 - Uma frase por linha nas legendas.
 - Só factos reais: os das páginas do site infoimobiliaria.com (calculadoras, glossário, guias, notícias PUBLICADAS) e fontes oficiais/imprensa lidas na íntegra. Nunca estatísticas, percentagens ou «regras» inventadas. Propostas dizem-se propostas. Exemplos de contas: etiquetados «Exemplo calculado por nós» e verificados com `assert` em Python.
 - Cada peça tem imagem/layout próprio; peso baixo (imagens ~120 KB, vídeos ~1,5 a 2 MB).
-- Música nos vídeos (já tratada pelo render_semana.py). Capa = fotograma dos 3 s (tratada pelo motor).
+- Música nos vídeos: tratada pelo render_semana.py com as faixas de `musica/` (raiz do repo), escolhidas pela data. Não usar outras faixas. Capa = fotograma dos 3 s (tratada pelo motor).
 - Não repetir assuntos da fila nem das últimas semanas no Planable (mesmo ângulo).
 
 ## Ficheiros
@@ -20,7 +20,7 @@ Stories: vídeo +25 min depois do post; imagem +30 min; carrossel: slide 1 a +30
 - `exemplo_semana.py`: peças da semana 10-16/11/2026 (vê-se o formato dos elementos: h, p, pn, card, chk, num, pair, btn). Copia o estilo; não copies os assuntos.
 - `exemplo_plano.py`: como se montam legendas (função cap), horas e plan.json.
 - `render_semana.py <modulo> <saida>`: renderiza e dá os nomes finais. Chaves do dicionário D: `AAAAMMDDv1|v2|v3|c|i`.
-- `musica/`, `fontes/`, `logo.png`.
+- `fontes/`, `logo.png`. A música vem da pasta `musica/` na raiz do repositório (ver `musica/escolha.py`).
 
 ## Legenda (FB e IG iguais)
 Linhas curtas com os factos, depois `infoimobiliaria.com` + `(Link também na bio.)`, `Fonte: ...`, `Informação geral. Confirma com um advogado ou solicitador.` (quando aplicável), `Info Imobiliária, by OMNI`, hashtags (5, incl. #infoimobiliária). Vídeos têm também youtubeTitle (<=100 caracteres).
