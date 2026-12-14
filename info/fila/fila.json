@@ -2860,7 +2860,7 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Comissão da imobiliária: quanto custa vender com 5%?",
    "nota": "agendado a 30/11 via update_post nos 4 rascunhos de 23/11 (media anexada); titulo YouTube nao reposto no post YT",
    "planable_ids": [
@@ -2868,7 +2868,8 @@
     "zSb4SkhxSwqFucnmn",
     "k6pQAyhfx5LbFxqia",
     "ckT7Je5jMpSK9gx7o"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-11-30",
@@ -2919,12 +2920,13 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "planable_ids": [
     "sjiSLXyfkRYqmxFDj",
     "rmM6x5G3v5sskCe6e"
    ],
-   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel"
+   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel",
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-11-30",
@@ -2948,14 +2950,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Meio ponto na Euribor: quanto muda a prestação?",
    "planable_ids": [
     "XJ8zjZSfscQgLm8i8",
     "KnRSPJNvJmPHRRJ8k",
     "w59vQ29mpvNufMAps",
     "qPw6Kc5THKK3wuwLt"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-11-30",
@@ -2978,11 +2981,12 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "planable_ids": [
     "7pkBBQyRqFBpD9wHd",
     "iJqewGJjQPPnNjucE"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-11-30",
@@ -3006,14 +3010,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Sala pequena: como ganhar espaço sem obras",
    "planable_ids": [
     "STM74qt5Xk2XKczeQ",
     "E2BmSQHxAJzexs9HY",
     "Bd69iKFouBjCLfwto",
     "ikuqym5x2gwvZYPCh"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-01",
@@ -3037,14 +3042,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Imposto do Selo do arrendamento: quanto é?",
    "planable_ids": [
     "3SxbQZKQfyjqnRsvA",
     "Hc8CqtcKKRr6yHGym",
     "6XhvsPTokWrYPogZX",
     "uWoajk6dMA6yEPBKs"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-01",
@@ -3068,14 +3074,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Como definir o preço de venda da tua casa em 3 passos",
    "planable_ids": [
     "fPAMLBi6NXcmqSKRf",
     "g5XQwdCm3fJ6eH5ae",
     "tTnx5omhkb5xeHdyZ",
     "gCxF4Ndtgzvg2uaSN"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-01",
@@ -3126,11 +3133,12 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "planable_ids": [
     "Z4f9zuzpGzdoYTQvM",
     "6dWZgcfvRkNRTHHib"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-01",
@@ -3368,14 +3376,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Comparar casas: porque o preço por m² conta",
    "planable_ids": [
     "MN5pjJjstgQSun25K",
     "m3tCxCsro2cy3CeJY",
     "zJXco53HTeKpXC5Nj",
     "jbdRqdKwbmRFtiTMt"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-03",
@@ -3727,14 +3736,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Quando é devida a comissão da imobiliária?",
    "planable_ids": [
     "T8X2Gjz2tPw5YE7Hf",
     "tbx6qnMpqsymevwFc",
     "rQg48wTrFNd22vTMr",
     "s24yM6tb5groBZwHM"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
@@ -3758,14 +3768,15 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "titulo_youtube": "Vendeste uma casa herdada? Como contam as mais-valias",
    "planable_ids": [
     "QvT3xdEno748LPBDR",
     "DyQt7GA5YrajPJDPr",
     "opHPLd2Tae4dZxwqR",
     "ptsmEZxNgBGQk5fe3"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
@@ -3816,12 +3827,13 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "planable_ids": [
     "Ljxt86yDsqYR9LkTe",
     "vaxrfvCHGpQxgyvK9"
    ],
-   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel"
+   "nota": "agendado com 4 de 5 slides (jsDelivr 403 no slide em falta); corrigir com update_post (5 URLs) se possivel",
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
@@ -3844,11 +3856,12 @@
     }
    ],
    "estado": "agendado",
-   "stories_estado": "por agendar",
+   "stories_estado": "falhou",
    "planable_ids": [
     "q9b7CBT5uPKmv2QAR",
     "YzhHg73ikQv2pYjtS"
-   ]
+   ],
+   "stories_nota": "hora já passada"
   },
   {
    "data": "2026-12-05",
