@@ -2558,7 +2558,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Dor ao ejacular: não adie a consulta\nSegundo uma fonte americana, entre 1 e 10 em cada 100 homens têm dor ao ejacular em algum momento da vida.\nAs causas incluem infeções, prostatite, próstata aumentada e efeitos de alguns medicamentos.\nMuitas causas têm tratamento.\nComece pelo médico de família: a vergonha não deve adiar a consulta.\nFonte: Cleveland Clinic (EUA) e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #dorpélvica #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "r2ZQEYycg76Npd2fi",
+    "khxmCSZFoz78LBuym",
+    "z2GMBC84Ag74k22ps"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -2579,7 +2584,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Carne vermelha e próstata: o que dizem os estudos\nNas revisões de estudos, a carne vermelha não mostra uma ligação clara com o cancro da próstata.\nA carne processada mostra uma associação pequena, de cerca de 5 a 6% mais risco.\nNo Reino Unido, aconselha-se evitar a carne processada e limitar a vermelha a 3 porções por semana.\nUma porção ronda 90 a 163 g depois de cozinhada.\nFonte: Prostate Cancer UK (Reino Unido) e revisões de estudos de 2015 e 2022. As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #carnevermelha #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "Ckt2H2QpzCn8cADBd",
+    "KWr9J2QLkPcratfhp",
+    "wmTYNEm8xj7rYKczx"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -2594,8 +2604,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Quimioterapia: quando contactar o hospital\nDurante a quimioterapia, as defesas do corpo baixam e uma infeção pode agravar-se em poucas horas.\nTemperatura igual ou superior a 37,5 °C, ou inferior a 36 °C: contacte logo o hospital.\nOutros sinais: febre, tremores, dor de garganta, tosse, dor ao urinar.\nTenha em casa um termómetro digital.\nFonte: Cancer Research UK e folheto de um hospital do NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #quimioterapia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-quimioterapia-infecao.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-quimioterapia-infecao.jpg",
+   "planable_ids": [
+    "43BAJH4zCsWpKAC57",
+    "BLbMG8twWLaPuAp7Z",
+    "mCJaycJzd3tbTPwRy"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -2610,7 +2625,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Enchidos e fiambre: o que dizem os estudos\nEm duas revisões de estudos, a carne processada mostrou uma associação pequena com o cancro da próstata.\nO aumento foi de cerca de 5 a 6% no risco, nas contas dos autores.\nNão houve ligação clara com o cancro avançado ou fatal.\nEstes estudos não provam que a carne cause o cancro.\nFonte: revisões e meta-análises de 2015 e de 2022 (Frontiers in Nutrition).\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #carneprocessada #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "xKaYbpY5E57dt6qD4",
+    "6DCJpFmDQnejXAkjC",
+    "RkwBwqtfkhcTEosCB"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -2631,7 +2651,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Orquidectomia: a cirurgia que baixa a testosterona\nA orquidectomia retira os testículos, ou só a parte que produz testosterona, de que o cancro da próstata precisa para crescer.\nA operação é curta: menos de 30 minutos, segundo uma fonte canadiana.\nA maioria volta às atividades normais ao fim de cerca de 2 semanas.\nNão é reversível, não cura o cancro e afeta a fertilidade.\nFonte: Cancer Research UK (Reino Unido) e Alberta Health Services (Canadá). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #orquidectomia #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "3oSfko7T3kZg92htA",
+    "SctZGxCvTdh9kErRR",
+    "RY86CDtJ7EfFZBCGE"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -2646,8 +2671,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Vasectomia e cancro da próstata: o que dizem os estudos\nOs grandes estudos não mostraram que a vasectomia aumente o cancro da próstata agressivo, nem o risco de morrer da doença.\nEstudo europeu: 84 753 homens, seguidos até 15 anos.\nHouve um ligeiro aumento de tumores de baixo grau, que os autores atribuem a mais testes de PSA.\nNão há um mecanismo biológico comprovado que ligue as duas coisas.\nFonte: Universidade de Oxford (estudo EPIC, Journal of Clinical Oncology) e estudo da Sociedade Americana do Cancro.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #vasectomia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-vasectomia-estudos.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-vasectomia-estudos.jpg",
+   "planable_ids": [
+    "dhKqD6jHDCXdXzciC",
+    "Qkzf4r2aQPjrJnJ9z",
+    "fxNWvEq6zfy6Gy2T4"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -2662,7 +2692,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Cansaço extremo: não é só da idade\nA fadiga é muito comum em homens com cancro da próstata e muitas vezes não passa com o descanso.\nPode vir dos tratamentos, de anemia, de dor, de sono mau ou do estado de espírito.\nFale com a equipa que o acompanha: há causas que se tratam, como a anemia.\nFonte: Prostate Cancer UK e Cancer Research UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #fadiga #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "P4ZTN2kFQ7s8Nzhh2",
+    "CJe3igwrRMNhbnagA",
+    "S2vpLboPLY3JfqoFF"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -2683,7 +2718,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Cancro da próstata: exames para ver se se espalhou\nDepois do diagnóstico, estes exames mostram se o cancro da próstata ficou na próstata ou saiu dela.\nCom PSA baixo e sinais de baixo risco, pode não ser preciso nenhum.\nA TAC procura gânglios e ossos perto da próstata. A cintigrafia óssea procura cancro nos ossos.\nNo Reino Unido, os resultados costumam demorar cerca de duas semanas.\nFonte: Prostate Cancer UK e Cancer Research UK (Reino Unido). Os prazos em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #estadiamento #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "4jid2Jfa6Eiz89JMf",
+    "2nLWeYj8jQsg8AasC",
+    "Q5KEe9W37GFDvT29m"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -2698,8 +2738,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Tabaco e próstata: o que dizem as fontes\nNas fontes lidas, o tabaco não aparece como causa estabelecida de cancro da próstata.\nEm quem já tem cancro da próstata, alguma investigação sugere que fumar favorece o crescimento do tumor.\nNestes casos, o risco deve começar a descer logo que pare e, ao fim de 10 anos, pode ficar tão baixo como o de quem nunca fumou.\nSe quer parar, fale com o médico de família ou com o enfermeiro.\nFonte: Cancer Research UK e Prostate Cancer UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #tabaco #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-tabaco-parar-compensa.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-tabaco-parar-compensa.jpg",
+   "planable_ids": [
+    "Q8wjggcYiin9Ytu2y",
+    "7XDnMXkhPnkoDrNJ6",
+    "7DGa8KecodcrjF6RP"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -2714,7 +2759,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "O cancro da próstata muitas vezes não dá sintomas\nO cancro da próstata cresce, em regra, na parte exterior da glândula.\nPor isso só causa sintomas urinários quando já cresceu ou se espalhou.\nSe está preocupado com o seu risco, pode pedir ao médico para falar do teste do PSA, mesmo sem sintomas.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #sintomas #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "TrzMCkyo87oEc9vYj",
+    "ZejMY4gBp3B4Zgnmi",
+    "QjgWMYr5wbJFBCLuY"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -2735,7 +2785,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "O que mais conta para a próstata, segundo as fontes\nNenhum alimento isolado foi comprovado como protetor do cancro da próstata.\nManter um peso saudável pode reduzir o risco de cancro da próstata agressivo.\nPeixe: 2 porções por semana, uma delas de peixe gordo.\nAtividade física: 150 minutos de atividade moderada por semana, ou pelo menos 75 de atividade intensa.\nFonte: Prostate Cancer UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #estilodevida #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "Y33ThmdYZptxMsoJN",
+    "uhZ65hjzkwkG3AHND",
+    "du7vxe7QJjnpw8kK9"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -2750,8 +2805,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Cansaço no tratamento: dormir melhor\nFique ativo de dia, mantenha horários regulares e evite sestas, se puder.\nReduza líquidos e cafeína ao fim da tarde e à noite.\nEvite ecrãs 30 minutos antes de dormir e deixe o quarto escuro, silencioso e confortável.\nSe o cansaço não passa, fale com a equipa: pode haver causas que se tratam, como a anemia.\nFonte: Prostate Cancer UK e um hospital do NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #fadiga #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-cansaco-dormir-melhor.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-cansaco-dormir-melhor.jpg",
+   "planable_ids": [
+    "zdzkQ5egFwuog3FWT",
+    "7CJfJT7nQTznbDJjn",
+    "Hoc5HARKdCYj95j4w"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -2766,7 +2826,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Churrasco faz mal à próstata?\nNuma revisão de 2015, grelhados e churrasco não mostraram ligação significativa com o cancro da próstata.\nQueimar ou carbonizar a carne pode aumentar o risco de cancro em geral.\nMarine a carne antes, mantenha as chamas afastadas e vire-a com frequência.\nRetire as partes queimadas e pretas.\nFonte: revisão e meta-análise de 2015 e Prostate Cancer UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #churrasco #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "PfhBtfBpocCen7g5q",
+    "pHizRoanugk79g5eC",
+    "MtmZb7yANHdMz3ike"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -2787,7 +2852,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Quimioterapia no cancro da próstata: o que esperar\nA quimioterapia usa-se sobretudo quando o cancro da próstata já se espalhou, quase sempre a par de outros tratamentos.\nO primeiro medicamento costuma ser o docetaxel; o cabazitaxel é dado se o cancro voltar a crescer.\nNo Reino Unido, é dada de 3 em 3 semanas, no hospital de dia.\nEfeitos comuns: enjoos, cansaço intenso, maior risco de infeção e queda de cabelo.\nNo cancro metastático, pode aliviar sintomas e ajudar a controlar a doença, mas não o cura.\nFonte: Cancer Research UK (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #quimioterapia #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "3p7bRXR4RNTBvzrRL",
+    "c7qjMtitGFD4WNiqB",
+    "FbfN2vDkQ2pBxywam"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -2802,8 +2872,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Cintigrafia óssea e PET: como decorrem\nA cintigrafia óssea procura cancro nos ossos.\nInjeta-se um marcador no braço e espera-se 2 a 4 horas; o exame dura cerca de 30 minutos.\nDurante cerca de 24 horas, evite contacto próximo com crianças e grávidas.\nNa PET, fica-se 1 hora em repouso após o marcador e o exame demora até 30 minutos.\nFonte: Prostate Cancer UK (Reino Unido). Os prazos e a disponibilidade em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #cintigrafia #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-prevencao-cintigrafia-pet.jpg"
+   "estado": "agendado",
+   "capa": "capa-prevencao-cintigrafia-pet.jpg",
+   "planable_ids": [
+    "3rq3bsLNvMqboYbL5",
+    "6FNALtaKhF24GDn5F",
+    "qJwMWtLk2fY4mbNcy"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -2818,7 +2893,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Orquidectomia: efeitos a conhecer antes de decidir\nComo a testosterona desce de forma repentina, podem surgir afrontamentos e suores.\nPodem também surgir dificuldade de ereção, menos interesse sexual e aumento de peso.\nOutros efeitos possíveis: perda de massa muscular e ossos mais fracos.\nFale com o médico sobre tratamentos que ajudem.\nFonte: Cancer Research UK (Reino Unido) e Universidade de Oxford. As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #orquidectomia #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "QPyoytH5H5ei3SJ8b",
+    "kSyKM86YcmvWv3YTx",
+    "S8chYDLm4uT9XkeNN"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -2839,7 +2919,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Dor ao ejacular: como se descobre a causa\nComece pelo médico de família: dependendo da causa, pode ser encaminhado para um urologista.\nO médico pergunta pelos sintomas, pela história médica e pelo estado de espírito.\nPode pedir análises de urina e de sangue, zaragatoas, exames de imagem e, se for caso disso, o PSA.\nO tratamento depende da causa. Se não consegue urinar, procure ajuda urgente.\nFonte: Cleveland Clinic (EUA) e NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #dorpélvica #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "e6mAs44PSxpxS7W9M",
+    "h2dBpBa7vz3j3Ge6X",
+    "XGMqNZE8dRSQLwek4"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -2854,8 +2939,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Quanto são 14 unidades de álcool?\nNo Reino Unido, aconselha-se aos homens no máximo 14 unidades de álcool por semana, repartidas e com dias sem álcool.\nUma pinta de cerveja de teor mais baixo (3,6%) são 2 unidades.\nUm copo de vinho de 175 ml (12%) são cerca de 2 unidades; uma medida de 25 ml de bebida destilada (40%) é 1 unidade.\nO álcool pode irritar a bexiga e faz urinar mais.\nFonte: Cancer Research UK e NHS (Reino Unido). As medidas e as recomendações em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #álcool #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-alimentacao-unidades-alcool.jpg"
+   "estado": "agendado",
+   "capa": "capa-alimentacao-unidades-alcool.jpg",
+   "planable_ids": [
+    "txREwAFDswqwGFp5G",
+    "GdapJgQLerB8G5knT",
+    "w7T2jwf6y3jKPpcFF"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -2870,7 +2960,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "À espera dos resultados dos exames?\nNo Reino Unido, os resultados dos exames de estadiamento costumam demorar cerca de duas semanas.\nSe passar esse tempo sem notícias, contacte quem pediu o exame.\nEsperar não é fácil: se a ansiedade pesa, fale com o médico, com o enfermeiro ou com alguém de confiança.\nFonte: Prostate Cancer UK (Reino Unido). Os prazos em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #prevenção #diagnóstico #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "KmMa7qQ5g2HCfSRJt",
+    "ZF8yPza974S588EMQ",
+    "4tgHsZ2WmHTrKTrSL"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -2891,7 +2986,12 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Hidratos de carbono: como escolher bem\nBatatas, pão, arroz, massa e cereais devem ser pouco mais de um terço do que come.\nInclua pelo menos um em cada refeição principal e prefira as versões integrais ou mais ricas em fibra.\nGrama a grama, os hidratos de carbono têm menos de metade das calorias da gordura.\nO NHS não afirma que exista uma dieta que previna ou trate doenças da próstata.\nFonte: NHS, 8 dicas para uma alimentação saudável (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #alimentaçãosaudável #prostatapt",
-   "estado": "pronto"
+   "estado": "agendado",
+   "planable_ids": [
+    "WGzrp3xWNF9ieMJYK",
+    "XSxKtsKZd8KuJivom",
+    "TvEKwxKas4f5qxviZ"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -2906,8 +3006,13 @@
    ],
    "commit": "d09a9aff0cd24d7953bd7964deefc81979c9e51a",
    "legenda": "Perda de urina: conheça os tipos\nHá vários tipos de perda de urina: de esforço (ao tossir ou rir), de urgência e por transbordo.\nNa incontinência por transbordo, a bexiga não esvazia por completo, muitas vezes por obstrução.\nSegundo o NHS, os exercícios do pavimento pélvico incluem pelo menos 8 contrações, 3 vezes por dia, durante 3 meses.\nNão é parte inevitável do envelhecimento: fale com o médico.\nFonte: NHS (Reino Unido). As práticas em Portugal podem diferir.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #incontinência #prostatapt",
-   "estado": "pronto",
-   "capa": "capa-tratamento-perda-urina-tipos.jpg"
+   "estado": "agendado",
+   "capa": "capa-tratamento-perda-urina-tipos.jpg",
+   "planable_ids": [
+    "T2DJvk6ZxW922ELk6",
+    "GPbpagG2nY6H5eC2T",
+    "tSAaLqWckBcCjrLeu"
+   ]
   }
  ]
 }
