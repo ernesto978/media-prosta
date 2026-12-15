@@ -33,7 +33,8 @@ Método para criar imagens (1080x1350), carrosséis (1080x1350, 6 a 8 slides) e 
 
 ## Regras de conteúdo (do Marco)
 - Português de Portugal; tratar o leitor por «você» sem usar a palavra (ex.: «Faça o teste»). Sem «tu» nestas peças.
-- Só factos lidos nas páginas publicadas do prostata.pt ou nas fontes citadas lá (NHS, Associação Portuguesa de Urologia, etc.). Nunca inventar números, regras com nome nem histórias. Avisar quando a fonte é britânica.
+- Só factos lidos nas páginas publicadas do prostata.pt ou nas fontes citadas lá (NHS, Associação Portuguesa de Urologia, etc.). Nunca inventar números, regras com nome nem histórias.
+- Fontes sem destaque ao Reino Unido (regra do Marco, 15/12/2026): citar a fonte só pelo nome («Fonte: NHS.», «Fonte: Cancer Research UK.»), sem «(Reino Unido)»/«(RU)», sem «britânico/britânica», sem frases «No Reino Unido, ...» e sem avisos do tipo «As práticas em Portugal podem diferir». Vale para legendas e para o texto das imagens (incluindo o campo «fonte» do spec). Não esconder a fonte, só não a evidenciar.
 - Não afirmar que suplementos (serenoa/saw palmetto, etc.) funcionam ou não.
 - Cada legenda termina com o fecho: «Faça o teste de sintomas em prostata.pt (link na bio).» e «Informação geral. Não substitui a consulta com um médico.», seguido das hashtags (`#próstata`, uma de tema, `#prostatapt`).
 - Em linhas separadas: cada frase na sua linha.

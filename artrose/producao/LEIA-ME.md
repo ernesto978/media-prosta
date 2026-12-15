@@ -25,7 +25,8 @@ Igual ao do prostata.pt (ver `producao/LEIA-ME.md`), mas com estes temas:
 
 ## Regras de conteúdo (do Marco)
 - Português de Portugal; tratar o leitor por «você» sem usar a palavra (ex.: «Fale com o médico»).
-- Só factos lidos nos artigos PUBLICADOS do artrose.pt (que citam NHS, NICE, OARSI, Versus Arthritis, SPR, etc.). Nunca inventar números, regras com nome nem histórias. Avisar quando a fonte é estrangeira («Fonte: NHS (Reino Unido). As práticas em Portugal podem diferir.»).
+- Só factos lidos nos artigos PUBLICADOS do artrose.pt (que citam NHS, NICE, OARSI, Versus Arthritis, SPR, etc.). Nunca inventar números, regras com nome nem histórias.
+- Fontes sem destaque ao Reino Unido (regra do Marco, 15/12/2026): a linha da fonte é só o nome («Fonte: NHS e NICE.»), sem «(Reino Unido)», sem «britânico/britânica», sem frases «No Reino Unido, ...» e sem avisos do tipo «As práticas em Portugal podem diferir». Vale para legendas e para o texto das imagens (incluindo o campo «fonte» do spec). Não esconder a fonte, só não a evidenciar.
 - Não afirmar que suplementos (glucosamina, condroitina, colagénio, curcuma) funcionam ou não, além do que o artigo publicado diz.
 - Legendas: primeira linha = título; 3 a 5 linhas curtas com factos (uma frase por linha); linha da fonte; fecho «Saiba mais em artrose.pt (link na bio).» (ou «Faça o teste em artrose.pt (link na bio).» se o teste estiver publicado) e «Informação geral. Não substitui a consulta com um médico.»; hashtags `#artrose`, uma ou duas do tema, `#artrosept`.
 - Escrever «e-mail» com hífen, se aparecer. Sem travessões longos (usar «-»).
