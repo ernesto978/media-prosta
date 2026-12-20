@@ -6298,6 +6298,2092 @@
    "estado": "agendado",
    "stories_estado": "agendado",
    "musica": "19-starostin-cinematic-cinematic-music-647717.mp3"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "09:45",
+   "scheduledAt_utc": "2026-12-21T09:45:00.000Z",
+   "tipo": "video",
+   "assunto": "FINE: a taxa mais baixa nem sempre é a mais barata",
+   "fonte": "Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261221-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "A taxa mais baixa nem sempre é a proposta mais barata.\nExemplo: crédito de 150 000 €, 30 anos, taxa fixa.\nA: TAN de 3,40% e 600 € de comissões. Prestação de 665,22 €. Total de 240 079,87 €.\nB: TAN de 3,10%, com produtos de 30 € por mês. Prestação de 640,52 €. Total de 241 388,86 €.\nA proposta B sai 1 308,99 € mais cara. Compara o montante total a reembolsar e a TAEG.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #FINE #TAEG #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-21T10:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Taxa mais baixa, proposta mais cara? A conta com a FINE",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "11:15",
+   "scheduledAt_utc": "2026-12-21T11:15:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "FINE: o que ver e que prazos tens",
+   "fonte": "Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Decreto-Lei n.º 74-A/2017 e a Instrução n.º 19/2017 do Banco de Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20261221-carrossel-1.jpg",
+    "infoimobiliaria-20261221-carrossel-2.jpg",
+    "infoimobiliaria-20261221-carrossel-3.jpg",
+    "infoimobiliaria-20261221-carrossel-4.jpg",
+    "infoimobiliaria-20261221-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Como ler a FINE do crédito habitação.\nO banco entrega-a na simulação e quando aprova o crédito, com a minuta do contrato.\nVê primeiro o montante total a reembolsar e a TAEG. Depois, a taxa de juro.\nA proposta vale, no mínimo, 30 dias. Nos primeiros 7 dias não a podes aceitar.\nPede a FINE a pelo menos três bancos, com o mesmo montante, prazo e tipo de taxa.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Decreto-Lei n.º 74-A/2017 e a Instrução n.º 19/2017 do Banco de Portugal.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #FINE #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T11:45:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T11:57:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T12:09:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T12:21:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T12:33:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-21T14:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender casa arrendada: 30 dias para o inquilino responder",
+   "fonte": "Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o artigo 1091.º do Código Civil. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261221-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vender casa arrendada? O inquilino pode ter direito de preferência.\nExiste se o contrato de arrendamento tem mais de dois anos.\nTens de lhe oferecer a casa pelo mesmo preço e nas mesmas condições.\nEle tem 30 dias para responder, contados da receção da carta registada.\nExemplo: carta recebida a 11 de janeiro de 2027, prazo até 10 de fevereiro de 2027.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o artigo 1091.º do Código Civil. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #arrendamento #direitodepreferência #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-21T14:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender casa arrendada: o inquilino tem 30 dias para responder",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "16:45",
+   "scheduledAt_utc": "2026-12-21T16:45:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Selo: herança isenta, doação a 0,8%",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261221-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Casa com VPT de 180 000 € para um filho.\nHerança: isento de Imposto do Selo. 0 €.\nDoação em vida: 0,8% do VPT. 1 440 €.\nA herança tem de ser participada às Finanças, mesmo isenta.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#impostodoselo #herança #doação #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-21T17:15:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "20:30",
+   "scheduledAt_utc": "2026-12-21T20:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Janelas: em quantos anos se paga a troca",
+   "fonte": "Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261221-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Trocar as janelas compensa? Depende do orçamento.\nCaso estimado: casa com 5 janelas e 9 m², de 325 € para 116 € de climatização por ano.\nPoupança de 209 € por ano, cerca de 64%.\nObra de 3 000 €: 14,4 anos para recuperar. De 5 000 €: 23,9 anos. De 7 000 €: 33,5 anos.\nO ganho vem sobretudo em conforto e menos ruído.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#janelas #eficiênciaenergética #casaevida #dicasdecasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261221-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-21T20:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Trocar as janelas compensa? A conta em anos",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-22T10:30:00.000Z",
+   "tipo": "video",
+   "assunto": "BCE sobe para 2,75%: +21,65 € na prestação de exemplo",
+   "fonte": "Doutor Finanças e Forbes Portugal (17/12/2026), com DECO PROteste. Exemplo da Doutor Finanças.",
+   "ficheiros": [
+    "infoimobiliaria-20261222-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "O BCE subiu a taxa de depósito de 2,50% para 2,75%, a 17 de dezembro.\nÉ a terceira subida de 2026.\nExemplo: 150 000 €, 30 anos, spread de 1% e Euribor a 6 meses.\nA prestação passa de 707,50 € para 729,15 €. Mais 21,65 € por mês.\nA prestação só muda na data de revisão do teu contrato.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Doutor Finanças e Forbes Portugal (17/12/2026), com DECO PROteste. Exemplo da Doutor Finanças.\n\nInfo Imobiliária, by OMNI\n\n#BCE #euribor #créditohabitação #juros #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-22T10:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "BCE sobe os juros para 2,75%: quanto sobe a prestação",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "12:00",
+   "scheduledAt_utc": "2026-12-22T12:00:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Vender casa arrendada: o direito de preferência",
+   "fonte": "Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o artigo 1091.º do Código Civil e a Lei n.º 64/2018.",
+   "ficheiros": [
+    "infoimobiliaria-20261222-carrossel-1.jpg",
+    "infoimobiliaria-20261222-carrossel-2.jpg",
+    "infoimobiliaria-20261222-carrossel-3.jpg",
+    "infoimobiliaria-20261222-carrossel-4.jpg",
+    "infoimobiliaria-20261222-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vender casa arrendada: o que tens de fazer.\nO inquilino tem preferência se o contrato tem mais de dois anos.\nAvisa-o por carta registada com aviso de receção, com o preço, as condições e quem compra.\nSe falhares, ele pode propor uma ação em seis meses e o comprador pode perder a casa.\nGuarda o aviso de receção.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o artigo 1091.º do Código Civil e a Lei n.º 64/2018.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #arrendamento #inquilino #senhorio #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T12:30:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T12:42:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T12:54:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T13:06:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T13:18:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "13:15",
+   "scheduledAt_utc": "2026-12-22T13:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Terminar o contrato de arrendamento: a conta das datas",
+   "fonte": "Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261222-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Queres sair da casa arrendada? Conta os dias.\nExemplo: contrato de 12 meses a começar a 1 de fevereiro de 2027.\nSó podes denunciar depois de um terço do prazo: a partir de 1 de junho de 2027.\nNum contrato de um ano ou mais, o aviso é de 120 dias.\nCarta enviada a 1 de junho: a saída produz efeitos a 30 de setembro de 2027.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamento #inquilino #contratodearrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-22T13:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Terminar o contrato de arrendamento: prazos e aviso, com um exemplo",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "15:30",
+   "scheduledAt_utc": "2026-12-22T15:30:00.000Z",
+   "tipo": "imagem",
+   "assunto": "FINE: 30 dias de validade e 7 de reflexão",
+   "fonte": "Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Banco de Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20261222-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Quanto tempo vale a proposta do banco?\nPelo menos 30 dias.\nNos primeiros 7 dias não a podes aceitar. É o tempo de reflexão.\nConfirma com o banco a data exata de validade.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Banco de Portugal.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #FINE #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-22T16:00:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "19:45",
+   "scheduledAt_utc": "2026-12-22T19:45:00.000Z",
+   "tipo": "video",
+   "assunto": "Casa em planta: 120 000 € pagos antes de a casa existir",
+   "fonte": "Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste. Exemplo calculado por nós, com fases ilustrativas.",
+   "ficheiros": [
+    "infoimobiliaria-20261222-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Casa em planta de 300 000 €: quanto pagas antes de ela existir?\nSinal de 20% na assinatura: 60 000 €.\nDois reforços de 10%: 30 000 € com as fundações e 30 000 € com a estrutura.\nJá entregaste 120 000 €, 40% do preço.\nEscreve no contrato que cada reforço depende da obra feita.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste. Exemplo calculado por nós, com fases ilustrativas.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#casaemplanta #CPCV #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261222-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-22T20:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Casa em planta: quanto pagas antes de a casa existir",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "09:15",
+   "scheduledAt_utc": "2026-12-23T09:15:00.000Z",
+   "tipo": "video",
+   "assunto": "IMT Jovem: mudar de emprego a mais de 100 km",
+   "fonte": "Info Imobiliária, «IMT Jovem: mudar de emprego para mais de 100 km não te faz perder a isenção» (15/12/2026), com idealista/news (9/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261223-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMT Jovem: mudar de emprego a mais de 100 km não te faz perder a isenção.\nO despacho do Governo foi assinado a 4 de dezembro.\nMantêm-se as condições: compra até aos 35 anos, mais de 100 km e casa só para habitação.\nNuma casa de 250 000 €, estariam em causa 7 042,04 € de IMT e 2 000 € de Selo.\nO prazo de seis anos continua a contar.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMT Jovem: mudar de emprego para mais de 100 km não te faz perder a isenção» (15/12/2026), com idealista/news (9/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMTjovem #IMT #comprarcasa #jovens #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-23T09:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IMT Jovem: mudar de emprego a mais de 100 km não faz perder a isenção",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "11:45",
+   "scheduledAt_utc": "2026-12-23T11:45:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Herança de casa: quem está isento e que prazos tens",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo de prazo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261223-carrossel-1.jpg",
+    "infoimobiliaria-20261223-carrossel-2.jpg",
+    "infoimobiliaria-20261223-carrossel-3.jpg",
+    "infoimobiliaria-20261223-carrossel-4.jpg",
+    "infoimobiliaria-20261223-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Herdaste uma casa? Mesmo isento, tens prazos.\nEstão isentos o cônjuge, os filhos, os netos, os pais e os avós. Irmãos e sobrinhos pagam 10%.\nO cabeça de casal entrega a participação até ao fim do terceiro mês seguinte ao óbito.\nÓbito a 10 de dezembro de 2026: prazo até 31 de março de 2027.\nO imposto incide sobre o VPT. Acima de 1 000 €, podes pagar em até 10 prestações.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo de prazo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#herança #impostodoselo #VPT #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T12:15:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T12:27:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T12:39:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T12:51:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T13:03:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "14:30",
+   "scheduledAt_utc": "2026-12-23T14:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Prestação em atraso: quanto custa 15 ou 90 dias",
+   "fonte": "Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261223-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Quanto custa falhar uma prestação do crédito habitação?\nExemplo: prestação de 650 € e taxa do contrato de 4,5%.\nOs juros de mora têm uma sobretaxa máxima de 3 pontos, por isso 7,5%.\nA comissão é de 4% da prestação em falta: 26 €.\nCom 15 dias de atraso são 28,03 €. Com 90 dias, 38,19 €. Avisa o banco logo no início.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #PERSI #prestaçãoematraso #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-23T14:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Prestação do crédito em atraso: quanto custa e o que fazer",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "17:15",
+   "scheduledAt_utc": "2026-12-23T17:15:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Janelas: etiqueta CLASSE+ de F a A+",
+   "fonte": "Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a ADENE e a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20261223-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vais trocar as janelas? Pede a etiqueta CLASSE+.\nA escala vai de F (menos eficiente) a A+ (mais eficiente).\nÉ voluntária, mas permite comparar orçamentos em pé de igualdade.\nPede também o Uw. A DECO PROteste aconselha menos de 2 W/m²K.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a ADENE e a DECO PROteste.\n\nInfo Imobiliária, by OMNI\n\n#janelas #eficiênciaenergética #casaevida #dicasdecasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-23T17:45:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "21:00",
+   "scheduledAt_utc": "2026-12-23T21:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Comprar ou arrendar um T2: 1 205 € contra 1 431 €",
+   "fonte": "idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261223-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Comprar ou arrendar um T2?\nEm média nacional, a prestação é de 1 205 € e a renda de 1 431 €.\nComprar sai cerca de 16% mais barato por mês.\nMas precisas de cerca de 62 717 € de poupanças para a entrada e as despesas.\nSimulação do idealista: 30 anos, taxa fixa de 3,03% e 90% de financiamento.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#arrendarouacomprar #comprarcasa #rendas #créditohabitação #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261223-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-23T21:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Comprar ou arrendar um T2? 1 205 € de prestação contra 1 431 € de renda",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "10:00",
+   "scheduledAt_utc": "2026-12-24T10:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Preço pedido: apartamento de 80 m² a 3 273 €/m²",
+   "fonte": "idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261224-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "O preço médio pedido chegou aos 3 273 € por m² em novembro, um novo máximo.\nUm apartamento de 80 m² a esse preço: 261 840 €.\nCom o preço por m² 6,8% mais baixo, como há um ano, seriam cerca de 245 169 €.\nSão preços de anúncio, não de escritura. O banco pode avaliar abaixo.\nCom financiamento de 90%, a entrada seria de cerca de 26 184 €.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#preçodascasas #idealista #mercadoimobiliário #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-24T10:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Preço pedido a 3 273 €/m²: quanto custa um apartamento de 80 m²",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "12:30",
+   "scheduledAt_utc": "2026-12-24T12:30:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Contrato de arrendamento: os prazos de aviso do inquilino",
+   "fonte": "Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.",
+   "ficheiros": [
+    "infoimobiliaria-20261224-carrossel-1.jpg",
+    "infoimobiliaria-20261224-carrossel-2.jpg",
+    "infoimobiliaria-20261224-carrossel-3.jpg",
+    "infoimobiliaria-20261224-carrossel-4.jpg",
+    "infoimobiliaria-20261224-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Contrato de arrendamento: que aviso tens de dar?\nNão renovar um contrato de 6 anos ou mais: 120 dias. De 1 a menos de 6 anos: 90 dias.\nDenunciar depois de um terço do prazo: 120 dias se o contrato tem um ano ou mais.\nContrato sem prazo: depois de 6 meses, 120 dias (um ano ou mais) ou 60 dias.\nComunica por carta registada com aviso de receção.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamento #inquilino #contratodearrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T13:00:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T13:12:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T13:24:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T13:36:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T13:48:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "13:45",
+   "scheduledAt_utc": "2026-12-24T13:45:00.000Z",
+   "tipo": "video",
+   "assunto": "Casa para um sobrinho: herança a 10% ou doação a 10,8%",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261224-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Casa com VPT de 180 000 € para um sobrinho.\nHerança: 10% sobre o VPT. 18 000 €.\nDoação: 10% mais 0,8% do imóvel. 19 440 €.\nAcima de 1 000 €, podes pagar em até 10 prestações de, pelo menos, 200 €.\nOs 19 440 € dariam 10 prestações de 1 944 €.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#impostodoselo #herança #doação #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-24T14:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Casa para um sobrinho: herança ou doação, quanto Selo se paga",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "16:00",
+   "scheduledAt_utc": "2026-12-24T16:00:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Euribor: a prestação só muda na revisão",
+   "fonte": "Doutor Finanças (17/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261224-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Quando sobe a tua prestação depois de o BCE subir os juros?\nSó na data de revisão do contrato.\nEuribor a 3 meses: revisão a cada 3 meses. A 6 meses: a cada 6. A 12 meses: a cada 12.\nVê a data no teu contrato.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Doutor Finanças (17/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#euribor #BCE #créditohabitação #prestação #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-24T16:30:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-24T19:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Inquilino: dedução das rendas no IRS, 15% até ao teto",
+   "fonte": "Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261224-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Inquilino: deduzes 15% das rendas ao IRS, até um limite anual.\nRendas de 2026, declaradas em 2027: limite de 900 €. A partir das rendas de 2027, 1 000 €.\nRenda de 450 €: 15% de 5 400 € são 810 €. Deduzes 810 €.\nRenda de 600 €: 15% de 7 200 € são 1 080 €, mas o teto é 900 €.\nO contrato tem de estar registado e o senhorio tem de comunicar as rendas.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRS #arrendamento #inquilino #rendas #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261224-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-24T19:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Inquilino: quanto podes deduzir das rendas no IRS",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "11:00",
+   "scheduledAt_utc": "2026-12-25T11:00:00.000Z",
+   "tipo": "video",
+   "assunto": "IRS das rendas a 10%: o que se sabe para 2027",
+   "fonte": "Info Imobiliária, «IRS das rendas a 10%: o OE2027 revoga a taxa até 2029» (9/12/2026), com o ECO (8/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261225-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IRS das rendas a 10% em 2027: há dúvidas.\nHoje, as rendas moderadas, até 2 300 €, têm taxa de 10% em vez de 25%.\nSegundo o ECO, o OE2027 revoga a norma que a garantia até 2029.\nFiscalistas admitem que quem já beneficia antes de 1 de janeiro de 2027 a mantenha. É uma leitura, não uma garantia.\nExemplo: renda de 800 € por mês. 960 € de IRS a 10%, 2 400 € a 25%.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IRS das rendas a 10%: o OE2027 revoga a taxa até 2029» (9/12/2026), com o ECO (8/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRS #rendas #senhorios #OE2027 #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-25T11:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IRS das rendas a 10% em 2027: o que se sabe e o que não se sabe",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "13:00",
+   "scheduledAt_utc": "2026-12-25T13:00:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Casa em planta: o que exigir no contrato",
+   "fonte": "Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste e a Caixa Geral de Depósitos.",
+   "ficheiros": [
+    "infoimobiliaria-20261225-carrossel-1.jpg",
+    "infoimobiliaria-20261225-carrossel-2.jpg",
+    "infoimobiliaria-20261225-carrossel-3.jpg",
+    "infoimobiliaria-20261225-carrossel-4.jpg",
+    "infoimobiliaria-20261225-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Comprar casa em planta: o que exigir antes de pagar o sinal.\nQuatro coisas: licença verificada, caderno de encargos detalhado, prazo de entrega com penalização e reforços ligados à obra.\nEm Portugal não é habitual haver seguro que garanta o dinheiro que entregas.\nO contrato-promessa tem de ser escrito, com assinaturas reconhecidas presencialmente.\nPede a um advogado que reveja o contrato.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste e a Caixa Geral de Depósitos.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#casaemplanta #CPCV #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T13:30:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T13:42:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T13:54:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T14:06:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T14:18:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "15:00",
+   "scheduledAt_utc": "2026-12-25T15:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: caderno de encargos vago na casa em planta",
+   "fonte": "Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20261225-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Erro comum: aceitar um caderno de encargos vago na casa em planta.\nReferências como «caixilharia tipo x» não te protegem.\nExige um anexo com artigos, marcas, modelos, referências e métodos de aplicação.\nPede também um plano de trabalhos e uma data de entrega clara.\nE penalizações escritas para os atrasos.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#casaemplanta #CPCV #comprarcasa #errocomum #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-25T15:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum ao comprar casa em planta: o caderno de encargos vago",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "17:30",
+   "scheduledAt_utc": "2026-12-25T17:30:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Prestação média do crédito: 455 €",
+   "fonte": "Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261225-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Prestação média do crédito à habitação: 455 €.\nÉ o valor de outubro, o mais alto da série do Banco de Portugal.\nSobe há 14 meses seguidos.\nÉ uma média: a tua depende do capital, do prazo, do spread e do tipo de taxa.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #prestação #bancodeportugal #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-25T18:00:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "20:15",
+   "scheduledAt_utc": "2026-12-25T20:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Casas +140% e rendas +114% desde 2017",
+   "fonte": "Banco de Portugal, via Jornal Económico (20/11/2026) e Info Imobiliária (7/12/2026). Exemplo hipotético calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261225-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Desde 2017, o valor mediano das casas vendidas subiu 140% e o das rendas 114%.\nOs dados do Banco de Portugal vão até ao 2.º trimestre de 2026.\nEm 188 de 287 municípios, os preços de venda mais do que duplicaram.\nExemplo hipotético: uma casa de 100 000 € valeria 240 000 €. Uma renda de 500 € seria 1 070 €.\nA subida foi muito desigual no território.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Jornal Económico (20/11/2026) e Info Imobiliária (7/12/2026). Exemplo hipotético calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#bancodeportugal #preçodascasas #rendas #mercadoimobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261225-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-25T20:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Casas +140% e rendas +114% desde 2017, segundo o Banco de Portugal",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "09:30",
+   "scheduledAt_utc": "2026-12-26T09:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Prestação média: de 267 € para 455 €",
+   "fonte": "Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261226-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "A prestação média do crédito à habitação foi de 455 € em outubro.\nQuando a série começou, em dezembro de 2018, era de 267 €.\nMais 188 € por mês, cerca de mais 70,4%.\nFace ao final de 2025, são mais 37 € por mês: 444 € ao longo de um ano.\nÉ uma média de todos os contratos, não a tua prestação.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #prestação #bancodeportugal #juros #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-26T09:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Prestação média do crédito: de 267 € para 455 €",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "11:30",
+   "scheduledAt_utc": "2026-12-26T11:30:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "IMI pago em 2027: quem sobe e como ver",
+   "fonte": "Info Imobiliária (11/11/2026) e ComparaJá (28/10/2026), que citam a Portaria n.º 457/2026/1. Prestações: Info Imobiliária, «Prazos de pagamento do IMI» (6/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261226-carrossel-1.jpg",
+    "infoimobiliaria-20261226-carrossel-2.jpg",
+    "infoimobiliaria-20261226-carrossel-3.jpg",
+    "infoimobiliaria-20261226-carrossel-4.jpg",
+    "infoimobiliaria-20261226-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMI pago em 2027: afeta-te?\nSobem as casas cuja última avaliação ou atualização do VPT foi em 2023.\nNa habitação, a atualização é de 3% sobre o VPT.\nVê o ano da avaliação na caderneta predial, no Portal das Finanças.\nPagas em prestações: uma até 100 €, duas de 100 a 500 € e três acima de 500 €.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária (11/11/2026) e ComparaJá (28/10/2026), que citam a Portaria n.º 457/2026/1. Prestações: Info Imobiliária, «Prazos de pagamento do IMI» (6/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#IMI #VPT #impostos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T12:00:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T12:12:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T12:24:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T12:36:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T12:48:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "14:15",
+   "scheduledAt_utc": "2026-12-26T14:15:00.000Z",
+   "tipo": "video",
+   "assunto": "PERSI: os prazos quando falhas uma prestação",
+   "fonte": "Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Decreto-Lei n.º 227/2012.",
+   "ficheiros": [
+    "infoimobiliaria-20261226-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Falhaste uma prestação do crédito habitação? Há um procedimento: o PERSI.\nAté 15 dias após o vencimento, o banco avisa-te do atraso.\nEntre o 31.º e o 60.º dia, a integração no PERSI é obrigatória.\nTens 10 dias para entregar os documentos. O banco propõe em até 30 dias e tu respondes em 15.\nEnquanto o PERSI dura, o banco não pode ir a tribunal contra ti.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Decreto-Lei n.º 227/2012.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#PERSI #créditohabitação #prestaçãoematraso #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-26T14:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Prestação em atraso: os prazos do PERSI passo a passo",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "16:15",
+   "scheduledAt_utc": "2026-12-26T16:15:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Preferência do inquilino: 6 meses para propor a ação",
+   "fonte": "Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o Código Civil.",
+   "ficheiros": [
+    "infoimobiliaria-20261226-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vendeste casa arrendada sem avisar o inquilino?\nEle tem seis meses para propor uma ação de preferência.\nO prazo conta do momento em que toma conhecimento da venda.\nO comprador pode perder a casa. Envia sempre a carta registada.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026), com o Código Civil.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #arrendamento #inquilino #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-26T16:45:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "20:45",
+   "scheduledAt_utc": "2026-12-26T20:45:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: comprar janelas sem pedir os números",
+   "fonte": "Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a DECO PROteste e a ADENE.",
+   "ficheiros": [
+    "infoimobiliaria-20261226-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Erro comum: escolher janelas só pelo preço.\nPede a etiqueta CLASSE+, que vai de F a A+.\nSem etiqueta, pede o Uw, de preferência abaixo de 2 W/m²K.\nPede também a permeabilidade ao ar, de preferência de classe 3 ou 4.\nUma boa janela mal instalada perde desempenho.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a DECO PROteste e a ADENE.\n\nInfo Imobiliária, by OMNI\n\n#janelas #errocomum #casaevida #dicasdecasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261226-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-26T21:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum ao trocar janelas: não pedir estes números",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "10:15",
+   "scheduledAt_utc": "2026-12-27T10:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Amortizar sem comissão: 50 € e 125 € de poupança possível",
+   "fonte": "Info Imobiliária, «OE2027 aprovado: o que o Orçamento já decidiu» (27/11/2026) e «Amortizar o crédito da casa sem comissão» (20/11/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261227-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Amortizar o crédito sem comissão: o que se sabe.\nO Parlamento aprovou propostas sobre a comissão de reembolso antecipado, mas falta a publicação.\nCom uma comissão de 0,5%, amortizar 10 000 € custa 50 €.\nAmortizar 25 000 € custa 125 €.\nSe a comissão deixar de poder ser cobrada, esses valores ficam contigo.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «OE2027 aprovado: o que o Orçamento já decidiu» (27/11/2026) e «Amortizar o crédito da casa sem comissão» (20/11/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #amortização #OE2027 #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-27T10:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Amortizar o crédito sem comissão: quanto poderias poupar",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "12:15",
+   "scheduledAt_utc": "2026-12-27T12:15:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Dedução das rendas no IRS: o essencial para inquilinos",
+   "fonte": "Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026), com o artigo 78.º-E do Código do IRS.",
+   "ficheiros": [
+    "infoimobiliaria-20261227-carrossel-1.jpg",
+    "infoimobiliaria-20261227-carrossel-2.jpg",
+    "infoimobiliaria-20261227-carrossel-3.jpg",
+    "infoimobiliaria-20261227-carrossel-4.jpg",
+    "infoimobiliaria-20261227-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Dedução das rendas no IRS: o essencial.\nDeduzes 15% das rendas, até 700 € (rendas de 2025), 900 € (2026) ou 1 000 € (a partir de 2027).\nO contrato tem de estar registado e as rendas comunicadas pelo senhorio.\nNão se acumula com a dedução dos juros de crédito contratado até 2011.\nA partir de 15 de março, confirma as rendas no e-Fatura.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026), com o artigo 78.º-E do Código do IRS.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRS #arrendamento #inquilino #rendas #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T12:45:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T12:57:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T13:09:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T13:21:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T13:33:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "13:30",
+   "scheduledAt_utc": "2026-12-27T13:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Mais-valias em segundas casas: a proposta aprovada na especialidade",
+   "fonte": "Info Imobiliária, «Mais-valias em segundas casas: isenção até 300 mil euros aprovada na especialidade» (23/11/2026) e «OE2027 aprovado» (27/11/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261227-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Mais-valias em segundas casas: o que foi aprovado na especialidade do OE2027.\nRegime de três anos: isenção de IRS na venda até 300 000 €.\nEntre 300 000 € e 500 000 €, só 25% da mais-valia seria tributada.\nExemplo: casa comprada por 160 000 € e vendida por 280 000 €. Mais-valia de 120 000 €, isenta.\nVendida por 400 000 €: a mais-valia é de 240 000 € e entram no IRS 60 000 €. Confirma a versão final.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Mais-valias em segundas casas: isenção até 300 mil euros aprovada na especialidade» (23/11/2026) e «OE2027 aprovado» (27/11/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#maisvalias #OE2027 #vendercasa #IRS #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-27T13:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Mais-valias em segundas casas: o que foi aprovado e o que falta",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "15:45",
+   "scheduledAt_utc": "2026-12-27T15:45:00.000Z",
+   "tipo": "imagem",
+   "assunto": "IMI: 600 € passam a 618 € com o VPT atualizado",
+   "fonte": "Info Imobiliária, «IMI: casas avaliadas em 2023 podem ter o valor patrimonial atualizado em 3%» (11/11/2026), e ComparaJá (28/10/2026). Exemplo com a taxa municipal mantida.",
+   "ficheiros": [
+    "infoimobiliaria-20261227-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMI de 600 € hoje? Em 2027 pode ser 618 €.\nÉ o efeito da atualização de 3% do VPT nas casas avaliadas em 2023.\nA taxa municipal mantém-se.\nVê o ano da avaliação na caderneta predial.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMI: casas avaliadas em 2023 podem ter o valor patrimonial atualizado em 3%» (11/11/2026), e ComparaJá (28/10/2026). Exemplo com a taxa municipal mantida.\n\nInfo Imobiliária, by OMNI\n\n#IMI #VPT #impostos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-27T16:15:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "19:15",
+   "scheduledAt_utc": "2026-12-27T19:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Comprar ou arrendar um T2: Lisboa, Porto e Guarda",
+   "fonte": "idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261227-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Comprar ou arrendar um T2 depende da cidade.\nLisboa: prestação de 1 957 € e renda de 1 917 €. Comprar custa 2% mais.\nPorto: prestação de 1 485 € e renda de 1 295 €. Comprar custa 15% mais.\nGuarda: a prestação fica 30% abaixo da renda. Em Castelo Branco, 28%.\nA média nacional esconde estas diferenças.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#arrendarouacomprar #idealista #rendas #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261227-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-27T19:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Comprar ou arrendar um T2: Lisboa, Porto e Guarda",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "10:45",
+   "scheduledAt_utc": "2026-12-28T10:45:00.000Z",
+   "tipo": "video",
+   "assunto": "Aviso curto ao senhorio: 2 250 € de rendas em falta",
+   "fonte": "Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261228-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Avisaste o senhorio com menos tempo do que a lei exige?\nO contrato termina na mesma, mas pagas as rendas do período de aviso em falta.\nExemplo: renda de 750 €, 120 dias exigidos e só 30 dados.\nFaltam 90 dias, 3 meses: 2 250 €.\nNão pagas se a saída resulta de desemprego involuntário, incapacidade permanente ou morte.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamento #inquilino #contratodearrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-28T11:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Avisar o senhorio fora de prazo: quanto pagas de rendas",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "11:00",
+   "scheduledAt_utc": "2026-12-28T11:00:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Banco de Portugal: casas +140% e rendas +114% desde 2017",
+   "fonte": "Banco de Portugal, via Jornal Económico (20/11/2026) e Info Imobiliária (7/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261228-carrossel-1.jpg",
+    "infoimobiliaria-20261228-carrossel-2.jpg",
+    "infoimobiliaria-20261228-carrossel-3.jpg",
+    "infoimobiliaria-20261228-carrossel-4.jpg",
+    "infoimobiliaria-20261228-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Casas e rendas desde 2017, segundo o Banco de Portugal.\nValor mediano por m² até ao 2.º trimestre de 2026: casas +140% e rendas +114%.\nOs preços de venda mais do que duplicaram em 188 de 287 municípios.\nNas rendas de novos contratos, aconteceu em 114 de 187.\nAs maiores subidas estão nas áreas metropolitanas do Porto e de Lisboa e na Península de Setúbal.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Jornal Económico (20/11/2026) e Info Imobiliária (7/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#bancodeportugal #preçodascasas #rendas #mercadoimobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T11:30:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T11:42:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T11:54:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T12:06:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T12:18:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "14:45",
+   "scheduledAt_utc": "2026-12-28T14:45:00.000Z",
+   "tipo": "video",
+   "assunto": "Garantia pública para jovens também para construir a primeira casa",
+   "fonte": "Info Imobiliária, «Garantia pública para jovens alargada à construção da primeira casa» (23/11/2026). Decreto do OE2027 enviado para Belém a 15/12/2026, segundo a Forbes Portugal. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261228-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Garantia pública para jovens também para quem constrói a primeira casa.\nFoi aprovada na especialidade do OE2027, para jovens até aos 35 anos.\nAbrange até 100% do terreno e da empreitada, com três anos de carência.\nExemplo: terreno de 60 000 € e empreitada de 180 000 € somam 240 000 €.\nAinda não é lei: o decreto do OE2027 seguiu para Belém a 15 de dezembro.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Garantia pública para jovens alargada à construção da primeira casa» (23/11/2026). Decreto do OE2027 enviado para Belém a 15/12/2026, segundo a Forbes Portugal. Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#garantiapública #jovens #OE2027 #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-28T15:10:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Garantia pública para jovens também para construir a primeira casa",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "16:30",
+   "scheduledAt_utc": "2026-12-28T16:30:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Denúncia do contrato de arrendamento: 120 dias de aviso",
+   "fonte": "Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.",
+   "ficheiros": [
+    "infoimobiliaria-20261228-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Queres sair da casa arrendada antes do fim do contrato?\nNum contrato de um ano ou mais, o aviso é de 120 dias, depois de passar um terço do prazo.\nEnvia carta registada com aviso de receção.\nO e-mail sozinho não substitui a carta.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamento #inquilino #contratodearrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-28T17:00:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "20:00",
+   "scheduledAt_utc": "2026-12-28T20:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: esperar para falar com o banco",
+   "fonte": "Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20261228-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Erro comum: deixar a prestação em atraso arrastar-se.\nO incumprimento é comunicado à Central de Responsabilidades de Crédito.\nIsso dificulta pedir crédito no futuro.\nAvisa o banco assim que prevejas falhar. Podes pedir a integração no PERSI.\nEnquanto o PERSI dura, o banco não pode ir a tribunal contra ti.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#PERSI #créditohabitação #errocomum #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261228-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-28T20:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum: esperar para falar com o banco quando falhas a prestação",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "09:00",
+   "scheduledAt_utc": "2026-12-29T09:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: comparar propostas com dados diferentes",
+   "fonte": "Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Banco de Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20261229-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Erro comum: comparar propostas de crédito com dados diferentes.\nPede a FINE com o mesmo montante, o mesmo prazo e o mesmo tipo de taxa.\nCompara o montante total a reembolsar e a TAEG.\nSoma o custo dos produtos associados ao desconto no spread.\nUsa os 30 dias da proposta para comparar com calma.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como ler a FINE do crédito habitação e comparar propostas» (19/12/2026), com o Banco de Portugal.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #FINE #TAEG #errocomum #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-29T09:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum: comparar propostas de crédito com dados diferentes",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "12:45",
+   "scheduledAt_utc": "2026-12-29T12:45:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Crédito à habitação: 4 números de outubro",
+   "fonte": "Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026), com a ComparaJá.",
+   "ficheiros": [
+    "infoimobiliaria-20261229-carrossel-1.jpg",
+    "infoimobiliaria-20261229-carrossel-2.jpg",
+    "infoimobiliaria-20261229-carrossel-3.jpg",
+    "infoimobiliaria-20261229-carrossel-4.jpg",
+    "infoimobiliaria-20261229-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Crédito à habitação em outubro: 4 números.\nPrestação média: 455 €, o valor mais alto da série e o 14.º mês seguido a subir.\nNovos empréstimos: taxa média de 3,12%, contra 3,08% em setembro.\nA taxa mista pesa 87% dos novos empréstimos, com 2,98%. A variável ficou nos 3,46%.\nSão médias: a tua prestação depende do capital, do prazo, do spread e do tipo de taxa.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026), com a ComparaJá.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #prestação #bancodeportugal #juros #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T13:15:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T13:27:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T13:39:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T13:51:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T14:03:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "13:00",
+   "scheduledAt_utc": "2026-12-29T13:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Terminar o contrato com a imobiliária: o aviso de 10 dias",
+   "fonte": "Info Imobiliária, «Como terminar o contrato com a imobiliária: prazo, aviso e comissão» (9/12/2026), com a Portaria n.º 228/2018 e a Lei n.º 15/2013.",
+   "ficheiros": [
+    "infoimobiliaria-20261229-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Queres sair do contrato com a imobiliária?\nNo modelo oficial, o contrato renova-se, salvo denúncia por carta registada com aviso de receção.\nO aviso é de, pelo menos, 10 dias antes do fim.\nA tua imobiliária pode usar outro modelo. Vale o que está no contrato.\nSe a comissão já era devida, a denúncia só vale para o futuro.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato com a imobiliária: prazo, aviso e comissão» (9/12/2026), com a Portaria n.º 228/2018 e a Lei n.º 15/2013.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#mediaçãoimobiliária #vendercasa #comissão #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-29T13:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Terminar o contrato com a imobiliária: prazo e aviso",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "17:00",
+   "scheduledAt_utc": "2026-12-29T17:00:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Doação de casa: prazo para participar às Finanças",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo de prazo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261229-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vais doar uma casa? Tens de a participar às Finanças.\nO prazo termina no fim do terceiro mês seguinte à doação.\nDoação a 15 de janeiro de 2027: prazo até 30 de abril de 2027.\nEntrega o Modelo 1 no Portal das Finanças.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026). Exemplo de prazo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#doação #impostodoselo #Finanças #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-29T17:30:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "19:00",
+   "scheduledAt_utc": "2026-12-29T19:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender casa arrendada: o que acontece ao contrato",
+   "fonte": "Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261229-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vendeste a casa arrendada? O contrato não acaba.\nMantém-se até ao fim, com os mesmos direitos e deveres.\nO comprador passa a ser o novo senhorio.\nO inquilino deve receber um aviso escrito com o novo senhorio, a morada e a forma de pagar a renda.\nA lei não obriga o inquilino a deixar entrar compradores. Combina as visitas com ele.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa arrendada: o inquilino tem direito de preferência?» (17/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #arrendamento #inquilino #senhorio #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261229-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-29T19:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender casa arrendada: o que acontece ao contrato de arrendamento",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "10:20",
+   "scheduledAt_utc": "2026-12-30T10:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Segunda casa vendida por 400 000 €: a proposta de mais-valias",
+   "fonte": "Info Imobiliária, «Mais-valias em segundas casas: isenção até 300 mil euros aprovada na especialidade» (23/11/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261230-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Vendeste uma segunda casa por 400 000 €? A proposta aprovada na especialidade.\nEntre 300 000 € e 500 000 €, só 25% da mais-valia seria tributada.\nExemplo: casa comprada por 160 000 € e vendida por 400 000 €. Mais-valia de 240 000 €.\nEntrariam no IRS 60 000 €. A taxa depende do teu rendimento.\nAinda é uma proposta. Até ser lei, aplicam-se as regras atuais.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Mais-valias em segundas casas: isenção até 300 mil euros aprovada na especialidade» (23/11/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#maisvalias #OE2027 #vendercasa #IRS #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-30T10:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Segunda casa vendida por 400 000 €: o que propõe o regime de mais-valias",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "11:40",
+   "scheduledAt_utc": "2026-12-30T11:40:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "IMT Jovem: as condições e a exceção dos 100 km",
+   "fonte": "Info Imobiliária, «IMT Jovem: mudar de emprego para mais de 100 km não te faz perder a isenção» (15/12/2026), com idealista/news (9/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261230-carrossel-1.jpg",
+    "infoimobiliaria-20261230-carrossel-2.jpg",
+    "infoimobiliaria-20261230-carrossel-3.jpg",
+    "infoimobiliaria-20261230-carrossel-4.jpg",
+    "infoimobiliaria-20261230-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMT Jovem: o que tens de cumprir.\nCompra até aos 35 anos e imóvel destinado exclusivamente a habitação.\nSe, nos seis anos seguintes, a casa tiver outro destino, a isenção caduca.\nMudar de trabalho para um local a mais de 100 km não te faz perder a isenção, mesmo com outro empregador.\nGuarda o novo contrato e a prova da distância.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMT Jovem: mudar de emprego para mais de 100 km não te faz perder a isenção» (15/12/2026), com idealista/news (9/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMTjovem #IMT #comprarcasa #jovens #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T12:10:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T12:22:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T12:34:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T12:46:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T12:58:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "14:10",
+   "scheduledAt_utc": "2026-12-30T14:10:00.000Z",
+   "tipo": "video",
+   "assunto": "Preço pedido das casas: onde subiu mais num ano",
+   "fonte": "idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261230-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Preço pedido das casas em novembro: onde subiu mais num ano?\nVila Real, 21,5%. Beja, 16,9%. Leiria, 14,8%.\nLisboa subiu 2,4% e o Porto 5,3%, mas continuam entre as cidades mais caras.\nPor regiões: Alentejo, 13,9%. Açores, 11,6%. Centro, 11,4%.\nSão preços de anúncio, não de escritura.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#preçodascasas #idealista #mercadoimobiliário #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-30T14:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Preço pedido das casas: onde subiu mais num ano",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "16:20",
+   "scheduledAt_utc": "2026-12-30T16:20:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Selo: doações isentas até 500 € e 5 000 €",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261230-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Há transmissões que nem chegam a ser sujeitas a Imposto do Selo.\nDoações de bens ou valores até 500 €.\nDonativos até 5 000 € entre cônjuge ou unido de facto, descendentes e ascendentes.\nPara uma casa, estes limites não ajudam.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#impostodoselo #doação #herança #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-30T16:50:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "20:20",
+   "scheduledAt_utc": "2026-12-30T20:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Casa em planta: os 5 riscos apontados pela DECO PROteste",
+   "fonte": "Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20261230-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Casa em planta: 5 riscos a conhecer antes de pagar.\nNão há casa para visitar, só plantas.\nA informação do construtor pode ser escassa e o empreendimento pode ficar diferente.\nA casa pode não estar pronta na data prevista e o promotor pode entrar em insolvência.\nA tua proteção tem de ficar escrita no contrato-promessa.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Comprar casa em planta: o que exigir no contrato antes de pagar o sinal» (12/12/2026), com a DECO PROteste.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#casaemplanta #CPCV #comprarcasa #DECO #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261230-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-30T20:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Casa em planta: os 5 riscos que a DECO PROteste aponta",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "09:50",
+   "scheduledAt_utc": "2026-12-31T09:50:00.000Z",
+   "tipo": "video",
+   "assunto": "Dedução das rendas: a partir de que renda atinges o teto",
+   "fonte": "Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20261231-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Deduzes 15% das rendas ao IRS, até um teto anual.\nPara atingires o teto de 700 €, basta uma renda de cerca de 389 € por mês.\nO teto de 900 € (rendas de 2026) atinge-se a partir de 500 € por mês.\nO de 1 000 € (a partir das rendas de 2027) atinge-se com cerca de 556 € por mês.\nAcima disso, mais renda já não aumenta a dedução.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Dedução das rendas no IRS: quanto podes deduzir como inquilino» (20/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRS #arrendamento #inquilino #rendas #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-31T10:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Dedução das rendas no IRS: a partir de que renda atinges o teto",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "12:10",
+   "scheduledAt_utc": "2026-12-31T12:10:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Antes de 1 de janeiro: 3 confirmações para inquilinos, senhorios e proprietários",
+   "fonte": "Info Imobiliária, «Dedução das rendas no IRS» (20/12/2026) e «IRS das rendas a 10%» (9/12/2026), com a Doutor Finanças (19/10/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261231-carrossel-1.jpg",
+    "infoimobiliaria-20261231-carrossel-2.jpg",
+    "infoimobiliaria-20261231-carrossel-3.jpg",
+    "infoimobiliaria-20261231-carrossel-4.jpg",
+    "infoimobiliaria-20261231-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Antes do ano acabar, confirma estas três coisas.\nInquilino: o contrato está registado e o senhorio emitiu os recibos de todas as rendas?\nSenhorio: confirma com um contabilista se a data de início do contrato conta para a taxa de 10% de IRS.\nProprietário: vê na caderneta predial o ano de avaliação do VPT.\nA nova avaliação é gratuita e pode pedir-se de três em três anos.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Dedução das rendas no IRS» (20/12/2026) e «IRS das rendas a 10%» (9/12/2026), com a Doutor Finanças (19/10/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRS #IMI #arrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T12:40:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T12:52:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T13:04:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T13:16:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T13:28:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "13:20",
+   "scheduledAt_utc": "2026-12-31T13:20:00.000Z",
+   "tipo": "video",
+   "assunto": "IVA da construção a 6%: onde se aplica",
+   "fonte": "ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026), e Executive Digest (12/5/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261231-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IVA da construção a 6%, em vez de 23%.\nAplica-se a empreitadas de habitação própria permanente com preço de venda até 660 982 €.\nOu a habitação para arrendamento com renda até 2 300 € por mês.\nPara obras com início de procedimento entre 25 de setembro de 2025 e 31 de dezembro de 2029.\nQuem constrói para si pode pedir a restituição parcial do IVA à AT.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026), e Executive Digest (12/5/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IVA #construção #habitação #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-31T13:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IVA da construção a 6%: onde se aplica e até quando",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "15:20",
+   "scheduledAt_utc": "2026-12-31T15:20:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Euribor a 6 meses: +45% em 2026",
+   "fonte": "Forbes Portugal (17/12/2026), com a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20261231-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "A tua prestação é revista em janeiro?\nA média da Euribor a 6 meses subiu 45% ao longo de 2026, segundo a DECO PROteste.\nOs créditos revistos em janeiro devem sentir aumento.\nVê a data de revisão no teu contrato.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Forbes Portugal (17/12/2026), com a DECO PROteste.\n\nInfo Imobiliária, by OMNI\n\n#euribor #BCE #créditohabitação #prestação #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2026-12-31T15:50:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "18:30",
+   "scheduledAt_utc": "2026-12-31T18:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Herança por partilhar: quem paga o IMI e o AIMI",
+   "fonte": "Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20261231-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Herança por partilhar: quem paga o IMI?\nEnquanto a partilha não é feita, o IMI é responsabilidade do cabeça de casal.\nPode haver AIMI se a soma dos valores patrimoniais ultrapassar 600 000 €.\nA participação do óbito é obrigatória, mesmo que todos os herdeiros estejam isentos.\nPede o NIF de herança indivisa no Portal das Finanças.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Imposto do Selo em heranças e doações de casa: quem paga e quem está isento» (16/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#herança #IMI #AIMI #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20261231-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2026-12-31T18:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Herança por partilhar: quem paga o IMI e o AIMI",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "11:30",
+   "scheduledAt_utc": "2027-01-01T11:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Taxa mista: 87% dos novos créditos à habitação",
+   "fonte": "Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026), com a ComparaJá.",
+   "ficheiros": [
+    "infoimobiliaria-20270101-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Taxa mista: a mais escolhida nos novos créditos à habitação.\nEm outubro, pesou 87% dos novos empréstimos.\nA taxa mista média foi de 2,98% e a variável de 3,46%.\nA taxa média de todos os novos empréstimos foi de 3,12%.\nSão médias: a tua taxa depende do banco, do spread e do prazo.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Banco de Portugal, via Info Imobiliária, «Prestação média da casa sobe para 455 €» (9/12/2026), com a ComparaJá.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #taxamista #juros #bancodeportugal #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-01T11:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Taxa mista: 87% dos novos créditos à habitação",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "13:30",
+   "scheduledAt_utc": "2027-01-01T13:30:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Comprar ou arrendar um T2: o que diz o idealista",
+   "fonte": "idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270101-carrossel-1.jpg",
+    "infoimobiliaria-20270101-carrossel-2.jpg",
+    "infoimobiliaria-20270101-carrossel-3.jpg",
+    "infoimobiliaria-20270101-carrossel-4.jpg",
+    "infoimobiliaria-20270101-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Comprar sai 16% mais barato do que arrendar? Em média nacional, sim.\nPrestação de 1 205 € contra renda de 1 431 € num T2.\nMas exige cerca de 62 717 € de poupanças: 10% de entrada e 10% de despesas.\nPressupostos: crédito a 30 anos, taxa fixa de 3,03% e financiamento de 90%.\nEm Lisboa e no Porto, comprar já custa mais por mês do que arrendar.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#arrendarouacomprar #idealista #comprarcasa #rendas #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T14:00:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T14:12:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T14:24:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T14:36:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T14:48:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "15:15",
+   "scheduledAt_utc": "2027-01-01T15:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Quanto ter de lado para comprar: 20% do preço",
+   "fonte": "idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270101-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Quanto deves ter de lado para comprar casa?\nCasa de 250 000 € com financiamento de 90%: entrada de 25 000 €.\nMais cerca de 10% para impostos e despesas: 25 000 €.\nAo todo, 50 000 €, ou seja, 20% do preço.\nNa média nacional de um T2, o idealista estima 62 717 €.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#comprarcasa #entrada #poupanças #mercadoimobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-01T15:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Quanto ter de lado para comprar casa: a conta dos 20%",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "17:45",
+   "scheduledAt_utc": "2027-01-01T17:45:00.000Z",
+   "tipo": "imagem",
+   "assunto": "1.º ano do crédito: 6 753 € de juros e 4 674 € de capital",
+   "fonte": "idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270101-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "No primeiro ano do crédito, para onde vai a prestação?\nExemplo: 225 000 € a 30 anos, taxa fixa de 3,03%. Prestação de cerca de 952 €.\nPrimeiro ano: 11 427 € pagos, 6 753 € de juros e 4 674 € de capital.\nNo início, a maior parte da prestação são juros.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista/news (9/12/2026), via Info Imobiliária, «Comprar casa sai 16% mais barato do que arrendar» (15/12/2026). Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #juros #prestação #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-01T18:15:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "20:10",
+   "scheduledAt_utc": "2027-01-01T20:10:00.000Z",
+   "tipo": "video",
+   "assunto": "Mediação com exclusividade: quando é devida a comissão",
+   "fonte": "Info Imobiliária, «Como terminar o contrato com a imobiliária: prazo, aviso e comissão» (9/12/2026), com os artigos 16.º e 19.º da Lei n.º 15/2013.",
+   "ficheiros": [
+    "infoimobiliaria-20270101-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Contrato de mediação: quando é devida a comissão?\nEm regra, sem negócio concluído não há comissão.\nCom exclusividade, se o negócio falha por causa imputável a ti, a comissão acordada também é devida.\nSe o contrato previa a comissão no CPCV, é devida logo que o CPCV é celebrado.\nLê a cláusula da exclusividade antes de assinar.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato com a imobiliária: prazo, aviso e comissão» (9/12/2026), com os artigos 16.º e 19.º da Lei n.º 15/2013.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#mediaçãoimobiliária #comissão #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270101-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-01T20:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Mediação com exclusividade: quando é devida a comissão",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "09:40",
+   "scheduledAt_utc": "2027-01-02T09:40:00.000Z",
+   "tipo": "video",
+   "assunto": "Arrendamento acessível: o que é o RSAA",
+   "fonte": "ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270102-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Arrendamento acessível: o que é o RSAA?\nÉ o Regime Simplificado de Arrendamento Acessível, em vigor desde 1 de junho de 2026.\nA renda não pode passar 80% da mediana de €/m² do concelho.\nO contrato tem, pelo menos, três anos. As rendas têm isenção de IRS ou IRC.\nA adesão faz-se através do IHRU.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamentoacessível #RSAA #senhorios #arrendamento #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-02T10:05:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Arrendamento acessível: o que é o RSAA e como funciona",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "11:20",
+   "scheduledAt_utc": "2027-01-02T11:20:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Prestação em atraso: as 3 únicas coisas que o banco pode cobrar",
+   "fonte": "Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20270102-carrossel-1.jpg",
+    "infoimobiliaria-20270102-carrossel-2.jpg",
+    "infoimobiliaria-20270102-carrossel-3.jpg",
+    "infoimobiliaria-20270102-carrossel-4.jpg",
+    "infoimobiliaria-20270102-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Prestação em atraso: o que o banco pode cobrar.\nJuros de mora: a taxa do contrato mais, no máximo, 3 pontos percentuais.\nUma comissão de até 4% da prestação em falta, entre 12 € e 150 €, uma vez por prestação.\nDespesas pagas a terceiros, só com prova documental.\nQualquer outra comissão ligada ao atraso está proibida.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #prestaçãoematraso #PERSI #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T11:50:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T12:02:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T12:14:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T12:26:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T12:38:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "14:20",
+   "scheduledAt_utc": "2027-01-02T14:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Prestação em atraso: a comissão máxima do banco",
+   "fonte": "Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270102-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Falhaste uma prestação? A comissão do banco tem limites.\nÉ de 4% da prestação em falta, com mínimo de 12 € e máximo de 150 €.\nNuma prestação de 650 €, são 26 €. Numa de 100 €, o mínimo de 12 €.\nSó pode ser cobrada uma vez por cada prestação em falta.\nConfirma os valores no preçário do teu banco.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Prestação da casa em atraso: o que acontece e o que o banco pode cobrar» (11/12/2026), com o Banco de Portugal. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#créditohabitação #prestaçãoematraso #banco #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-02T14:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Prestação em atraso: quanto pode cobrar o banco de comissão",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "16:10",
+   "scheduledAt_utc": "2027-01-02T16:10:00.000Z",
+   "tipo": "imagem",
+   "assunto": "IMT para não residentes: taxa fixa de 7,5%",
+   "fonte": "ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026), e Executive Digest (12/5/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270102-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMT para não residentes: taxa fixa de 7,5%, sem isenções.\nFica de fora quem se tornar residente fiscal nos dois anos seguintes à compra.\nFica de fora também quem arrendar a renda moderada nas condições previstas.\nConfirma o teu caso com um contabilista.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: ECO, «O pacote fiscal da habitação explicado em 13 pontos» (12/5/2026), e Executive Digest (12/5/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMT #nãoresidentes #impostos #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-02T16:40:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "19:50",
+   "scheduledAt_utc": "2027-01-02T19:50:00.000Z",
+   "tipo": "video",
+   "assunto": "IMT em 2027: a isenção da habitação própria sobe para 108 792 €",
+   "fonte": "Santander (25/11/2026) e Dinheiro Vivo (8/10/2026), sobre o OE2027. Decreto enviado para Belém a 15/12/2026, segundo a Forbes Portugal. Atualização de 2,3% verificada por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270102-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IMT em 2027: o limite de isenção da habitação própria permanente sobe.\nDe 106 346 € para 108 792 €, uma atualização de 2,3%.\nPara o IMT Jovem, a isenção total passa a abranger imóveis até 338 141 €.\nSão valores do OE2027, aprovado a 24 de novembro.\nO decreto seguiu para Belém a 15 de dezembro. Confirma a versão publicada.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Santander (25/11/2026) e Dinheiro Vivo (8/10/2026), sobre o OE2027. Decreto enviado para Belém a 15/12/2026, segundo a Forbes Portugal. Atualização de 2,3% verificada por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMT #OE2027 #comprarcasa #impostos #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270102-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-02T20:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IMT em 2027: a isenção da habitação própria sobe para 108 792 €",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "10:10",
+   "scheduledAt_utc": "2027-01-03T10:10:00.000Z",
+   "tipo": "video",
+   "assunto": "Janelas: alumínio, PVC ou madeira",
+   "fonte": "Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20270103-video-1.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Janelas: que caixilho escolher?\nAlumínio: o mais usado. Sem corte térmico conduz muito o calor.\nPVC: bom isolamento térmico e acústico, sobretudo com várias câmaras.\nMadeira: desempenho energético elevado, com manutenção cuidada.\nAs janelas de correr são a pior opção. A DECO PROteste recomenda as oscilobatentes.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a DECO PROteste.\n\nInfo Imobiliária, by OMNI\n\n#janelas #eficiênciaenergética #casaevida #dicasdecasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-03T10:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Janelas: alumínio, PVC ou madeira, qual escolher",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "12:20",
+   "scheduledAt_utc": "2027-01-03T12:20:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Janelas eficientes: vidro, abertura e números a pedir",
+   "fonte": "Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a ADENE e a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20270103-carrossel-1.jpg",
+    "infoimobiliaria-20270103-carrossel-2.jpg",
+    "infoimobiliaria-20270103-carrossel-3.jpg",
+    "infoimobiliaria-20270103-carrossel-4.jpg",
+    "infoimobiliaria-20270103-carrossel-5.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Janelas eficientes: o que olhar.\nO vidro duplo isola melhor do que o simples. O baixo-emissivo conserva o calor no inverno.\nAs oscilobatentes isolam melhor. As janelas de correr são a pior opção.\nPede a etiqueta CLASSE+ e, sem ela, o Uw, de preferência abaixo de 2 W/m²K.\nUma instalação errada estraga o desempenho mesmo numa boa janela.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Janelas eficientes: como escolher e quando compensa trocar as janelas de casa» (15/12/2026), com a ADENE e a DECO PROteste.\n\nInfo Imobiliária, by OMNI\n\n#janelas #eficiênciaenergética #casaevida #dicasdecasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T12:50:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T13:02:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T13:14:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T13:26:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T13:38:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "13:50",
+   "scheduledAt_utc": "2027-01-03T13:50:00.000Z",
+   "tipo": "video",
+   "assunto": "IRS Jovem em 2027: o que se mantém",
+   "fonte": "Santander, «Orçamento do Estado 2027» (25/11/2026), e Dinheiro Vivo (8/10/2026). Decreto enviado para Belém a 15/12/2026, segundo a Forbes Portugal.",
+   "ficheiros": [
+    "infoimobiliaria-20270103-video-2.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "IRS Jovem em 2027: o que se mantém.\nSegundo a Santander, o IRS Jovem mantém-se em 2027 para quem tem até 35 anos.\nO limite indicado é de 55 vezes o IAS.\nO IMT Jovem também tem continuidade em 2027.\nO decreto do OE2027 seguiu para Belém a 15 de dezembro. Confirma a versão publicada.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Santander, «Orçamento do Estado 2027» (25/11/2026), e Dinheiro Vivo (8/10/2026). Decreto enviado para Belém a 15/12/2026, segundo a Forbes Portugal.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IRSjovem #OE2027 #jovens #impostos #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-03T14:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IRS Jovem em 2027: o que se mantém segundo o resumo do OE2027",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "15:40",
+   "scheduledAt_utc": "2027-01-03T15:40:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Preço pedido por m²: Lisboa 6 235 € e Porto 4 349 €",
+   "fonte": "idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270103-imagem.jpg"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Preço mediano pedido por m² em novembro de 2026.\nLisboa: 6 235 €. Porto: 4 349 €.\nA média nacional foi de 3 273 €/m², um novo máximo.\nSão preços de anúncio, não de escritura.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: idealista, via Info Imobiliária, «Preço pedido das casas sobe para 3.273 €/m² em novembro» (7/12/2026).\n\nInfo Imobiliária, by OMNI\n\n#preçodascasas #idealista #mercadoimobiliário #comprarcasa #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-03T16:10:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "20:35",
+   "scheduledAt_utc": "2027-01-03T20:35:00.000Z",
+   "tipo": "video",
+   "assunto": "Aviso em falta: quando não pagas as rendas do período",
+   "fonte": "Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.",
+   "ficheiros": [
+    "infoimobiliaria-20270103-video-3.mp4"
+   ],
+   "commit": "6b257b396c97e80cdce39a9196c3585d02fcb0f0",
+   "legenda": "Avisaste o senhorio fora de prazo? Em regra, pagas as rendas do período em falta.\nNão pagas se a saída resulta de desemprego involuntário.\nNem de incapacidade permanente para o trabalho.\nNem da morte do arrendatário ou de pessoa que vivia com ele em economia comum há mais de um ano.\nGuarda a prova do motivo.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Como terminar o contrato de arrendamento como inquilino: prazos e aviso» (13/12/2026), com os artigos 1098.º e 1100.º do Código Civil.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#arrendamento #inquilino #contratodearrendamento #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270103-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-03T21:00:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Aviso fora de prazo: quando não pagas as rendas em falta",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
   }
  ],
  "nota_stories": "Stories 10-16 Nov agendadas no Planable (FB+IG, nao aprovadas).",
