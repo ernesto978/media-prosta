@@ -3027,6 +3027,378 @@
     "tSAaLqWckBcCjrLeu"
    ],
    "musica": "16-twisterium-summer-music-649366.mp3"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-28T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "leite e lacticínios: é preciso cortar?",
+   "fonte_site": "leite-lacticinios-prostata",
+   "ficheiros": [
+    "img-alimentacao-leite-cortar.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Leite e próstata: é preciso cortar os lacticínios?\nAs provas sobre lacticínios e cancro da próstata são fracas e nem sempre vão no mesmo sentido.\nAlguns estudos veem uma associação fraca, mas não provam que o leite seja a causa.\nHá boas provas de que os lacticínios reduzem o risco de cancro do intestino.\nNão há razão, com o que se sabe hoje, para cortar os lacticínios por causa da próstata.\nPrefira versões magras e quantidades moderadas.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #lacticínios #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-28T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "UroLift e Rezum: entre os comprimidos e a cirurgia",
+   "fonte_site": "urolift-rezum-prostata-aumentada",
+   "ficheiros": [
+    "car-tratamento-urolift-rezum-01.jpg",
+    "car-tratamento-urolift-rezum-02.jpg",
+    "car-tratamento-urolift-rezum-03.jpg",
+    "car-tratamento-urolift-rezum-04.jpg",
+    "car-tratamento-urolift-rezum-05.jpg",
+    "car-tratamento-urolift-rezum-06.jpg",
+    "car-tratamento-urolift-rezum-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "UroLift e Rezum: tratamentos minimamente invasivos para a próstata aumentada\nO UroLift usa pequenos implantes que seguram a próstata afastada da uretra.\nO Rezum usa jatos curtos de vapor de água para encolher a próstata.\nOs dois fazem-se, em regra, em ambulatório, sem cortes na pele.\nO Rezum demora cerca de 20 minutos e a sonda sai até cerca de 5 dias depois.\nNo UroLift, deve contar-se com uma taxa de nova intervenção até 20%.\nFonte: NICE e NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #próstataaumentada #urolift #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-28T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "acordar para urinar: nem sempre é só a próstata",
+   "fonte_site": "apneia-do-sono-nocturia-homem",
+   "ficheiros": [
+    "vid-prevencao-apneia-urinar-noite.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Acordar para urinar: nem sempre é só a próstata\nA noctúria (acordar para urinar) afeta mais de metade dos homens e das mulheres com mais de 50 anos.\nA apneia do sono faz a respiração parar e recomeçar durante a noite.\nSinais: ressonar alto, engasgar-se, acordar muitas vezes e muito cansaço de dia.\nNum estudo, cerca de dois terços dos doentes com apneia tratados com CPAP disseram urinar menos à noite.\nSe ressona alto e acorda muitas vezes a urinar, fale com o médico.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #apneiadosono #noctúria #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-apneia-urinar-noite.jpg",
+   "musica": "17-fugu_vibes-meditative-drawing-circles-ambient-version-646315.mp3"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-29T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "testosterona e cancro da próstata: o que dizem os estudos",
+   "fonte_site": "testosterona-prostata",
+   "ficheiros": [
+    "img-tratamento-testosterona-estudos.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Testosterona e próstata: o que dizem os estudos\nMuitos cancros da próstata precisam de testosterona para crescer.\nEstudos em homens mais velhos com testosterona baixa, tratados com testosterona, não mostraram mais cancros da próstata.\nA terapêutica pode subir o PSA, o que leva a mais biopsias.\nQuem tem cancro da próstata ativo não deve fazer terapêutica de testosterona.\nSó deve ser iniciada por indicação médica, depois de análises.\nFonte: Mayo Clinic.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #testosterona #hormonoterapia #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-29T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "PSA: o que é e como se prepara a análise",
+   "fonte_site": "psa-prostata-o-que-e-resultado",
+   "ficheiros": [
+    "car-prevencao-psa-como-se-prepara-01.jpg",
+    "car-prevencao-psa-como-se-prepara-02.jpg",
+    "car-prevencao-psa-como-se-prepara-03.jpg",
+    "car-prevencao-psa-como-se-prepara-04.jpg",
+    "car-prevencao-psa-como-se-prepara-05.jpg",
+    "car-prevencao-psa-como-se-prepara-06.jpg",
+    "car-prevencao-psa-como-se-prepara-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "PSA: o que é e como se prepara a análise\nO PSA é medido numa análise ao sangue e não é um teste «de cancro».\nUm PSA alto também pode dever-se a aumento benigno da próstata ou a infeção urinária.\nNas 48 horas antes, evite ejaculação, exercício que deixe sem fôlego e andar de bicicleta.\nPode comer e beber normalmente, sem jejum.\nUm PSA elevado não significa que tenha cancro.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #psa #análises #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-29T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "não salte o pequeno-almoço",
+   "fonte_site": "alimentacao-equilibrada-8-dicas-nhs",
+   "ficheiros": [
+    "vid-alimentacao-pequeno-almoco-nhs.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Não salte o pequeno-almoço\nHá quem salte o pequeno-almoço para perder peso.\nUm pequeno-almoço rico em fibra e pobre em gordura, açúcar e sal pode fazer parte de uma alimentação equilibrada.\nExemplo dado: cereais integrais com pouco açúcar, leite meio-gordo e fruta fatiada por cima.\nA fonte não afirma que exista uma dieta que proteja a próstata: apresenta hábitos gerais de alimentação saudável.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #pequenoalmoço #alimentaçãoequilibrada #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-pequeno-almoco-nhs.jpg",
+   "musica": "18-danyvin-guitar-inspiration-643728.mp3"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-30T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "ejacular mais protege da próstata? o que dizem os estudos",
+   "fonte_site": "ejaculacao-frequente-cancro-da-prostata",
+   "ficheiros": [
+    "img-prevencao-ejaculacao-frequente.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Ejacular mais protege da próstata? O que dizem os estudos\nUm grande estudo com 31 925 homens associou 21 ou mais ejaculações por mês a cerca de 20% menos risco de cancro da próstata, face a 4 a 7 por mês.\nPara os cancros avançados, a associação foi mais fraca ou inexistente.\nSão estudos observacionais: mostram uma associação, não provam causa e efeito.\nNão é uma razão para mudar o comportamento sexual: o rastreio e o estilo de vida contam mais.\nFonte: European Urology.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #estudos #cancrodaprostata #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-30T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "5 por dia: o que conta como porção de fruta e legumes",
+   "fonte_site": "alimentacao-equilibrada-8-dicas-nhs",
+   "ficheiros": [
+    "car-alimentacao-fruta-legumes-porcao-01.jpg",
+    "car-alimentacao-fruta-legumes-porcao-02.jpg",
+    "car-alimentacao-fruta-legumes-porcao-03.jpg",
+    "car-alimentacao-fruta-legumes-porcao-04.jpg",
+    "car-alimentacao-fruta-legumes-porcao-05.jpg",
+    "car-alimentacao-fruta-legumes-porcao-06.jpg",
+    "car-alimentacao-fruta-legumes-porcao-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "5 por dia: o que conta como porção de fruta e legumes\nA meta é de pelo menos 5 porções variadas de fruta e legumes por dia.\nUma porção equivale a 80 g de fruta ou legumes frescos, congelados ou em conserva.\nOu a 30 g de fruta seca, preferível às refeições.\nUm copo de 150 ml de sumo ou batido conta como uma porção, mas limite-se a um copo por dia, por causa do açúcar.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #frutaelegumes #alimentaçãoequilibrada #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-30T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "HIFU focal: o que é e que efeitos esperar",
+   "fonte_site": "hifu-terapia-focal-cancro-da-prostata",
+   "ficheiros": [
+    "vid-tratamento-hifu-focal.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "HIFU focal: o que é e que efeitos esperar\nO HIFU usa ultrassons de alta frequência para aquecer e destruir células cancerosas na próstata.\nO HIFU focal trata só a zona do tumor e uma pequena margem à volta.\nCostuma ser feito com anestesia geral e a maioria dos homens vai para casa no próprio dia.\nOs efeitos mais comuns são problemas urinários e dificuldades de ereção. O HIFU focal tende a causar menos efeitos do que a cirurgia ou a radioterapia.\nAinda não se sabe como a eficácia a longo prazo se compara com a dos tratamentos habituais.\nFonte: Prostate Cancer UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #hifu #terapiafocal #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-hifu-focal.jpg",
+   "musica": "19-starostin-cinematic-cinematic-music-647717.mp3"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-31T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "açúcares livres: como ler o rótulo",
+   "fonte_site": "alimentacao-equilibrada-8-dicas-nhs",
+   "ficheiros": [
+    "img-alimentacao-acucares-livres-rotulo.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Açúcares livres: como ler o rótulo\nO que convém reduzir são os açúcares livres: os adicionados a alimentos e bebidas, e os do mel, dos xaropes e dos sumos.\nNão é o açúcar da fruta inteira nem o do leite.\nNo rótulo, mais de 22,5 g de açúcares totais por 100 g é muito. 5 g ou menos é pouco.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #açúcar #rótulos #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-31T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "PET PSMA: o exame que mostra onde está o cancro",
+   "fonte_site": "psma-pet-cancro-da-prostata",
+   "ficheiros": [
+    "car-tratamento-pet-psma-01.jpg",
+    "car-tratamento-pet-psma-02.jpg",
+    "car-tratamento-pet-psma-03.jpg",
+    "car-tratamento-pet-psma-04.jpg",
+    "car-tratamento-pet-psma-05.jpg",
+    "car-tratamento-pet-psma-06.jpg",
+    "car-tratamento-pet-psma-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "PET PSMA: o exame que mostra onde está o cancro\nO PET PSMA usa uma substância radioativa que se liga às células do cancro da próstata.\nDeteta mais focos, e mais pequenos, do que a TAC com cintigrafia óssea.\nUsa-se para ver se o cancro se espalhou e para investigar uma recaída com PSA a subir.\nA consulta demora cerca de 2 a 3 horas.\nPode dar falsos negativos e falsos positivos.\nFonte: Mayo Clinic.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #petpsma #exames #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-31T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "dor ou ardor ao urinar: quando ir ao médico",
+   "fonte_site": "dor-ardor-ao-urinar-homem",
+   "ficheiros": [
+    "vid-prevencao-dor-ardor-urinar.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Dor ou ardor ao urinar: quando ir ao médico\nDor, ardor ou picada ao urinar chama-se disúria. É um sintoma, não um diagnóstico.\nAs causas mais comuns no homem são infeções urinárias, prostatite e uretrite.\nFebre, dor nas costas ou no flanco, sangue na urina ou incapacidade de urinar pedem ajuda médica depressa.\nNão espere que passe sozinho nem tome antibióticos que sobraram.\nO tratamento depende da causa.\nFonte: Cleveland Clinic.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #disúria #urinar #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-dor-ardor-urinar.jpg",
+   "musica": "20-damhall-tropical-trip-647837.mp3"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-01T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Rezum: o que esperar da recuperação",
+   "fonte_site": "urolift-rezum-prostata-aumentada",
+   "ficheiros": [
+    "img-tratamento-rezum-recuperacao.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Rezum: o que esperar da recuperação\nO Rezum encolhe a próstata com pequenas descargas de vapor de água.\nA operação demora cerca de 20 minutos e faz-se em ambulatório.\nVai para casa no mesmo dia, em regra com sonda, retirada até cerca de 5 dias depois.\nOs sintomas continuam a melhorar durante 2 a 3 meses.\nNão tire conclusões na primeira semana.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #rezum #próstataaumentada #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-01T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "próstata aumentada: os dois tipos de sintomas",
+   "fonte_site": "hiperplasia-benigna-da-prostata",
+   "ficheiros": [
+    "car-prevencao-hbp-sintomas-esvaziamento-01.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-02.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-03.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-04.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-05.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-06.jpg",
+    "car-prevencao-hbp-sintomas-esvaziamento-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Próstata aumentada: os dois tipos de sintomas\nQuando a próstata aumenta, pressiona a uretra e dificulta o fluxo da urina.\nOs sintomas de esvaziamento são a hesitação, o jato fraco, o gotejamento no final e a necessidade de fazer força.\nOs de armazenamento são a frequência, a urgência, as perdas de urina com urgência e acordar de noite para urinar.\nNão é causada por cancro da próstata e não aumenta o risco de o ter.\nSangue na urina, dor ao urinar ou não conseguir urinar exigem ajuda urgente.\nFonte: NHS e Associação Portuguesa de Urologia.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #próstataaumentada #sintomas #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-01T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "leite, queijo e próstata: o que mostrou o estudo",
+   "fonte_site": "leite-lacticinios-prostata",
+   "ficheiros": [
+    "vid-alimentacao-leite-queijo-estudo.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Leite, queijo e próstata: o que mostrou o estudo\nUm estudo analisou 114 217 pessoas, seguidas em média 9,4 anos.\nO grupo que mais consumia proteína do leite teve um risco 12% superior, no limite da significância estatística.\nNa proteína do queijo, o risco foi 3% inferior, sem significado estatístico.\nOs autores descrevem a associação como fraca e apontam limites.\nNão há razão, com o que se sabe hoje, para cortar os lacticínios nem para os aumentar por causa da próstata.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #lacticínios #estudos #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-leite-queijo-estudo.jpg",
+   "musica": "21-art_roseman-elegant-classic-piano-649514.mp3"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-02T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "levanta-se de noite para urinar? pense também na apneia",
+   "fonte_site": "apneia-do-sono-nocturia-homem",
+   "ficheiros": [
+    "img-prevencao-apneia-nao-so-prostata.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Levanta-se de noite para urinar? Pense também na apneia do sono\nMuitos homens atribuem a noctúria à próstata e deixam de procurar outras causas.\nA apneia do sono é uma causa possível, sobretudo quando há muita urina de noite.\nSinais: ressonar alto, engasgar-se, acordar muitas vezes e sentir muito cansaço de dia.\nAs duas coisas podem coexistir: o médico deve avaliar as duas hipóteses.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #apneiadosono #sono #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-02T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "lacticínios: o que escolher",
+   "fonte_site": "leite-lacticinios-prostata",
+   "ficheiros": [
+    "car-alimentacao-lacticinios-escolher-01.jpg",
+    "car-alimentacao-lacticinios-escolher-02.jpg",
+    "car-alimentacao-lacticinios-escolher-03.jpg",
+    "car-alimentacao-lacticinios-escolher-04.jpg",
+    "car-alimentacao-lacticinios-escolher-05.jpg",
+    "car-alimentacao-lacticinios-escolher-06.jpg",
+    "car-alimentacao-lacticinios-escolher-07.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Lacticínios e próstata: o que escolher\nAs provas sobre lacticínios e próstata são fracas e nem sempre vão no mesmo sentido.\nHá boas provas de que os lacticínios reduzem o risco de cancro do intestino.\nPrefira leite magro ou meio-gordo, queijo com menos gordura e iogurte natural pouco gordo.\nLeite gordo, manteiga e queijo curado: só ocasionalmente, em porções pequenas.\nNas bebidas vegetais, escolha versões sem açúcar e veja no rótulo se têm cálcio, vitamina B12, iodo e vitamina D.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #lacticínios #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-02T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "menos desejo na hormonoterapia: é comum e há ajuda",
+   "fonte_site": "libido-hormonoterapia-prostata",
+   "ficheiros": [
+    "vid-tratamento-desejo-hormonoterapia.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Menos desejo na hormonoterapia: é comum e há ajuda\nA hormonoterapia baixa a testosterona e reduz o desejo sexual. É um efeito comum.\nAs dificuldades de ereção surgem muitas vezes nas primeiras 6 semanas.\nO cansaço, a ansiedade e as ondas de calor também contribuem.\nOs medicamentos para a ereção ajudam a ereção, mas não aumentam o desejo.\nA intimidade não tem de ser só sexo. Fale com a equipa médica: há ajuda, incluindo terapeutas sexuais.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #hormonoterapia #intimidade #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-desejo-hormonoterapia.jpg",
+   "musica": "22-andriig-romantic-romantics-music-632907.mp3"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-03T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "gordura saturada: onde está e com que trocar",
+   "fonte_site": "alimentacao-equilibrada-8-dicas-nhs",
+   "ficheiros": [
+    "img-alimentacao-gordura-saturada-trocas.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Gordura saturada: onde está e com que trocar\nOs homens não devem ultrapassar, em média, 30 g de gordura saturada por dia.\nEstá na manteiga, na banha, na carne gorda, no queijo duro, nos bolos e nas tartes.\nO NHS sugere trocá-la por gorduras insaturadas, como os óleos vegetais, o peixe gordo e o abacate.\nEscolha carne magra e retire a gordura visível.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #gordurasaturada #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-03T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "cancro da próstata: que opções de tratamento existem",
+   "fonte_site": "tratamentos-cancro-da-prostata-opcoes",
+   "ficheiros": [
+    "car-tratamento-opcoes-cancro-prostata-01.jpg",
+    "car-tratamento-opcoes-cancro-prostata-02.jpg",
+    "car-tratamento-opcoes-cancro-prostata-03.jpg",
+    "car-tratamento-opcoes-cancro-prostata-04.jpg",
+    "car-tratamento-opcoes-cancro-prostata-05.jpg",
+    "car-tratamento-opcoes-cancro-prostata-06.jpg",
+    "car-tratamento-opcoes-cancro-prostata-07.jpg",
+    "car-tratamento-opcoes-cancro-prostata-08.jpg"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "Cancro da próstata: que opções de tratamento existem\nSe o cancro for pequeno e não causar sintomas, pode ser apenas vigiado.\nAs opções incluem cirurgia, radioterapia, hormonoterapia e quimioterapia, isoladas ou combinadas.\nOs tratamentos podem ter efeitos secundários graves e duradouros: peça que lhe expliquem os riscos antes de decidir.\nA escolha depende do tipo de cancro e da sua situação, e é feita com a equipa médica.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #tratamento #cancrodaprostata #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-03T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "PSA elevado: e agora?",
+   "fonte_site": "psa-prostata-o-que-e-resultado",
+   "ficheiros": [
+    "vid-prevencao-psa-elevado-e-agora.mp4"
+   ],
+   "commit": "b4c846cee20f6493c23a0602366c9bb7bf03dd64",
+   "legenda": "PSA elevado: e agora?\nOs resultados do PSA costumam chegar em 1 a 2 semanas.\nSe estiver elevado, pode ser proposto repetir a análise.\nSe continuar elevado, o médico pode discutir o encaminhamento para um especialista, para exames como a ressonância magnética e a biópsia.\nDepois de uma infeção urinária, convém esperar 4 a 6 semanas depois de curada.\nUm PSA elevado não significa que tenha cancro.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #psa #análises #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-psa-elevado-e-agora.jpg",
+   "musica": "23-cloudsystem-life-is-inevitable-nature-epic-648859.mp3"
   }
  ]
 }
