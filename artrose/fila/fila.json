@@ -439,6 +439,748 @@
     "mFW4vFL3Hysy8rMJg",
     "SHhFaG5eKkGCoc5ha"
    ]
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-21T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Dois anti-inflamatórios juntos? Não.",
+   "fonte_site": "medicamentos-para-a-artrose",
+   "ficheiros": [
+    "img-tratamento-dois-anti-inflamatorios.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Dois anti-inflamatórios juntos? Não.\nNão junte dois anti-inflamatórios, como ibuprofeno com naproxeno ou aspirina.\nJuntá-los aumenta o risco de efeitos secundários.\nO paracetamol pode ser tomado ao mesmo tempo, respeitando as doses máximas.\nSe toma anticoagulantes, corticoides ou medicamentos para a tensão arterial, fale com o médico.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #medicamentos #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-21T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Artrose, artrite e reumatismo: qual é a diferença?",
+   "fonte_site": "artrose-artrite-reumatismo-diferenca",
+   "ficheiros": [
+    "car-diaadia-artrose-artrite-reumatismo-01.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-02.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-03.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-04.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-05.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-06.jpg",
+    "car-diaadia-artrose-artrite-reumatismo-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose, artrite e reumatismo: qual é a diferença?\nReumatismo é um nome popular para mais de 150 doenças diferentes.\nArtrite é um termo geral para doença ou inflamação das articulações.\nA artrose é o tipo mais comum, também chamada osteoartrose.\nA artrite reumatoide é uma doença autoimune, com tratamento diferente.\nFonte: Sociedade Portuguesa de Reumatologia e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #reumatismo #artritereumatoide #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-21",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-21T19:30:00Z",
+   "tipo": "video",
+   "tema": "exercicio",
+   "assunto": "Rizartrose: 3 exercícios para o polegar",
+   "fonte_site": "rizartrose",
+   "ficheiros": [
+    "vid-exercicio-polegar-exercicios.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rizartrose: 3 exercícios para o polegar\nExercícios simples, feitos todos os dias e sem dor, ajudam a manter o movimento do polegar.\nAfaste o polegar do indicador e mantenha 30 segundos, 3 vezes.\nFeche a mão num punho solto e mantenha 10 segundos, 10 vezes.\nFaça pinça suave entre o polegar e cada dedo, 10 vezes.\nPeça a um fisioterapeuta um plano adaptado.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #rizartrose #exercicio #artrosept",
+   "titulo_youtube": "Rizartrose (artrose do polegar): 3 exercícios simples para fazer em casa",
+   "musica": "18-danyvin-guitar-inspiration-643728.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-22T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "diaadia",
+   "assunto": "Bicos de papagaio nem sempre doem",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "img-diaadia-bicos-de-papagaio.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Bicos de papagaio nem sempre doem\nOs bicos de papagaio (osteófitos) são saliências de osso típicas da artrose da coluna.\nMuitas pessoas têm alterações no raio-X e nenhuma dor.\nOs estalidos na coluna, por si só, não são sinal de dano.\nManter-se ativo é o tratamento mais importante.\nFonte: Arthritis UK e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-22T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "Perder peso com artrose: 5 passos",
+   "fonte_site": "peso-e-artrose",
+   "ficheiros": [
+    "car-alimentacao-perder-peso-passos-01.jpg",
+    "car-alimentacao-perder-peso-passos-02.jpg",
+    "car-alimentacao-perder-peso-passos-03.jpg",
+    "car-alimentacao-perder-peso-passos-04.jpg",
+    "car-alimentacao-perder-peso-passos-05.jpg",
+    "car-alimentacao-perder-peso-passos-06.jpg",
+    "car-alimentacao-perder-peso-passos-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Perder peso com artrose: 5 passos\nCombine alimentação e exercício.\nPrefira exercício de baixo impacto, como caminhar, nadar ou andar de bicicleta.\nFaça mudanças na alimentação que consiga manter ao longo de meses.\nPeça ajuda ao médico de família ou a um nutricionista.\nSeja paciente: nos estudos, os programas duraram 18 meses.\nFonte: NHS e estudos publicados.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #alimentacao #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-22",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-22T19:30:00Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "Creme de capsaicina: como se usa",
+   "fonte_site": "medicamentos-para-a-artrose",
+   "ficheiros": [
+    "vid-tratamento-creme-capsaicina.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Creme de capsaicina: como se usa\nA capsaicina vem da malagueta.\nUsa-se nas mãos ou nos joelhos quando o gel anti-inflamatório não ajudou.\nAplica-se uma quantidade do tamanho de uma ervilha, até 4 vezes por dia.\nPode aliviar em 2 semanas, mas o efeito completo pode levar até um mês.\nNão use em pele ferida e lave as mãos depois de aplicar.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #medicamentos #artrosept",
+   "titulo_youtube": "Creme de capsaicina na artrose: como usar e o que esperar",
+   "musica": "19-starostin-cinematic-cinematic-music-647717.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-23T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "exercicio",
+   "assunto": "Ombro com artrose? Não deixe de o mexer",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "img-exercicio-ombro-mexer.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Ombro com artrose? Não deixe de o mexer\nDeixar de usar o ombro piora a rigidez.\nO movimento suave ajuda.\nAjuste as atividades e faça pausas nas tarefas que pioram a dor.\nPerder peso, se houver excesso, também ajuda.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #ombro #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-23T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "A artrose tem cura?",
+   "fonte_site": "a-artrose-tem-cura",
+   "ficheiros": [
+    "car-tratamento-artrose-tem-cura-01.jpg",
+    "car-tratamento-artrose-tem-cura-02.jpg",
+    "car-tratamento-artrose-tem-cura-03.jpg",
+    "car-tratamento-artrose-tem-cura-04.jpg",
+    "car-tratamento-artrose-tem-cura-05.jpg",
+    "car-tratamento-artrose-tem-cura-06.jpg",
+    "car-tratamento-artrose-tem-cura-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "A artrose tem cura?\nAté hoje, nenhum tratamento cura a artrose ou faz a cartilagem voltar a crescer.\nO tratamento serve para aliviar a dor, manter o movimento e continuar a fazer o que é importante.\nO exercício adaptado e, quando há excesso de peso, perder peso são as medidas que mais ajudam.\nA artrose não é uma doença mortal.\nFonte: NHS, NICE e Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #tratamento #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-23",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-23T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "Artrose ou artrite reumatoide?",
+   "fonte_site": "artrose-artrite-reumatismo-diferenca",
+   "ficheiros": [
+    "vid-diaadia-artrose-ou-artrite-reumatoide.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose ou artrite reumatoide?\nA artrose é desgaste e reparação da articulação, com perda de cartilagem.\nA artrite reumatoide é uma doença autoimune.\nNa artrose, a rigidez de manhã é curta, normalmente até meia hora.\nNa artrite reumatoide, o diagnóstico precoce é importante para proteger as articulações.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artritereumatoide #artrosept",
+   "titulo_youtube": "Artrose ou artrite reumatoide? As principais diferenças",
+   "musica": "20-damhall-tropical-trip-647837.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-24T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "Não há dieta milagrosa para a artrose",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "img-alimentacao-sem-dieta-milagrosa.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Não há dieta milagrosa para a artrose\nNão há uma dieta especial para a artrose.\nBasta uma alimentação equilibrada, com menos calorias, e exercício regular.\nPerder peso, quando há excesso, reduz a carga sobre a anca e pode aliviar a dor.\nUm médico ou um nutricionista pode ajudar a criar um plano equilibrado.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #alimentacao #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-24T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Artrose da coluna: 6 cuidados no dia a dia",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "car-diaadia-coluna-dia-a-dia-01.jpg",
+    "car-diaadia-coluna-dia-a-dia-02.jpg",
+    "car-diaadia-coluna-dia-a-dia-03.jpg",
+    "car-diaadia-coluna-dia-a-dia-04.jpg",
+    "car-diaadia-coluna-dia-a-dia-05.jpg",
+    "car-diaadia-coluna-dia-a-dia-06.jpg",
+    "car-diaadia-coluna-dia-a-dia-07.jpg",
+    "car-diaadia-coluna-dia-a-dia-08.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose da coluna: 6 cuidados no dia a dia\nMude de posição com frequência.\nNão rode o tronco ao levantar pesos.\nUse uma almofada nem demasiado alta, nem demasiado dura.\nCalor ou frio, embrulhados num pano, até 20 minutos de cada vez.\nFonte: Arthritis UK e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-24",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-24T19:30:00Z",
+   "tipo": "video",
+   "tema": "exercicio",
+   "assunto": "Exercício na artrose: a dose certa",
+   "fonte_site": "tratamento-da-artrose",
+   "ficheiros": [
+    "vid-exercicio-dose-certa.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Exercício na artrose: a dose certa\nO exercício é um dos tratamentos principais, em qualquer fase.\nO ideal é juntar fortalecimento muscular e exercício geral, como caminhar, nadar ou bicicleta.\nFazer demasiado, demasiado depressa ou o exercício errado pode prejudicar.\nSiga o plano do médico ou do fisioterapeuta.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #exercicio #artrosept",
+   "titulo_youtube": "Exercício na artrose: o que fazer e como acertar na dose",
+   "musica": "21-art_roseman-elegant-classic-piano-649514.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-25T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Rizartrose: as talas ajudam",
+   "fonte_site": "rizartrose",
+   "ficheiros": [
+    "img-tratamento-rizartrose-talas.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rizartrose: as talas ajudam\nAs talas ajudam a estabilizar o polegar e a aliviar a dor.\nUma tala macia usa-se durante as tarefas do dia.\nUma tala mais rígida pode usar-se à noite, quando a dor é forte.\nAconselha-se experimentar uma tala bem ajustada durante 6 semanas e depois avaliar.\nUm terapeuta ocupacional ou um fisioterapeuta da mão pode ajudar a escolher.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #rizartrose #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-25T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "exercicio",
+   "assunto": "Artrose da coluna: quanto exercício?",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "car-exercicio-coluna-quanto-exercicio-01.jpg",
+    "car-exercicio-coluna-quanto-exercicio-02.jpg",
+    "car-exercicio-coluna-quanto-exercicio-03.jpg",
+    "car-exercicio-coluna-quanto-exercicio-04.jpg",
+    "car-exercicio-coluna-quanto-exercicio-05.jpg",
+    "car-exercicio-coluna-quanto-exercicio-06.jpg",
+    "car-exercicio-coluna-quanto-exercicio-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose da coluna: quanto exercício?\nExercício aeróbico: 2 horas e meia por semana, cerca de 20 minutos por dia.\nFortalecimento muscular: 2 dias por semana.\nEquilíbrio: pelo menos 2 dias por semana, se houver risco de quedas.\nNa artrose cervical, exercícios suaves para o pescoço e uma boa postura ajudam.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-25",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-25T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "A artrose não piora sempre",
+   "fonte_site": "a-artrose-tem-cura",
+   "ficheiros": [
+    "vid-diaadia-artrose-nao-piora-sempre.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "A artrose não piora sempre\nOs sintomas costumam ir e vir, com fases melhores e piores.\nOs sintomas podem melhorar com o tempo.\nAs alterações no raio-X nem sempre correspondem à dor.\nNa artrose das mãos, a dor costuma ser mais forte durante alguns anos e depois acalmar.\nFonte: NHS e Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #diaadia #artrosept",
+   "titulo_youtube": "A artrose piora sempre? O que se sabe sobre a evolução",
+   "musica": "22-andriig-romantic-romantics-music-632907.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-26T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "diaadia",
+   "assunto": "Rizartrose: mais comum do que parece",
+   "fonte_site": "rizartrose",
+   "ficheiros": [
+    "img-diaadia-rizartrose-quem-tem.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rizartrose: mais comum do que parece\nA rizartrose é a artrose da base do polegar.\nEntre os 50 e os 60 anos, há sinais dela em 33% das mulheres e 11% dos homens.\nDepois dos 75 anos, em 40% das mulheres e 25% dos homens.\nMuitas pessoas com sinais de rizartrose não têm sintomas importantes.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #rizartrose #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-26T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Anti-inflamatórios em comprimido: quem deve ter cuidado",
+   "fonte_site": "medicamentos-para-a-artrose",
+   "ficheiros": [
+    "car-tratamento-anti-inflamatorios-comprimidos-01.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-02.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-03.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-04.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-05.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-06.jpg",
+    "car-tratamento-anti-inflamatorios-comprimidos-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Anti-inflamatórios em comprimido: quem deve ter cuidado\nFale com o médico ou o farmacêutico antes de os tomar se tem ou teve úlcera no estômago.\nO mesmo se tem asma, doença do coração, dos rins ou do fígado.\nOu se já teve um enfarte ou um AVC.\nOs comprimidos são muitas vezes receitados com um protetor do estômago.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #medicamentos #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-26",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-26T19:30:00Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "Peso e artrose: 3 mitos",
+   "fonte_site": "peso-e-artrose",
+   "ficheiros": [
+    "vid-alimentacao-mitos-peso.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Peso e artrose: 3 mitos\nCom dor, há exercício de baixo impacto possível, como nadar ou andar de bicicleta.\nFazer dieta não dispensa o exercício, que é um dos tratamentos mais importantes.\nPerder peso, quando há excesso, também se recomenda na artrose da anca.\nNão faz a artrose desaparecer, mas reduz a carga sobre a articulação.\nFonte: NHS e estudos publicados.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #artrosept",
+   "titulo_youtube": "Peso e artrose: 3 mitos que vale a pena esclarecer",
+   "musica": "23-cloudsystem-life-is-inevitable-nature-epic-648859.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-27T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "exercicio",
+   "assunto": "Mãos com artrose: exercício com cuidado",
+   "fonte_site": "artrose-das-maos",
+   "ficheiros": [
+    "img-exercicio-maos-cuidados.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Mãos com artrose: exercício com cuidado\nExercícios suaves ajudam a manter a força e o movimento das mãos.\nEvite pesos e posições em que o peso do corpo assenta nas mãos.\nAlgumas posturas de ioga ou pilates são exemplo disso.\nUm terapeuta da mão pode ensinar os exercícios certos.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedasmaos #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-27T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Dor no ombro: nem sempre é artrose",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "car-diaadia-dor-ombro-causas-01.jpg",
+    "car-diaadia-dor-ombro-causas-02.jpg",
+    "car-diaadia-dor-ombro-causas-03.jpg",
+    "car-diaadia-dor-ombro-causas-04.jpg",
+    "car-diaadia-dor-ombro-causas-05.jpg",
+    "car-diaadia-dor-ombro-causas-06.jpg",
+    "car-diaadia-dor-ombro-causas-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Dor no ombro: nem sempre é artrose\nDor e rigidez durante meses podem ser ombro congelado ou artrose.\nDor que piora com o uso pode ser tendinite ou bursite.\nFormigueiro e ombro que salta podem ser instabilidade.\nDor súbita e muito forte, com o braço deformado, exige observação urgente.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #ombro #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-27",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-27T19:30:00Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "Artrose da coluna: que tratamentos há?",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "vid-tratamento-coluna-tratamentos.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose da coluna: que tratamentos há?\nO exercício é a base do tratamento.\nParacetamol ou anti-inflamatórios ajudam muitas pessoas.\nAs infiltrações de corticoide podem aliviar durante alguns meses.\nA cirurgia é o último recurso: a maioria das pessoas melhora sem ela.\nFonte: Arthritis UK e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #artrosept",
+   "titulo_youtube": "Artrose da coluna: os tratamentos, do exercício à cirurgia",
+   "musica": "01-twisterium-piano-beauty-645793.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-28T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Ibuprofeno: atenção ao tempo",
+   "fonte_site": "medicamentos-para-a-artrose",
+   "ficheiros": [
+    "img-tratamento-ibuprofeno-dias.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Ibuprofeno: atenção ao tempo\nO ibuprofeno em comprimido não deve ser tomado mais de 10 dias sem indicação médica.\nTome os anti-inflamatórios com ou depois de comer.\nO risco de efeitos secundários aumenta com doses altas e uso prolongado.\nFale com o médico se tiver azia ou dor de estômago enquanto os toma.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #medicamentos #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-28T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Nódulos nos dedos: o que são?",
+   "fonte_site": "artrose-das-maos",
+   "ficheiros": [
+    "car-diaadia-nodulos-dedos-01.jpg",
+    "car-diaadia-nodulos-dedos-02.jpg",
+    "car-diaadia-nodulos-dedos-03.jpg",
+    "car-diaadia-nodulos-dedos-04.jpg",
+    "car-diaadia-nodulos-dedos-05.jpg",
+    "car-diaadia-nodulos-dedos-06.jpg",
+    "car-diaadia-nodulos-dedos-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Nódulos nos dedos: o que são?\nSão pequenos altos duros, formados por saliências de osso.\nOs de Heberden aparecem na ponta dos dedos e os de Bouchard no meio.\nQuando se formam, podem ficar vermelhos, quentes e dolorosos.\nCom o tempo, a dor costuma acalmar, embora os nódulos fiquem.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedasmaos #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-28",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-28T19:30:00Z",
+   "tipo": "video",
+   "tema": "exercicio",
+   "assunto": "Ombro com artrose: exercício com cabeça",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "vid-exercicio-ombro-exercicio.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Ombro com artrose: exercício com cabeça\nOs exercícios fortalecem os músculos, melhoram o movimento e reduzem a rigidez.\nMantê-los 6 a 8 semanas ajuda a evitar que a dor volte.\nEvite exercícios intensos ou máquinas pesadas sem orientação.\nUm fisioterapeuta pode preparar um plano adaptado.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #ombro #exercicio #artrosept",
+   "titulo_youtube": "Artrose do ombro: como fazer exercício sem exageros",
+   "musica": "02-99instrumentals-acoustic-guitar-648253.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-29T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "diaadia",
+   "assunto": "Rigidez de manhã com mais de meia hora?",
+   "fonte_site": "artrose-artrite-reumatismo-diferenca",
+   "ficheiros": [
+    "img-diaadia-rigidez-manha.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rigidez de manhã com mais de meia hora?\nNa artrose, a rigidez de manhã costuma durar até meia hora.\nSe dura mais, fale com o médico de família.\nO mesmo se tiver dor e inchaço em várias articulações das mãos, dos pés ou dos pulsos.\nOu dor nas articulações com cansaço ou perda de peso.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #sintomas #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-29T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "Suplementos para a artrose: o que se sabe",
+   "fonte_site": "a-artrose-tem-cura",
+   "ficheiros": [
+    "car-alimentacao-suplementos-01.jpg",
+    "car-alimentacao-suplementos-02.jpg",
+    "car-alimentacao-suplementos-03.jpg",
+    "car-alimentacao-suplementos-04.jpg",
+    "car-alimentacao-suplementos-05.jpg",
+    "car-alimentacao-suplementos-06.jpg",
+    "car-alimentacao-suplementos-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Suplementos para a artrose: o que se sabe\nO NICE não recomenda glucosamina nem condroitina, por falta de provas fortes.\nÓleo de peixe e curcuma têm pouca ou nenhuma evidência de benefício na artrose da anca.\nNenhum suplemento demonstrou regenerar a cartilagem nas pessoas.\nAlguns podem interagir com outros medicamentos: fale com o médico antes de experimentar.\nFonte: NICE, Arthritis UK e AAOS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #suplementos #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-29",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-29T19:30:00Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "Prótese da anca: o que saber",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "vid-tratamento-protese-anca.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Prótese da anca: o que saber\nA prótese total da anca é uma das operações com melhores resultados.\nAs próteses atuais duram pelo menos 15 anos.\nConsidera-se quando o tratamento sem cirurgia não resulta e os sintomas afetam muito a qualidade de vida.\nA idade, o peso ou outras doenças não devem, por si só, excluir o encaminhamento.\nFonte: Arthritis UK e NICE.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #artrosept",
+   "titulo_youtube": "Prótese da anca: quanto dura e quando se considera",
+   "musica": "03-art_roseman-romantic-evening-jazz-trio-646569.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-30T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "exercicio",
+   "assunto": "Anca com artrose: bicicleta e natação",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "img-exercicio-anca-bicicleta.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Anca com artrose: bicicleta e natação\nNa maioria dos casos, pode andar de bicicleta com artrose da anca.\nA bicicleta e a natação são exercícios de baixo impacto recomendados.\nComece devagar e vá aumentando.\nNa artrose da anca, o exercício é a base do tratamento para todas as pessoas.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-30T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Artrose do ombro: quando se pensa em cirurgia",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "car-tratamento-ombro-cirurgia-01.jpg",
+    "car-tratamento-ombro-cirurgia-02.jpg",
+    "car-tratamento-ombro-cirurgia-03.jpg",
+    "car-tratamento-ombro-cirurgia-04.jpg",
+    "car-tratamento-ombro-cirurgia-05.jpg",
+    "car-tratamento-ombro-cirurgia-06.jpg",
+    "car-tratamento-ombro-cirurgia-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose do ombro: quando se pensa em cirurgia\nA cirurgia só se considera quando a dor ou a limitação se tornam graves.\nA artroscopia é para artrose ligeira e o alívio é muitas vezes temporário.\nNa artrose avançada, pode fazer-se uma prótese total do ombro.\nDepois da cirurgia, o exercício faz parte da recuperação.\nFonte: AAOS e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #ombro #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-30",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-30T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "Artrose da coluna: 4 sinais de urgência",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "vid-diaadia-coluna-urgencia.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artrose da coluna: 4 sinais de urgência\nDificuldade em urinar ou perda de controlo da bexiga ou do intestino.\nDormência ou formigueiro na zona genital ou nas nádegas.\nPerda de força nas pernas ou dificuldade nova em andar.\nDor nas costas ou no pescoço com febre ou mal-estar geral.\nNestes casos, ligue 112 ou vá às urgências.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #artrosept",
+   "titulo_youtube": "Artrose da coluna: 4 sinais de urgência a não ignorar",
+   "musica": "04-lnplusmusic-upbeat-upbeat-music-649038.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2026-12-31T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "Artroscopia não trata a artrose do joelho",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "img-tratamento-artroscopia-joelho.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Artroscopia não trata a artrose do joelho\nO NICE recomenda que não se faça lavagem ou limpeza artroscópica para tratar a artrose.\nPode fazer sentido quando o joelho bloqueia por um problema mecânico.\nA prótese considera-se quando os sintomas afetam muito a qualidade de vida e o tratamento sem cirurgia não resulta.\nFonte: NICE.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2026-12-31T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "diaadia",
+   "assunto": "Anca com artrose: dormir, sentar e vestir",
+   "fonte_site": "artrose-da-anca",
+   "ficheiros": [
+    "car-diaadia-anca-dormir-sentar-01.jpg",
+    "car-diaadia-anca-dormir-sentar-02.jpg",
+    "car-diaadia-anca-dormir-sentar-03.jpg",
+    "car-diaadia-anca-dormir-sentar-04.jpg",
+    "car-diaadia-anca-dormir-sentar-05.jpg",
+    "car-diaadia-anca-dormir-sentar-06.jpg",
+    "car-diaadia-anca-dormir-sentar-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Anca com artrose: dormir, sentar e vestir\nPara dormir de lado, ponha uma almofada entre as pernas.\nDe costas, uma almofada debaixo dos joelhos.\nPrefira cadeiras firmes e mais altas.\nCalçadeiras de cabo longo e pinças para apanhar objetos ajudam no dia a dia.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedaanca #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2026-12-31",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2026-12-31T19:30:00Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "Perder peso: quanto mais, melhor?",
+   "fonte_site": "peso-e-artrose",
+   "ficheiros": [
+    "vid-alimentacao-perder-mais-peso.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Perder peso: quanto mais, melhor?\nNum ensaio de 18 meses com 240 adultos com artrose do joelho, quem perdeu 10% a 20% do peso teve benefícios importantes.\nQuem perdeu 20% ou mais teve cerca de 25% menos dor e melhor função.\nTeve também menos sinais de inflamação no sangue.\nDefina um objetivo realista com o médico, o enfermeiro de família ou um nutricionista.\nFonte: estudos publicados.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #artrosept",
+   "titulo_youtube": "Artrose do joelho e peso: quanto mais peso perde, mais alívio?",
+   "musica": "05-audiocopper-morning-649381.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-01T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "diaadia",
+   "assunto": "Quem trata a artrose?",
+   "fonte_site": "artrose-artrite-reumatismo-diferenca",
+   "ficheiros": [
+    "img-diaadia-quem-trata.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Quem trata a artrose?\nNa maioria dos casos, o médico de família, com apoio da fisioterapia.\nPode ser necessário um reumatologista ou um ortopedista.\nNão existe uma análise para a artrose.\nAs análises servem sobretudo para excluir outras doenças, como a artrite reumatoide ou a gota.\nFonte: NHS e NICE.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #saude #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-01T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "exercicio",
+   "assunto": "Desporto com artrose do joelho? Na maioria dos casos, sim",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "car-exercicio-desporto-joelho-01.jpg",
+    "car-exercicio-desporto-joelho-02.jpg",
+    "car-exercicio-desporto-joelho-03.jpg",
+    "car-exercicio-desporto-joelho-04.jpg",
+    "car-exercicio-desporto-joelho-05.jpg",
+    "car-exercicio-desporto-joelho-06.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Desporto com artrose do joelho? Na maioria dos casos, sim\nCaminhar, nadar, hidroginástica e bicicleta são boas opções.\nDesportos com saltos e mudanças bruscas de direção podem agravar a dor.\nDemasiada atividade aumenta a dor e muito pouca deixa o joelho mais rígido.\nPeça ao fisioterapeuta um plano adaptado.\nFonte: Arthritis UK e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #artrosedojoelho #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-01",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-01T19:30:00Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "Promessas de cura: 4 sinais de alerta",
+   "fonte_site": "a-artrose-tem-cura",
+   "ficheiros": [
+    "vid-tratamento-promessas-cura.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Promessas de cura: 4 sinais de alerta\nDesconfie de quem promete curar a artrose ou regenerar a cartilagem.\nDesconfie de tratamentos apoiados só em testemunhos, sem estudos publicados.\nE de quem diz que os médicos não querem que saiba ou pede pagamento adiantado.\nAntes de gastar dinheiro, pergunte ao médico ou ao farmacêutico.\nFonte: NHS, NICE e Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #tratamento #artrosept",
+   "titulo_youtube": "Artrose: 4 sinais de alerta em promessas de cura",
+   "musica": "06-echobrainz-happy-mandolin-637052.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-02T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "exercicio",
+   "assunto": "Ginásio com artrose da coluna? Sim",
+   "fonte_site": "artrose-da-coluna",
+   "ficheiros": [
+    "img-exercicio-ginasio-coluna.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Ginásio com artrose da coluna? Sim\nNa maioria dos casos, pode fazer ginásio com artrose da coluna.\nComece devagar.\nPrefira exercícios orientados por um profissional.\nNuma crise, a dor costuma melhorar em algumas semanas, embora possa voltar.\nFonte: Arthritis UK e NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #coluna #exercicio #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-02T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Infiltrações de corticoide: articulação a articulação",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "car-tratamento-infiltracoes-articulacoes-01.jpg",
+    "car-tratamento-infiltracoes-articulacoes-02.jpg",
+    "car-tratamento-infiltracoes-articulacoes-03.jpg",
+    "car-tratamento-infiltracoes-articulacoes-04.jpg",
+    "car-tratamento-infiltracoes-articulacoes-05.jpg",
+    "car-tratamento-infiltracoes-articulacoes-06.jpg",
+    "car-tratamento-infiltracoes-articulacoes-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Infiltrações de corticoide: articulação a articulação\nNo ombro, não se recomendam mais de duas ou três infiltrações de corticoide.\nNa anca, normalmente não se fazem mais de três por ano.\nNa coluna, o alívio pode durar alguns meses.\nOferecem-se quando os outros tratamentos não resultam.\nFonte: NHS, NICE, AAOS e Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #infiltracoes #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-02",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-02T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "Rizartrose: como poupar o polegar",
+   "fonte_site": "rizartrose",
+   "ficheiros": [
+    "vid-diaadia-rizartrose-poupar.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rizartrose: como poupar o polegar\nFaça pausas frequentes nas tarefas com as mãos.\nUse a palma da mão inteira em vez de fazer pinça com as pontas dos dedos.\nLevante objetos pesados com as duas mãos.\nAbre-frascos, adaptadores para chaves e talheres de cabo grosso poupam muito o polegar.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #rizartrose #artrosept",
+   "titulo_youtube": "Rizartrose: dicas para poupar o polegar no dia a dia",
+   "musica": "07-ashot_danielyan-smart-man-dreamy-melodic-documentary-cinematic-piano-642820.mp3",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-03T10:30:00Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "Joelho com dor? O peso conta",
+   "fonte_site": "artrose-do-joelho",
+   "ficheiros": [
+    "img-alimentacao-peso-joelho.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Joelho com dor? O peso conta\nO excesso de peso está ligado aos sintomas em quase 1 em cada 4 pessoas com dor no joelho.\nAumenta o risco de a artrose do joelho aparecer e de progredir.\nMesmo uma perda de peso pequena ajuda.\nFonte: Arthritis UK.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #peso #artrosedojoelho #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-03T14:00:00Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "Rizartrose: a cirurgia e a recuperação",
+   "fonte_site": "rizartrose",
+   "ficheiros": [
+    "car-tratamento-rizartrose-cirurgia-01.jpg",
+    "car-tratamento-rizartrose-cirurgia-02.jpg",
+    "car-tratamento-rizartrose-cirurgia-03.jpg",
+    "car-tratamento-rizartrose-cirurgia-04.jpg",
+    "car-tratamento-rizartrose-cirurgia-05.jpg",
+    "car-tratamento-rizartrose-cirurgia-06.jpg",
+    "car-tratamento-rizartrose-cirurgia-07.jpg"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Rizartrose: a cirurgia e a recuperação\nA cirurgia considera-se quando a dor é grave ou o tratamento sem cirurgia não resultou.\nA operação mais comum é a trapeziectomia.\nConvém evitar levantar pesos durante cerca de 12 semanas.\nO benefício completo pode demorar até 9 meses a sentir-se.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #rizartrose #artrosept",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-03",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-03T19:30:00Z",
+   "tipo": "video",
+   "tema": "diaadia",
+   "assunto": "Ombro com artrose: dormir e descansar",
+   "fonte_site": "artrose-do-ombro",
+   "ficheiros": [
+    "vid-diaadia-ombro-dormir.mp4"
+   ],
+   "commit": "d04de3131f6cfcf299a01ec62a099bd9e6520231",
+   "legenda": "Ombro com artrose: dormir e descansar\nA dor à noite é comum, sobretudo ao deitar sobre o ombro afetado.\nUma almofada a apoiar o braço pode ajudar.\nSentado, apoie as costas numa almofada e o braço numa almofada no colo.\nSe a dor afetar o sono, fale com o médico de família.\nFonte: NHS.\nFaça o teste em artrose.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#artrose #ombro #artrosept",
+   "titulo_youtube": "Artrose do ombro: dicas para dormir e descansar melhor",
+   "musica": "08-damhall-joyful-moment-649834.mp3",
+   "estado": "pronto"
   }
  ]
 }
