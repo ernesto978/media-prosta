@@ -1,6 +1,6 @@
 {
- "nota": "Peças de 10/11 a 20/12 agendadas no Planable (sem aprovar), exceto as entradas marcadas «falhou» (rascunhos sem media por Storage full a 30/11-13/12, ou hora já passada em 2 a 6/12). Reagendado a 7/12/2026.",
- "ultimo_dia_agendado_ate": "2026-12-20",
+ "nota": "Peças de 10/11 a 20/12 agendadas no Planable (sem aprovar), exceto as entradas marcadas «falhou» (rascunhos sem media por Storage full a 30/11-13/12, ou hora já passada em 2 a 6/12). Reagendado a 7/12/2026. Peças de 21/12 a 03/01 agendadas a 21/12/2026 (sem aprovar).",
+ "ultimo_dia_agendado_ate": "2027-01-03",
  "pecas": [
   {
    "data": "2026-11-10",
@@ -6317,12 +6317,22 @@
       "infoimobiliaria-20261221-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-21T10:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "WfnuPmhN25RRvGdg8",
+      "GcCkz5LRgpGrfJDfP"
+     ]
     }
    ],
    "titulo_youtube": "Taxa mais baixa, proposta mais cara? A conta com a FINE",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "mhcCQmr9CfCJFYgeF",
+    "aniEYy65hJyTbdtzM",
+    "Kz7uMLiTkKTtiibQG",
+    "TSFPSmctvpa8RZdss"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -6345,35 +6355,59 @@
      "ficheiros": [
       "infoimobiliaria-20261221-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T11:45:00.000Z"
+     "scheduledAt_utc": "2026-12-21T11:45:00.000Z",
+     "planable_ids": [
+      "GTEfEQ3yGe6wqFq84",
+      "ECRkMWyvQLGwa4RNP"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261221-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T11:57:00.000Z"
+     "scheduledAt_utc": "2026-12-21T11:57:00.000Z",
+     "planable_ids": [
+      "927ZEvKz9cK4DjEoD",
+      "yrcgLyThbeN2ih7qn"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261221-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T12:09:00.000Z"
+     "scheduledAt_utc": "2026-12-21T12:09:00.000Z",
+     "planable_ids": [
+      "fs5G8ZfMofredou5D",
+      "ZBSxE3F5oayin9Lng"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261221-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T12:21:00.000Z"
+     "scheduledAt_utc": "2026-12-21T12:21:00.000Z",
+     "planable_ids": [
+      "GnybtfBg8tJXvrq4R",
+      "HSk2uB5xn8rSsaTJs"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261221-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T12:33:00.000Z"
+     "scheduledAt_utc": "2026-12-21T12:33:00.000Z",
+     "planable_ids": [
+      "RqRrHvNQqmA6StbeW",
+      "y4vF2YsTKPoL5tQQk"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "YX6tuMHuPYAd65zmN",
+    "yNoS72w5ZM8pNjYHv"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -6393,12 +6427,22 @@
       "infoimobiliaria-20261221-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-21T14:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "vtbQdR3R96C3RwkD5",
+      "D5tFavyw5gyEtu5we"
+     ]
     }
    ],
    "titulo_youtube": "Vender casa arrendada: o inquilino tem 30 dias para responder",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "5Bes9bQkTnkrhwrga",
+    "mApyrLQj7BaTqCMZW",
+    "ukomWcFogrGgYMeDS",
+    "BMhq52K5u8FYGWABs"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -6417,11 +6461,19 @@
      "ficheiros": [
       "infoimobiliaria-20261221-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-21T17:15:00.000Z"
+     "scheduledAt_utc": "2026-12-21T17:15:00.000Z",
+     "planable_ids": [
+      "8SpSLwGhYMR9PRzC4",
+      "CKsRaPXRJSFwJS2SA"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "eXHFY3vcy4DMmauhz",
+    "grbBDC8dxu7tSN25m"
+   ]
   },
   {
    "data": "2026-12-21",
@@ -6441,12 +6493,22 @@
       "infoimobiliaria-20261221-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-21T20:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "qoaLx3yLxfewWrWh4",
+      "iRfY58hQe6rtA7hor"
+     ]
     }
    ],
    "titulo_youtube": "Trocar as janelas compensa? A conta em anos",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "98icpQnFBE4gJMi2A",
+    "S2cvK4unjceXJvL2C",
+    "EfixgCNy3tpfjeLB4",
+    "ex3iryzNJ7aSwSrj9"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -6466,12 +6528,22 @@
       "infoimobiliaria-20261222-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-22T10:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "bMfDmRrEfHQifBNec",
+      "a6eypTNcq7iZevrJt"
+     ]
     }
    ],
    "titulo_youtube": "BCE sobe os juros para 2,75%: quanto sobe a prestação",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "L4yufPAc2jCm4SW9e",
+    "rytgoEepK9f6Wkue3",
+    "KAm8WHTxtcM7gtcRW",
+    "7WYJgR3FHpcb5yTGH"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -6494,35 +6566,59 @@
      "ficheiros": [
       "infoimobiliaria-20261222-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T12:30:00.000Z"
+     "scheduledAt_utc": "2026-12-22T12:30:00.000Z",
+     "planable_ids": [
+      "LPXruM8ZarXJmxpBL",
+      "DKFgLtFhtGLHohWTF"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261222-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T12:42:00.000Z"
+     "scheduledAt_utc": "2026-12-22T12:42:00.000Z",
+     "planable_ids": [
+      "Sb4thjnSFtGHy87ZF",
+      "bx2EbbFLhQGkCa5fu"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261222-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T12:54:00.000Z"
+     "scheduledAt_utc": "2026-12-22T12:54:00.000Z",
+     "planable_ids": [
+      "u5jqm5G97hGfSgght",
+      "W8uNFuLAaqyyFz3NA"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261222-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T13:06:00.000Z"
+     "scheduledAt_utc": "2026-12-22T13:06:00.000Z",
+     "planable_ids": [
+      "7xMdMEx8jy4nL4Z3M",
+      "MQxWx5tYdXo3NpQ8D"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261222-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T13:18:00.000Z"
+     "scheduledAt_utc": "2026-12-22T13:18:00.000Z",
+     "planable_ids": [
+      "Sa59xutvApZLLjkte",
+      "uNRYYaYSg4Nt2t29r"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "cY7Nqjmoob9hZPorZ",
+    "N7CbEAmHophdSDenk"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -6542,12 +6638,22 @@
       "infoimobiliaria-20261222-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-22T13:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "6bTQ7fnEqSd5Euvjr",
+      "kz8TPTTtdYGShFJWa"
+     ]
     }
    ],
    "titulo_youtube": "Terminar o contrato de arrendamento: prazos e aviso, com um exemplo",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "qmf8Ss2PqmhtFmwC5",
+    "mJ5GRn6LcEWwcrtsN",
+    "iF4hnxSknDRe9Xb9a",
+    "fACWMhpa6LcPZdFrd"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -6566,11 +6672,19 @@
      "ficheiros": [
       "infoimobiliaria-20261222-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-22T16:00:00.000Z"
+     "scheduledAt_utc": "2026-12-22T16:00:00.000Z",
+     "planable_ids": [
+      "BisoS53tGGtgJoQQR",
+      "YN2MkNto4ySjD4Tn6"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "PpRMBWjGEN3j6XasG",
+    "DYunZr4wjiY9nzD82"
+   ]
   },
   {
    "data": "2026-12-22",
@@ -6590,12 +6704,22 @@
       "infoimobiliaria-20261222-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-22T20:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "hP3LvGu96qn4NQz4e",
+      "vcFWKur3XQxQhvLEa"
+     ]
     }
    ],
    "titulo_youtube": "Casa em planta: quanto pagas antes de a casa existir",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "7JJutGLEu8cfb6boq",
+    "FB3Podf6kHpoN9Jct",
+    "b3TAg62vFtQwSDDfq",
+    "HaP9F4qgR843rq5Fk"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -6615,12 +6739,22 @@
       "infoimobiliaria-20261223-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-23T09:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "iJfvbX92HiYfnrgEy",
+      "uycoStx7L3aiFFN6d"
+     ]
     }
    ],
    "titulo_youtube": "IMT Jovem: mudar de emprego a mais de 100 km não faz perder a isenção",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Mv7qvmAMs7h63YAtz",
+    "rtBw5itJ7cAzy4prt",
+    "ZCpjhnEbGKbcrzDcQ",
+    "RBsiJrhiJFwMWjSqe"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -6643,35 +6777,59 @@
      "ficheiros": [
       "infoimobiliaria-20261223-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T12:15:00.000Z"
+     "scheduledAt_utc": "2026-12-23T12:15:00.000Z",
+     "planable_ids": [
+      "5de5vDADmyGFeNeae",
+      "khrQmpJdnuR39LMsz"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261223-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T12:27:00.000Z"
+     "scheduledAt_utc": "2026-12-23T12:27:00.000Z",
+     "planable_ids": [
+      "eRAPxSLHbPqSWgpGM",
+      "mptkQWx45nxnF4Gsu"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261223-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T12:39:00.000Z"
+     "scheduledAt_utc": "2026-12-23T12:39:00.000Z",
+     "planable_ids": [
+      "6wfuKZZpBFjvqa3fw",
+      "4ZhTuRW3z7BJohtyZ"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261223-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T12:51:00.000Z"
+     "scheduledAt_utc": "2026-12-23T12:51:00.000Z",
+     "planable_ids": [
+      "KNtKXEYjrx2fhyA2J",
+      "N8BcYKLdrGgdoL77Y"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261223-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T13:03:00.000Z"
+     "scheduledAt_utc": "2026-12-23T13:03:00.000Z",
+     "planable_ids": [
+      "mq7uBf3732Awo6vjY",
+      "ie8QLocRXmevm5NWf"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "oRCSM8ys2nMCnWfHn",
+    "q3cjqJ9SK5qWu38a7"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -6691,12 +6849,22 @@
       "infoimobiliaria-20261223-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-23T14:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "RYXcLRBF2S7Fo72sT",
+      "ZiP6hAQ8tQ6xgoiXY"
+     ]
     }
    ],
    "titulo_youtube": "Prestação do crédito em atraso: quanto custa e o que fazer",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Ks7FpxMYNvXHcAzuy",
+    "DCkhaJ2bCt4GYMfdM",
+    "KZw9jBLYY3XBA7EeK",
+    "CGfbzqKxqsjnpWmBM"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -6715,11 +6883,19 @@
      "ficheiros": [
       "infoimobiliaria-20261223-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-23T17:45:00.000Z"
+     "scheduledAt_utc": "2026-12-23T17:45:00.000Z",
+     "planable_ids": [
+      "wXaq6uqvaSKMSGJW2",
+      "bNMddc33ToFMncMGc"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "AisMjhnNfWg7DGbRo",
+    "jogS6DMR7kyNA8xua"
+   ]
   },
   {
    "data": "2026-12-23",
@@ -6739,12 +6915,22 @@
       "infoimobiliaria-20261223-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-23T21:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "T8oYxn42QvX62fwkh",
+      "YeZQfHnTCEB9feoHf"
+     ]
     }
    ],
    "titulo_youtube": "Comprar ou arrendar um T2? 1 205 € de prestação contra 1 431 € de renda",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Fg8rybSjpFDxS6bJQ",
+    "5HhFRuMhnF7Lyhqcy",
+    "j6nq4NnaZoYJ7qYwn",
+    "ALhBqR8uyXSZbBpdf"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -6764,12 +6950,22 @@
       "infoimobiliaria-20261224-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-24T10:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "buzj7T6fDkNZ3jcak",
+      "i2B4Ma4toKojTvDaC"
+     ]
     }
    ],
    "titulo_youtube": "Preço pedido a 3 273 €/m²: quanto custa um apartamento de 80 m²",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "WKR6QgLeeNuTGyfng",
+    "2Tv6DZZtpcpjDm6hG",
+    "o8qRdeaStwHiZRDid",
+    "MabJ3FQgyJYQPbK9B"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -6792,35 +6988,59 @@
      "ficheiros": [
       "infoimobiliaria-20261224-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T13:00:00.000Z"
+     "scheduledAt_utc": "2026-12-24T13:00:00.000Z",
+     "planable_ids": [
+      "XvLfLH844SwSi4Ky8",
+      "v5nqoh3k2cHN4mxZB"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261224-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T13:12:00.000Z"
+     "scheduledAt_utc": "2026-12-24T13:12:00.000Z",
+     "planable_ids": [
+      "sY6tvhKiGxmWz7pGF",
+      "ysJPvKThi5mPr65Cd"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261224-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T13:24:00.000Z"
+     "scheduledAt_utc": "2026-12-24T13:24:00.000Z",
+     "planable_ids": [
+      "QBXotb2wZpdbqbcbY",
+      "ax3zCfwaTy8c9AZAQ"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261224-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T13:36:00.000Z"
+     "scheduledAt_utc": "2026-12-24T13:36:00.000Z",
+     "planable_ids": [
+      "xQhKvhbQRHtNgfKKo",
+      "dw869MmNh385jEohz"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261224-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T13:48:00.000Z"
+     "scheduledAt_utc": "2026-12-24T13:48:00.000Z",
+     "planable_ids": [
+      "KHQEPEomXKKmM7vH8",
+      "pXkpiX5FFFvTgpgBg"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "72z4GmN6p4FLbD6St",
+    "ErGmNuz2Go56oAcDf"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -6840,12 +7060,22 @@
       "infoimobiliaria-20261224-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-24T14:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "XKAf2tt4f4par9viB",
+      "vMWMvywhhA3rW6JzG"
+     ]
     }
    ],
    "titulo_youtube": "Casa para um sobrinho: herança ou doação, quanto Selo se paga",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Yqj9WZKTSCe6xwfJZ",
+    "QuGH6tvZAjC5mSHbq",
+    "xgEAYyBYyfCeQ5HAK",
+    "df49k85pPmoqbwPCH"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -6864,11 +7094,19 @@
      "ficheiros": [
       "infoimobiliaria-20261224-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-24T16:30:00.000Z"
+     "scheduledAt_utc": "2026-12-24T16:30:00.000Z",
+     "planable_ids": [
+      "ybbDsdvsMgEZtDNwT",
+      "FqzpFQvDw4EN9FPGj"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "QAAShyRLc5Jkm7pDf",
+    "rfrivrSKg5S2HWS45"
+   ]
   },
   {
    "data": "2026-12-24",
@@ -6888,12 +7126,22 @@
       "infoimobiliaria-20261224-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-24T19:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "RLB5SJxBpoXjM295o",
+      "uuBEZjq4myr6cwXdZ"
+     ]
     }
    ],
    "titulo_youtube": "Inquilino: quanto podes deduzir das rendas no IRS",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "uXnT4dTwcprsYAxDP",
+    "LFX4Zv4ch8cfjMztZ",
+    "qvknrk6YTGYLdGbN2",
+    "GWvCfsSSFdjq2qajK"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -6913,12 +7161,22 @@
       "infoimobiliaria-20261225-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-25T11:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "qNb2DXehWTEAq37HE",
+      "EfbdMkgBAXqwvYdFz"
+     ]
     }
    ],
    "titulo_youtube": "IRS das rendas a 10% em 2027: o que se sabe e o que não se sabe",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "f2Loxazg5QpeQD7HP",
+    "BhybNGRELjMPsa8te",
+    "JoA3XanwrtY5ezfqH",
+    "EjHpixSuS7iWwdrSv"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -6941,35 +7199,59 @@
      "ficheiros": [
       "infoimobiliaria-20261225-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T13:30:00.000Z"
+     "scheduledAt_utc": "2026-12-25T13:30:00.000Z",
+     "planable_ids": [
+      "66KypSsCMeyH4kgED",
+      "hmzCsX6ay9W8B7rC4"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261225-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T13:42:00.000Z"
+     "scheduledAt_utc": "2026-12-25T13:42:00.000Z",
+     "planable_ids": [
+      "DWqsjTamkzbyvgnx3",
+      "ci4TFDdCP7EBf89Ts"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261225-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T13:54:00.000Z"
+     "scheduledAt_utc": "2026-12-25T13:54:00.000Z",
+     "planable_ids": [
+      "z89CHyvYY2QvQHWHE",
+      "fHbzNewNP2wBt3vGB"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261225-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T14:06:00.000Z"
+     "scheduledAt_utc": "2026-12-25T14:06:00.000Z",
+     "planable_ids": [
+      "hReBDYejfuBbtF8GT",
+      "3x8Ea5kAMfd8t5g6p"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261225-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T14:18:00.000Z"
+     "scheduledAt_utc": "2026-12-25T14:18:00.000Z",
+     "planable_ids": [
+      "SdyRBnZ5RgKpoXys2",
+      "9faJk3qoXJk4cyWYr"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Kk3EBv5AoZQkQb4v9",
+    "7j26BWsnXjwFzFaF2"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -6989,12 +7271,22 @@
       "infoimobiliaria-20261225-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-25T15:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "3GXaErwDhoYBjtsBx",
+      "CR2BJmvwzFMQnvvmz"
+     ]
     }
    ],
    "titulo_youtube": "Erro comum ao comprar casa em planta: o caderno de encargos vago",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "pkXfxMfaCmibAH2xy",
+    "nGC6et2SjrfC8JCB6",
+    "Dhjx4atMLCJAih23y",
+    "npqTpym6H9a8oXCgh"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -7013,11 +7305,19 @@
      "ficheiros": [
       "infoimobiliaria-20261225-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-25T18:00:00.000Z"
+     "scheduledAt_utc": "2026-12-25T18:00:00.000Z",
+     "planable_ids": [
+      "iMdvRaYwSTqXsM2Jb",
+      "SaQnbc9vkSDmmKFyJ"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "zP3WQqedrGysARWc3",
+    "HeoRRg6mhoKNibnpz"
+   ]
   },
   {
    "data": "2026-12-25",
@@ -7037,12 +7337,22 @@
       "infoimobiliaria-20261225-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-25T20:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "53yjqk2Mfn66n5e3i",
+      "bJKtsphb3fufA2ZEP"
+     ]
     }
    ],
    "titulo_youtube": "Casas +140% e rendas +114% desde 2017, segundo o Banco de Portugal",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "JLucQaFNqZ84LmbLo",
+    "afjNZNmKxEYmL6rSe",
+    "CS65kESCvzmmR6Fg4",
+    "Mgs5hLzssnMtdK4QG"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7062,12 +7372,22 @@
       "infoimobiliaria-20261226-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-26T09:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "EQfeNMg6cBMvNy2r9",
+      "eh6Mm3DSsTzhBp5wi"
+     ]
     }
    ],
    "titulo_youtube": "Prestação média do crédito: de 267 € para 455 €",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "DFcQr4HDrhusHyY2i",
+    "TjWxFnHhHuBZdJDdF",
+    "Nsc9AKLwQF2GhXDmL",
+    "nvGACR2CKTQM4eZa8"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7090,35 +7410,59 @@
      "ficheiros": [
       "infoimobiliaria-20261226-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T12:00:00.000Z"
+     "scheduledAt_utc": "2026-12-26T12:00:00.000Z",
+     "planable_ids": [
+      "jmZygtnD6CeubmEdr",
+      "pi8xYbXhg8AgmGmh4"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261226-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T12:12:00.000Z"
+     "scheduledAt_utc": "2026-12-26T12:12:00.000Z",
+     "planable_ids": [
+      "GMHNb64fhCaEjnwDy",
+      "ewdH96i7DGZzeoRNK"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261226-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T12:24:00.000Z"
+     "scheduledAt_utc": "2026-12-26T12:24:00.000Z",
+     "planable_ids": [
+      "7ZDo7K3ZgHHi9YJtF",
+      "PDJ9pLcCPHeDKSxdw"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261226-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T12:36:00.000Z"
+     "scheduledAt_utc": "2026-12-26T12:36:00.000Z",
+     "planable_ids": [
+      "2fDNeXiLKdERdZGaN",
+      "6Ff4uzDTCGpWLG7LE"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261226-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T12:48:00.000Z"
+     "scheduledAt_utc": "2026-12-26T12:48:00.000Z",
+     "planable_ids": [
+      "oWtyGWuCBahMiExgR",
+      "vYNBqLn9nsnoiEuZQ"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "ZZ9L6nh5N3MNpJNfB",
+    "BEnxR29MHcB2YKoGb"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7138,12 +7482,22 @@
       "infoimobiliaria-20261226-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-26T14:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "mbD6jBCum4v79ZG2A",
+      "HBK8fBzwSq6KnjoD5"
+     ]
     }
    ],
    "titulo_youtube": "Prestação em atraso: os prazos do PERSI passo a passo",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Dg4c28Avsm63Z4uJF",
+    "vWK8izcSw5vprQq3M",
+    "CuDm2soCPw76nyoNG",
+    "awuhKaQnFfb7Stc35"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7162,11 +7516,19 @@
      "ficheiros": [
       "infoimobiliaria-20261226-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-26T16:45:00.000Z"
+     "scheduledAt_utc": "2026-12-26T16:45:00.000Z",
+     "planable_ids": [
+      "YHWiGKgHRAs2wtvnE",
+      "vuzSYZ64iHeToRfNL"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "3pZEqsZgLeqoKdXiw",
+    "2s4Nx3RotpNATRfwt"
+   ]
   },
   {
    "data": "2026-12-26",
@@ -7186,12 +7548,22 @@
       "infoimobiliaria-20261226-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-26T21:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "BeoSdMrMEwNQWJjM5",
+      "h9busZrLm9qfuYoNr"
+     ]
     }
    ],
    "titulo_youtube": "Erro comum ao trocar janelas: não pedir estes números",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Cbgtv33dE8jHtPWJJ",
+    "LbBvmJJvCdYKWwBzw",
+    "cBWgWECq3uTjYEr74",
+    "yYrLjyrqHajaJf7tW"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7211,12 +7583,22 @@
       "infoimobiliaria-20261227-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-27T10:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "qgjNk9sZvjjdrzubm",
+      "A4tX3drLsPFp9kHuK"
+     ]
     }
    ],
    "titulo_youtube": "Amortizar o crédito sem comissão: quanto poderias poupar",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "zBJ8T5dMjPBBJrEXA",
+    "YtELD3zeye56HJnSp",
+    "zeeY2F7HTsQM2XftA",
+    "XPvepjBoP8gBsjL9F"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7239,35 +7621,59 @@
      "ficheiros": [
       "infoimobiliaria-20261227-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T12:45:00.000Z"
+     "scheduledAt_utc": "2026-12-27T12:45:00.000Z",
+     "planable_ids": [
+      "H2F9mfi7hcMrGBL3m",
+      "HgHqPY2hzoQxqMxu4"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261227-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T12:57:00.000Z"
+     "scheduledAt_utc": "2026-12-27T12:57:00.000Z",
+     "planable_ids": [
+      "6KnZ8vFnRwEztCxAE",
+      "dTbeFWfiRo6KJntLv"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261227-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T13:09:00.000Z"
+     "scheduledAt_utc": "2026-12-27T13:09:00.000Z",
+     "planable_ids": [
+      "htSi62f4i66z8y2wb",
+      "oqBomSLFmSBhQiGN9"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261227-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T13:21:00.000Z"
+     "scheduledAt_utc": "2026-12-27T13:21:00.000Z",
+     "planable_ids": [
+      "GuH8Yii34qs5EeuBa",
+      "TNTghSoa4BsxnEoEN"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261227-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T13:33:00.000Z"
+     "scheduledAt_utc": "2026-12-27T13:33:00.000Z",
+     "planable_ids": [
+      "fiGHYKPa8cNsbznW4",
+      "5cCEhKAoS2ebP7aYE"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "E24dBzi9qckoJcTLd",
+    "vtoSaceqc4ioLPL7h"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7287,12 +7693,22 @@
       "infoimobiliaria-20261227-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-27T13:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "DHhxxsYKf2Nfk5za7",
+      "wKHJPEe6XhWMGZRFr"
+     ]
     }
    ],
    "titulo_youtube": "Mais-valias em segundas casas: o que foi aprovado e o que falta",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "xwEdaH9soCijcomhY",
+    "88EZM8AK89uDwmfi8",
+    "fF9ru7s3AR3HekJKy",
+    "tNQ5Y5GmGRCQMogHS"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7311,11 +7727,19 @@
      "ficheiros": [
       "infoimobiliaria-20261227-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-27T16:15:00.000Z"
+     "scheduledAt_utc": "2026-12-27T16:15:00.000Z",
+     "planable_ids": [
+      "CqXRuatjqzdfqi5Lc",
+      "v3M8oetGoNZQnvZAo"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "roK6taKRtR8Eeh7A5",
+    "zbsBFcjQmCi959HjM"
+   ]
   },
   {
    "data": "2026-12-27",
@@ -7335,12 +7759,22 @@
       "infoimobiliaria-20261227-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-27T19:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "2Ek5oen4kFPb3uLau",
+      "fRtDyoZh5MZBZxcNv"
+     ]
     }
    ],
    "titulo_youtube": "Comprar ou arrendar um T2: Lisboa, Porto e Guarda",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "QqbAWvpgDYYuvrCJX",
+    "Ckk8d8iQMu5KNs5yW",
+    "vBr6QZL23dP4FFur8",
+    "kwuwQfJDDHwGQwFRe"
+   ]
   },
   {
    "data": "2026-12-28",
@@ -7360,12 +7794,22 @@
       "infoimobiliaria-20261228-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-28T11:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "ubN5khWqJuv5CBZ3i",
+      "6kaYaYaFyzz6ajkYc"
+     ]
     }
    ],
    "titulo_youtube": "Avisar o senhorio fora de prazo: quanto pagas de rendas",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "v3dJoZobN5my2z4YF",
+    "i7mL9gt6RRYj7ZdtN",
+    "uAW2RFra8yTEMZzpH",
+    "45qkRsuJBGnCwdceS"
+   ]
   },
   {
    "data": "2026-12-28",
@@ -7388,35 +7832,59 @@
      "ficheiros": [
       "infoimobiliaria-20261228-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T11:30:00.000Z"
+     "scheduledAt_utc": "2026-12-28T11:30:00.000Z",
+     "planable_ids": [
+      "9PmQcT7JjwTQZY5st",
+      "eHqfnCLdQWav3BnCF"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261228-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T11:42:00.000Z"
+     "scheduledAt_utc": "2026-12-28T11:42:00.000Z",
+     "planable_ids": [
+      "bQeikmRcscHP5x8HJ",
+      "b4mMuCgZ4kpua9wQo"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261228-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T11:54:00.000Z"
+     "scheduledAt_utc": "2026-12-28T11:54:00.000Z",
+     "planable_ids": [
+      "v2eq4bPKEsakyyE8f",
+      "NEwiE3fnfoTdEhggX"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261228-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T12:06:00.000Z"
+     "scheduledAt_utc": "2026-12-28T12:06:00.000Z",
+     "planable_ids": [
+      "oHKqjoAjEbh24qNuD",
+      "4b3R7EKEgmGmTFRar"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261228-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T12:18:00.000Z"
+     "scheduledAt_utc": "2026-12-28T12:18:00.000Z",
+     "planable_ids": [
+      "iLMP3ebiR5MPjCmMg",
+      "2q5pLmGKqMpJsnL2R"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "x9SAG78zfa2y4v2kE",
+    "zAcsq6rzCYGvNokoD"
+   ]
   },
   {
    "data": "2026-12-28",
@@ -7436,12 +7904,22 @@
       "infoimobiliaria-20261228-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-28T15:10:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "m75o2ixHs9EWT8zGn",
+      "g4XtrhAhXZyJZ24CR"
+     ]
     }
    ],
    "titulo_youtube": "Garantia pública para jovens também para construir a primeira casa",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Jjpm6AeqcSBWY6ntZ",
+    "7ksS36PjPq2YrGFKi",
+    "ueDGCJbfeTKnmEnrS",
+    "APMmuPY6zzwAjqsCc"
+   ]
   },
   {
    "data": "2026-12-28",
@@ -7460,11 +7938,19 @@
      "ficheiros": [
       "infoimobiliaria-20261228-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-28T17:00:00.000Z"
+     "scheduledAt_utc": "2026-12-28T17:00:00.000Z",
+     "planable_ids": [
+      "WKeNsxicfmbJf55ZY",
+      "z3hoLgv5iR3nmtQgm"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "WgSPrzjXrLDx7QvYK",
+    "KktuRyZCCu5fF4Gsi"
+   ]
   },
   {
    "data": "2026-12-28",
@@ -7484,12 +7970,22 @@
       "infoimobiliaria-20261228-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-28T20:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "9P4bJWamuFczRRrpE",
+      "QZbf6Yzro2fQYX3Y4"
+     ]
     }
    ],
    "titulo_youtube": "Erro comum: esperar para falar com o banco quando falhas a prestação",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "BkxuzWwCwnwRfct29",
+    "kETddEb7xTYz7xEtn",
+    "mDqi9jLCkpgrMXexs",
+    "Z8pf4PcnYNmBDT8Nf"
+   ]
   },
   {
    "data": "2026-12-29",
@@ -7509,12 +8005,22 @@
       "infoimobiliaria-20261229-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-29T09:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "LoffziaqC9SBdqMwH",
+      "vFQrvQCE8YcroPoxu"
+     ]
     }
    ],
    "titulo_youtube": "Erro comum: comparar propostas de crédito com dados diferentes",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "f3nQbyKGjrF2RxNoa",
+    "B4Mms4NRANaYnxzHh",
+    "XrKv4SZzrxPcoLRHD",
+    "XK69Kw5SqTPizukQ2"
+   ]
   },
   {
    "data": "2026-12-29",
@@ -7537,35 +8043,59 @@
      "ficheiros": [
       "infoimobiliaria-20261229-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T13:15:00.000Z"
+     "scheduledAt_utc": "2026-12-29T13:15:00.000Z",
+     "planable_ids": [
+      "nFgnedmQz5feijKyh",
+      "QQLd7JPcPaHvvpdFP"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261229-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T13:27:00.000Z"
+     "scheduledAt_utc": "2026-12-29T13:27:00.000Z",
+     "planable_ids": [
+      "6NiE8YJnwWhzMd4DP",
+      "LpML8xD5F32Pwp497"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261229-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T13:39:00.000Z"
+     "scheduledAt_utc": "2026-12-29T13:39:00.000Z",
+     "planable_ids": [
+      "P9wwtDXc6vANZsQaf",
+      "kuiYgorLbeCLc26Fg"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261229-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T13:51:00.000Z"
+     "scheduledAt_utc": "2026-12-29T13:51:00.000Z",
+     "planable_ids": [
+      "8zKCHHeQFhmgkp3Re",
+      "PypgWc9DDviJQRurF"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261229-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T14:03:00.000Z"
+     "scheduledAt_utc": "2026-12-29T14:03:00.000Z",
+     "planable_ids": [
+      "LLxGxR7c2ADCNKwN8",
+      "ATvqWd5sKBteMrA5C"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "LDyd8kDvZRxczSDyZ",
+    "CYeQwBfxQhskM8J7D"
+   ]
   },
   {
    "data": "2026-12-29",
@@ -7585,12 +8115,22 @@
       "infoimobiliaria-20261229-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-29T13:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "uJSXyTbWDarjcuJZQ",
+      "psPRhXZQj8batwAke"
+     ]
     }
    ],
    "titulo_youtube": "Terminar o contrato com a imobiliária: prazo e aviso",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "fGBjhKMizaZ3FXTTR",
+    "zJNC37wBPD27NN2ca",
+    "xWrkRfxnT3ZtgSyke",
+    "2WqJ3dbGdKjnE4SKd"
+   ]
   },
   {
    "data": "2026-12-29",
@@ -7609,11 +8149,19 @@
      "ficheiros": [
       "infoimobiliaria-20261229-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-29T17:30:00.000Z"
+     "scheduledAt_utc": "2026-12-29T17:30:00.000Z",
+     "planable_ids": [
+      "C2FNZCsxn4k2dXYvY",
+      "2L3FJrxKDmAGMyXp5"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "bnCjdCRBNcisLJ5nG",
+    "h8ox9o3cKvTRbHjk9"
+   ]
   },
   {
    "data": "2026-12-29",
@@ -7633,12 +8181,22 @@
       "infoimobiliaria-20261229-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-29T19:25:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "bF5fvqpvkTKY6f3zB",
+      "rGcyxai7wRFMLRuJh"
+     ]
     }
    ],
    "titulo_youtube": "Vender casa arrendada: o que acontece ao contrato de arrendamento",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "aDvCBdSRdnaJmL7iL",
+    "wgmvrMLHBufrNbDyp",
+    "xLcywbcsQEcXTtKcg",
+    "AJJmr3jnYvaxmTA2D"
+   ]
   },
   {
    "data": "2026-12-30",
@@ -7658,12 +8216,22 @@
       "infoimobiliaria-20261230-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-30T10:45:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "usoTFY95Dy2cBpHFm",
+      "ZzBHRqA8GjdBZJk4b"
+     ]
     }
    ],
    "titulo_youtube": "Segunda casa vendida por 400 000 €: o que propõe o regime de mais-valias",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "dj6z6ug5iD9a6rgmt",
+    "sTBCeTXWtwin2NfEq",
+    "MgLicpbbGn4skNuxN",
+    "DMwTXYmNmqWRZ8Z35"
+   ]
   },
   {
    "data": "2026-12-30",
@@ -7686,35 +8254,59 @@
      "ficheiros": [
       "infoimobiliaria-20261230-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T12:10:00.000Z"
+     "scheduledAt_utc": "2026-12-30T12:10:00.000Z",
+     "planable_ids": [
+      "RGyGJKthLhSp8yDNB",
+      "43XAEpRTW87qYnhzx"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261230-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T12:22:00.000Z"
+     "scheduledAt_utc": "2026-12-30T12:22:00.000Z",
+     "planable_ids": [
+      "a3PtP4FvebJtPKTA7",
+      "w5cevbZqbPcHvs35s"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261230-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T12:34:00.000Z"
+     "scheduledAt_utc": "2026-12-30T12:34:00.000Z",
+     "planable_ids": [
+      "vgxeNYoLr6gwxM3nb",
+      "bBRzBpAh6jNzaJWMW"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261230-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T12:46:00.000Z"
+     "scheduledAt_utc": "2026-12-30T12:46:00.000Z",
+     "planable_ids": [
+      "zrJgAydTKGEEbAEzu",
+      "zeMKgrGXshLxuR2AC"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261230-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T12:58:00.000Z"
+     "scheduledAt_utc": "2026-12-30T12:58:00.000Z",
+     "planable_ids": [
+      "APtNhTg43aLwE2yun",
+      "J8pWoHuWncYFCgux8"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "BB8uxnXjSw63gXRXn",
+    "BjdW7iPruR3eqq9Jh"
+   ]
   },
   {
    "data": "2026-12-30",
@@ -7734,12 +8326,22 @@
       "infoimobiliaria-20261230-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-30T14:35:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "N4xMFsRDtmzhoJYPd",
+      "3bgZe6MdWMyD7GsSm"
+     ]
     }
    ],
    "titulo_youtube": "Preço pedido das casas: onde subiu mais num ano",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "E9tdJmE6CrTQ8mAKu",
+    "JgQtBuDXw2jSPKb3L",
+    "CP3agcjsR8eHFYunv",
+    "PnGdubSvoYH8pmG5X"
+   ]
   },
   {
    "data": "2026-12-30",
@@ -7758,11 +8360,19 @@
      "ficheiros": [
       "infoimobiliaria-20261230-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-30T16:50:00.000Z"
+     "scheduledAt_utc": "2026-12-30T16:50:00.000Z",
+     "planable_ids": [
+      "mDcJB87jW7dbyQ4vQ",
+      "Rg7vGtbpQstxqFyH9"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "qaTbTnb7db64fNmw8",
+    "rbeSXourmNNBmFgjC"
+   ]
   },
   {
    "data": "2026-12-30",
@@ -7782,12 +8392,22 @@
       "infoimobiliaria-20261230-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-30T20:45:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "oAsFwQcB3DJKTLaq9",
+      "esbXEuXznsgYruy2a"
+     ]
     }
    ],
    "titulo_youtube": "Casa em planta: os 5 riscos que a DECO PROteste aponta",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "LQcWBXL555Y4vbsps",
+    "rtdKLRzrzuXYDNXmS",
+    "iyWCRb9oe6M93D7aP",
+    "b2kWKxKTEgcxNjpCE"
+   ]
   },
   {
    "data": "2026-12-31",
@@ -7807,12 +8427,22 @@
       "infoimobiliaria-20261231-video-1.mp4"
      ],
      "scheduledAt_utc": "2026-12-31T10:15:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "uh6dCqDt4rj9BEtow",
+      "sqcNjh59eMM9pMozN"
+     ]
     }
    ],
    "titulo_youtube": "Dedução das rendas no IRS: a partir de que renda atinges o teto",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "nQt3hBLTm6wxXwhFn",
+    "4repYBLTHLwF57Zgu",
+    "p8NiweXGeaz5DDQiQ",
+    "mcb5fmQ3oyQw69iMH"
+   ]
   },
   {
    "data": "2026-12-31",
@@ -7835,35 +8465,59 @@
      "ficheiros": [
       "infoimobiliaria-20261231-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T12:40:00.000Z"
+     "scheduledAt_utc": "2026-12-31T12:40:00.000Z",
+     "planable_ids": [
+      "MQSTbaFhkFdg86QLn",
+      "YiCKSiecWiH4bC38e"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261231-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T12:52:00.000Z"
+     "scheduledAt_utc": "2026-12-31T12:52:00.000Z",
+     "planable_ids": [
+      "RqT8jCMtkNQma4d87",
+      "z7mq3vLieRukjtxti"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261231-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T13:04:00.000Z"
+     "scheduledAt_utc": "2026-12-31T13:04:00.000Z",
+     "planable_ids": [
+      "aD4PweKe8ddzLgrQA",
+      "tvtdpYS9bEc8P8a3t"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261231-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T13:16:00.000Z"
+     "scheduledAt_utc": "2026-12-31T13:16:00.000Z",
+     "planable_ids": [
+      "soksPXi5Prtj4DAD8",
+      "BDvNPXoEkaTWcdrfZ"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20261231-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T13:28:00.000Z"
+     "scheduledAt_utc": "2026-12-31T13:28:00.000Z",
+     "planable_ids": [
+      "cyoJqiPPmKtaW8EYA",
+      "RW8MJD56L2Pw6YpdP"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "McppMnkYCbgCWJ7Gg",
+    "4DPmFWsQAGHuBXmcu"
+   ]
   },
   {
    "data": "2026-12-31",
@@ -7883,12 +8537,22 @@
       "infoimobiliaria-20261231-video-2.mp4"
      ],
      "scheduledAt_utc": "2026-12-31T13:45:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "ZeFk4Snm5QPaRcHT8",
+      "9rMJgj3hLNhM8zDGs"
+     ]
     }
    ],
    "titulo_youtube": "IVA da construção a 6%: onde se aplica e até quando",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "WXFCob79M4ru2crJL",
+    "Jcp6mfyaj7WGMDPse",
+    "SSYKuX5cnSWxAdbXh",
+    "pxbG77k3sqgKhc3xX"
+   ]
   },
   {
    "data": "2026-12-31",
@@ -7907,11 +8571,19 @@
      "ficheiros": [
       "infoimobiliaria-20261231-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2026-12-31T15:50:00.000Z"
+     "scheduledAt_utc": "2026-12-31T15:50:00.000Z",
+     "planable_ids": [
+      "vQgRjQ85AHrGbvDeD",
+      "9u4fZ6DjoQFfACgi2"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "jZwFdefiaKaaY5vT2",
+    "ZDNTmAcgdfoQnTavC"
+   ]
   },
   {
    "data": "2026-12-31",
@@ -7931,12 +8603,22 @@
       "infoimobiliaria-20261231-video-3.mp4"
      ],
      "scheduledAt_utc": "2026-12-31T18:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "uQDYfG7rRL43A84nw",
+      "KQWdnEYEwRd4sjfbq"
+     ]
     }
    ],
    "titulo_youtube": "Herança por partilhar: quem paga o IMI e o AIMI",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Lpa8ajQYsWBrNMBxg",
+    "bGDSForZnkWWnqnt2",
+    "t7pMg2hcANHEaqHnz",
+    "6AhqXGpBEvz3Snfnf"
+   ]
   },
   {
    "data": "2027-01-01",
@@ -7956,12 +8638,22 @@
       "infoimobiliaria-20270101-video-1.mp4"
      ],
      "scheduledAt_utc": "2027-01-01T11:55:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "eTdSL6vwFHuuR6FXM",
+      "8ybqAknDX28LGwdqj"
+     ]
     }
    ],
    "titulo_youtube": "Taxa mista: 87% dos novos créditos à habitação",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "JyjwkNEdc9C76faBB",
+    "79izp5qfmrSANj8wd",
+    "pit9cxAsoTSFsvdtr",
+    "xf7eyeBWTEdAhFCWh"
+   ]
   },
   {
    "data": "2027-01-01",
@@ -7984,35 +8676,59 @@
      "ficheiros": [
       "infoimobiliaria-20270101-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T14:00:00.000Z"
+     "scheduledAt_utc": "2027-01-01T14:00:00.000Z",
+     "planable_ids": [
+      "H4SW8bh59c4AQymJf",
+      "2MKG9FHfdvTpuF4GZ"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270101-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T14:12:00.000Z"
+     "scheduledAt_utc": "2027-01-01T14:12:00.000Z",
+     "planable_ids": [
+      "j6L43Rsp2mh4xhvNs",
+      "vAghRnAR9fdYhqhrf"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270101-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T14:24:00.000Z"
+     "scheduledAt_utc": "2027-01-01T14:24:00.000Z",
+     "planable_ids": [
+      "YACaTFhPumWKLv9zr",
+      "qwBYyjTC4gqpoF7vP"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270101-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T14:36:00.000Z"
+     "scheduledAt_utc": "2027-01-01T14:36:00.000Z",
+     "planable_ids": [
+      "Cp2kRxgqoe3wzwGZk",
+      "H2bekSkX9MdPkMfBp"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270101-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T14:48:00.000Z"
+     "scheduledAt_utc": "2027-01-01T14:48:00.000Z",
+     "planable_ids": [
+      "3cF3Ty7K4EFNFPGiN",
+      "BFq8zz9YKZ6BDbKnW"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "4sPZrJZo7Xq3mS7RH",
+    "B783AGnsgvHnpowK9"
+   ]
   },
   {
    "data": "2027-01-01",
@@ -8032,12 +8748,22 @@
       "infoimobiliaria-20270101-video-2.mp4"
      ],
      "scheduledAt_utc": "2027-01-01T15:40:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "AoKZ9oCTr3P3KBegk",
+      "EeSyGk45qng298Qot"
+     ]
     }
    ],
    "titulo_youtube": "Quanto ter de lado para comprar casa: a conta dos 20%",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "ej3ec3q4S8o3xywAt",
+    "3JCJf8QHWZGbvnazZ",
+    "242nbtSkxJdPRL9Eu",
+    "ahuoEfkxxoYNWbHGW"
+   ]
   },
   {
    "data": "2027-01-01",
@@ -8056,11 +8782,19 @@
      "ficheiros": [
       "infoimobiliaria-20270101-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-01T18:15:00.000Z"
+     "scheduledAt_utc": "2027-01-01T18:15:00.000Z",
+     "planable_ids": [
+      "CrteEvas8sZg99RAN",
+      "Xn27ghwN3xMR42n82"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "i5EStRextqhutnSzM",
+    "LuYNYsJoDmmZqFsRN"
+   ]
   },
   {
    "data": "2027-01-01",
@@ -8080,12 +8814,22 @@
       "infoimobiliaria-20270101-video-3.mp4"
      ],
      "scheduledAt_utc": "2027-01-01T20:35:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "mTofM6HFYrro8YECo",
+      "7LNHoZJLWmnWgxN84"
+     ]
     }
    ],
    "titulo_youtube": "Mediação com exclusividade: quando é devida a comissão",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "qQPm2QsXWwR2q8GCv",
+    "vtbvFiac8uf4zZbcq",
+    "GbP2pMyhrqzMjh8y8",
+    "9TSkPFTYovnnsmseY"
+   ]
   },
   {
    "data": "2027-01-02",
@@ -8105,12 +8849,22 @@
       "infoimobiliaria-20270102-video-1.mp4"
      ],
      "scheduledAt_utc": "2027-01-02T10:05:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "cqBQy5cgpAF3mpQJE",
+      "FwbLJ3avZ8ja9tSZP"
+     ]
     }
    ],
    "titulo_youtube": "Arrendamento acessível: o que é o RSAA e como funciona",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "QFmN68cB4ny2E3PCx",
+    "HC56yjmcGAuCTzQJ8",
+    "yWq8mhL3QPwdysJEZ",
+    "LmP8xLPZEGvrgu6Zh"
+   ]
   },
   {
    "data": "2027-01-02",
@@ -8133,35 +8887,59 @@
      "ficheiros": [
       "infoimobiliaria-20270102-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T11:50:00.000Z"
+     "scheduledAt_utc": "2027-01-02T11:50:00.000Z",
+     "planable_ids": [
+      "f7Pg7uJHRk86Sovpi",
+      "diPSmT4bQaEgZAZrE"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270102-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T12:02:00.000Z"
+     "scheduledAt_utc": "2027-01-02T12:02:00.000Z",
+     "planable_ids": [
+      "Pegbbks8pmfzNTxJa",
+      "mattC6hAdFam2NH5i"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270102-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T12:14:00.000Z"
+     "scheduledAt_utc": "2027-01-02T12:14:00.000Z",
+     "planable_ids": [
+      "mMgDHDuqZ7bAxTfmD",
+      "eqn9bhm8c75yEXEsC"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270102-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T12:26:00.000Z"
+     "scheduledAt_utc": "2027-01-02T12:26:00.000Z",
+     "planable_ids": [
+      "uCXhWyfTWzoXchJui",
+      "gxmevJoeB7Rs23TtF"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270102-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T12:38:00.000Z"
+     "scheduledAt_utc": "2027-01-02T12:38:00.000Z",
+     "planable_ids": [
+      "FNHGNF858cdwd5v24",
+      "ErJuWpE6voyvKhy4p"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "BByskDC5cHHhoj85N",
+    "wkMbxFRr8Cx2h9YSQ"
+   ]
   },
   {
    "data": "2027-01-02",
@@ -8181,12 +8959,22 @@
       "infoimobiliaria-20270102-video-2.mp4"
      ],
      "scheduledAt_utc": "2027-01-02T14:45:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "3vqShqvA9PQLaFZmg",
+      "otRh7ZJGbnxsQP5bY"
+     ]
     }
    ],
    "titulo_youtube": "Prestação em atraso: quanto pode cobrar o banco de comissão",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "xQr25rt4spvDZGRzY",
+    "kSCWkGrE6tg3QeoFq",
+    "vz7jTucN6AWbGQFAZ",
+    "GBXf3tv6QE3NfxkAv"
+   ]
   },
   {
    "data": "2027-01-02",
@@ -8205,11 +8993,19 @@
      "ficheiros": [
       "infoimobiliaria-20270102-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-02T16:40:00.000Z"
+     "scheduledAt_utc": "2027-01-02T16:40:00.000Z",
+     "planable_ids": [
+      "j4WiuBc5ne56vMMPj",
+      "om8peuH3X7RAWzPt9"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "ZpSiXHJfmg3Raz2d9",
+    "eqt7nQaLcbRagqoeo"
+   ]
   },
   {
    "data": "2027-01-02",
@@ -8229,12 +9025,22 @@
       "infoimobiliaria-20270102-video-3.mp4"
      ],
      "scheduledAt_utc": "2027-01-02T20:15:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "Q2niGLQqfczTMZ2rs",
+      "mzsbGX4e3XBgzMJDL"
+     ]
     }
    ],
    "titulo_youtube": "IMT em 2027: a isenção da habitação própria sobe para 108 792 €",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "Bx53sWd5sNyuzAEde",
+    "q8eRAaQsNEjDEdPfM",
+    "sMPz3wqzkjt9wQnpb",
+    "MfMgfMuvYoSmJMciS"
+   ]
   },
   {
    "data": "2027-01-03",
@@ -8254,12 +9060,22 @@
       "infoimobiliaria-20270103-video-1.mp4"
      ],
      "scheduledAt_utc": "2027-01-03T10:35:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "uteCy6Ei9J9oPxPAB",
+      "RpDcapRfZms3AjD5i"
+     ]
     }
    ],
    "titulo_youtube": "Janelas: alumínio, PVC ou madeira, qual escolher",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "ZkrSGx9YwXHab8mBK",
+    "TN9rKCtiejerrCtJo",
+    "M39xpo56kJXfPcy6N",
+    "hyeFZy2fiNQ4cABBj"
+   ]
   },
   {
    "data": "2027-01-03",
@@ -8282,35 +9098,59 @@
      "ficheiros": [
       "infoimobiliaria-20270103-carrossel-1-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T12:50:00.000Z"
+     "scheduledAt_utc": "2027-01-03T12:50:00.000Z",
+     "planable_ids": [
+      "oogjFnDRy4Hcp8c9u",
+      "Yk2bcrya5cfZbSxEe"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270103-carrossel-2-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T13:02:00.000Z"
+     "scheduledAt_utc": "2027-01-03T13:02:00.000Z",
+     "planable_ids": [
+      "83aS9mvtSQ5mpExGb",
+      "tHshDDTsGuXpR8f6K"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270103-carrossel-3-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T13:14:00.000Z"
+     "scheduledAt_utc": "2027-01-03T13:14:00.000Z",
+     "planable_ids": [
+      "Pc5m6zsKQx4Cohko3",
+      "trqAETgQf2a58o36p"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270103-carrossel-4-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T13:26:00.000Z"
+     "scheduledAt_utc": "2027-01-03T13:26:00.000Z",
+     "planable_ids": [
+      "b95HMsE48HuadXoqe",
+      "AuCW2its8Cmmv94dP"
+     ]
     },
     {
      "ficheiros": [
       "infoimobiliaria-20270103-carrossel-5-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T13:38:00.000Z"
+     "scheduledAt_utc": "2027-01-03T13:38:00.000Z",
+     "planable_ids": [
+      "kwRuQM9PsyGzdcKRL",
+      "zp6ZJxuBEJZgTQgcY"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "2nmc9nLXuha8JKBrw",
+    "Qw4f6QzsLmg3oaatu"
+   ]
   },
   {
    "data": "2027-01-03",
@@ -8330,12 +9170,22 @@
       "infoimobiliaria-20270103-video-2.mp4"
      ],
      "scheduledAt_utc": "2027-01-03T14:15:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "JKsReiz2X25piLR6g",
+      "9rLjNgJWronGmKjRy"
+     ]
     }
    ],
    "titulo_youtube": "IRS Jovem em 2027: o que se mantém segundo o resumo do OE2027",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "FAMhTshPPguzGyodd",
+    "p7mkZwbwZLRZAMhAu",
+    "nDQAhhDdd8YLsWtqf",
+    "Lsxojg29jX3bbZQKo"
+   ]
   },
   {
    "data": "2027-01-03",
@@ -8354,11 +9204,19 @@
      "ficheiros": [
       "infoimobiliaria-20270103-imagem-story.jpg"
      ],
-     "scheduledAt_utc": "2027-01-03T16:10:00.000Z"
+     "scheduledAt_utc": "2027-01-03T16:10:00.000Z",
+     "planable_ids": [
+      "qTM34MM6j389tMqas",
+      "WEqeCzXYHRegyeaGn"
+     ]
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "LEdLkcjdFDp5f32Dp",
+    "DnsjetgxceFqnaLbH"
+   ]
   },
   {
    "data": "2027-01-03",
@@ -8378,12 +9236,22 @@
       "infoimobiliaria-20270103-video-3.mp4"
      ],
      "scheduledAt_utc": "2027-01-03T21:00:00.000Z",
-     "nota": "reutiliza o mp4 (info/m/)"
+     "nota": "reutiliza o mp4 (info/m/)",
+     "planable_ids": [
+      "GdZKsTSapMcmNDTFi",
+      "C9DxbrGBu6zR6PyTC"
+     ]
     }
    ],
    "titulo_youtube": "Aviso fora de prazo: quando não pagas as rendas em falta",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado",
+   "planable_ids": [
+    "b2F8K2WBSpD8sRAb9",
+    "YfyEXTpzNHiHvKvEX",
+    "oBubRaNPo9g7ixEqC",
+    "odCnENpSRi3j62LyL"
+   ]
   }
  ],
  "nota_stories": "Stories 10-16 Nov agendadas no Planable (FB+IG, nao aprovadas).",
