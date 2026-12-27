@@ -9252,6 +9252,1049 @@
     "oBubRaNPo9g7ixEqC",
     "odCnENpSRi3j62LyL"
    ]
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "09:30",
+   "scheduledAt_utc": "2027-01-04T09:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender sem agente: 5% de comissão em 150 000 €, 200 000 € e 300 000 €",
+   "fonte": "Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270104-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vender casa sem agente: quanto poupas?\nComo referência, a CGD indica cerca de 5% do preço de venda, mais IVA.\nCasa de 150 000 €: 7 500 €. Casa de 200 000 €: 10 000 €. Casa de 300 000 €: 15 000 €.\nCada agência fixa o valor no contrato, por isso o teu caso pode ser diferente.\nPoupas a comissão, mas passas a tratar tu do preço, do anúncio, das visitas e da papelada.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #comissão #mediaçãoimobiliária #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-04T09:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender casa sem agente: quanto poupas de comissão",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "11:30",
+   "scheduledAt_utc": "2027-01-04T11:30:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Obras sem licença: o que cabe na isenção",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270104-carrossel-1.jpg",
+    "infoimobiliaria-20270104-carrossel-2.jpg",
+    "infoimobiliaria-20270104-carrossel-3.jpg",
+    "infoimobiliaria-20270104-carrossel-4.jpg",
+    "infoimobiliaria-20270104-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Obras em casa sem licença: o que cabe na isenção desde 1 de outubro de 2026.\nConservação: reparar o telhado, pintar ou recuperar uma fachada sem a alterar.\nPor dentro: mudar divisórias não estruturais e renovar a cozinha ou a casa de banho.\nPequenas construções: um anexo até 10 m² e 2,2 m de altura, sem confinar com a via pública.\nO teu município pode ter limites mais apertados. Confirma o regulamento da tua câmara.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #licença #casaevida #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T12:00:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T12:12:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T12:24:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T12:36:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T12:48:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "14:15",
+   "scheduledAt_utc": "2027-01-04T14:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Quota de condomínio: fração de 85 ‰ paga 93,50 € por mês",
+   "fonte": "Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026). Exemplo calculado por nós, com valores inventados.",
+   "ficheiros": [
+    "infoimobiliaria-20270104-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Como se calcula a quota de condomínio?\nPela permilagem da fração aplicada ao orçamento anual das despesas comuns.\nExemplo: despesas de 12 000 € por ano e fração de 85 ‰ dão 1 020 €.\nSomas o fundo de reserva, de pelo menos 10%: 102 €. Total de 1 122 € por ano, ou 93,50 € por mês.\nA tua quota depende do orçamento aprovado e da tua permilagem.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026). Exemplo calculado por nós, com valores inventados.\n\nInfo Imobiliária, by OMNI\n\n#condomínio #quotas #fundoderreserva #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-04T14:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Quota de condomínio: como se calcula, com um exemplo",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "16:40",
+   "scheduledAt_utc": "2027-01-04T16:40:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Certificado energético: validade de 10 anos",
+   "fonte": "Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com o Decreto-Lei n.º 101-D/2020 e a ADENE.",
+   "ficheiros": [
+    "infoimobiliaria-20270104-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Certificado energético: vale 10 anos numa casa de habitação.\nUm certificado emitido em dezembro de 2026 vale até dezembro de 2036.\nPodes pedir uma atualização dentro do prazo, mas a validade não aumenta.\nSe mudaste janelas ou equipamentos, a classe pode melhorar.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com o Decreto-Lei n.º 101-D/2020 e a ADENE.\n\nInfo Imobiliária, by OMNI\n\n#certificadoenergético #vendercasa #arrendar #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-04T17:10:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "20:10",
+   "scheduledAt_utc": "2027-01-04T20:10:00.000Z",
+   "tipo": "video",
+   "assunto": "Heranças: um herdeiro pode pedir a venda, a partir de 1 de janeiro de 2027",
+   "fonte": "Fieldfisher, «Heranças indivisas: novo regime facilita a venda judicial de imóveis», e Info Imobiliária, «Vender casa herdada» (26/12/2026). Decreto-Lei n.º 233/2026, de 18/12.",
+   "ficheiros": [
+    "infoimobiliaria-20270104-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Herança por partilhar? Há um novo regime desde 1 de janeiro de 2027.\nUm herdeiro pode pedir ao tribunal a venda de um imóvel da herança indivisa.\nEm regra, só depois de dois anos sobre a abertura da herança.\nNas heranças já abertas e não partilhadas, os dois anos contam a partir de 1 de janeiro de 2027.\nHá exclusões e proteções. Confirma o teu caso com um advogado.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Fieldfisher, «Heranças indivisas: novo regime facilita a venda judicial de imóveis», e Info Imobiliária, «Vender casa herdada» (26/12/2026). Decreto-Lei n.º 233/2026, de 18/12.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#heranças #herdeiros #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270104-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-04T20:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Heranças indivisas: um herdeiro pode pedir a venda do imóvel",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "10:10",
+   "scheduledAt_utc": "2027-01-05T10:10:00.000Z",
+   "tipo": "video",
+   "assunto": "IMI Familiar: 30 €, 70 € ou 140 € de desconto por dependentes",
+   "fonte": "Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026), com o artigo 112.º-A do Código do IMI.",
+   "ficheiros": [
+    "infoimobiliaria-20270105-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "IMI Familiar: quanto desconto tens?\nNos municípios que o aplicam: 30 € com um dependente, 70 € com dois e 140 € com três ou mais.\nO desconto é fixo e retira-se ao IMI da casa onde vives.\nQuem decide é a assembleia municipal. Há concelhos que não dão nada.\nNão precisas de pedir: a Autoridade Tributária verifica as condições.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026), com o artigo 112.º-A do Código do IMI.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMI #IMIFamiliar #impostos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-05T10:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IMI Familiar: 30, 70 ou 140 € de desconto por dependentes",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "12:00",
+   "scheduledAt_utc": "2027-01-05T12:00:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Vender casa herdada: os passos pela ordem real",
+   "fonte": "Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270105-carrossel-1.jpg",
+    "infoimobiliaria-20270105-carrossel-2.jpg",
+    "infoimobiliaria-20270105-carrossel-3.jpg",
+    "infoimobiliaria-20270105-carrossel-4.jpg",
+    "infoimobiliaria-20270105-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vender uma casa herdada: os passos pela ordem real.\n1. Habilitação de herdeiros, num cartório, no Espaço Óbito ou no balcão de Heranças do IRN.\n2. Herança por partilhar: todos os herdeiros assinam, presentes ou com procuração.\n3. Junta a caderneta predial, a certidão do registo predial, a licença de utilização e o certificado energético.\nGuarda a participação do Imposto do Selo: tem o valor que serve de base à mais-valia.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #heranças #herdeiros #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T12:30:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T12:42:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T12:54:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T13:06:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T13:18:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-05T14:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Anexo no quintal sem licença: 10 m² e 2,2 m de altura",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270105-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Posso fazer um anexo no quintal sem licença?\nSim, se tiver até 2,2 m de altura, até 10 m² e não confinar com a via pública.\nEm alternativa à altura, conta a do rés do chão do edifício principal.\nInforma a câmara até cinco dias antes de começar e afixa o aviso no local.\nO teu município pode fixar limites mais apertados. Confirma o regulamento.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #anexo #licença #casaevida #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-05T14:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Anexo no quintal sem licença: os limites de área e altura",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "16:20",
+   "scheduledAt_utc": "2027-01-05T16:20:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Fundo de reserva do condomínio: pelo menos 10%",
+   "fonte": "Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a Lei n.º 8/2022.",
+   "ficheiros": [
+    "infoimobiliaria-20270105-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Fundo comum de reserva: obrigatório em todos os condomínios.\nCada condómino paga, pelo menos, 10% da sua quota-parte nas restantes despesas.\nO dinheiro tem de estar depositado num banco e serve para a conservação do edifício.\nPergunta ao administrador quanto tem o fundo antes de comprares.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a Lei n.º 8/2022.\n\nInfo Imobiliária, by OMNI\n\n#condomínio #fundoderreserva #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-05T16:50:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "19:40",
+   "scheduledAt_utc": "2027-01-05T19:40:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: vender sem agente e pensar que a poupança é toda lucro",
+   "fonte": "Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD.",
+   "ficheiros": [
+    "infoimobiliaria-20270105-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Erro comum: achar que vender sem agente é poupar a comissão toda.\nSegundo a CGD, a comissão da imobiliária, com fatura, pode ser deduzida ao ganho nas mais-valias.\nSem agência, não tens essa despesa para deduzir.\nE passas a suportar custos como a publicidade.\nSimula a mais-valia na calculadora do site antes de decidires.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #maisvalias #errocomum #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270105-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-05T20:05:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum: vender sem agente e esquecer a dedução da comissão",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "09:20",
+   "scheduledAt_utc": "2027-01-06T09:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Certificado energético: registo de 34,44 € num T1 e 79,95 € num T6",
+   "fonte": "Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com a ADENE e a DECO PROteste. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270106-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Quanto custa o registo do certificado energético?\nDe 28 € (T0 e T1) a 65 € (T6 ou superior), mais IVA.\nCom IVA a 23%: 34,44 € num T1 e 79,95 € num T6.\nA isto somas os honorários do perito, que são livres.\nPede orçamentos a vários peritos e confirma o valor em vigor em sce.pt.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com a ADENE e a DECO PROteste. Exemplo calculado por nós.\n\nInfo Imobiliária, by OMNI\n\n#certificadoenergético #vendercasa #arrendar #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-06T09:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Certificado energético: quanto custa o registo, com IVA",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "11:10",
+   "scheduledAt_utc": "2027-01-06T11:10:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "IMI Familiar: como saber se o teu município aplica",
+   "fonte": "Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270106-carrossel-1.jpg",
+    "infoimobiliaria-20270106-carrossel-2.jpg",
+    "infoimobiliaria-20270106-carrossel-3.jpg",
+    "infoimobiliaria-20270106-carrossel-4.jpg",
+    "infoimobiliaria-20270106-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "O teu município aplica o IMI Familiar? Vê em quatro passos.\nEntra no Portal das Finanças e pesquisa «Consultar taxas do município».\nEscolhe o ano do imposto, o distrito do imóvel e o teu concelho.\nNa coluna «Dedução fixa por agregado», clica em «+Info».\nSe não existir essa ligação, o município não atribui o desconto.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMI #IMIFamiliar #impostos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T11:40:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T11:52:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T12:04:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T12:16:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T12:28:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "13:40",
+   "scheduledAt_utc": "2027-01-06T13:40:00.000Z",
+   "tipo": "video",
+   "assunto": "Casa herdada vendida por 210 000 €: ganho de 84 000 €",
+   "fonte": "Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o artigo 45.º do Código do IRS. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270106-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vendeste uma casa herdada? Esta é a conta da mais-valia.\nO valor de aquisição é o que consta do Imposto do Selo, não o que o falecido pagou.\nExemplo: venda por 210 000 €, valor no Selo de 120 000 € e 6 000 € de despesas.\nGanho de 84 000 €. Entre três irmãos, 28 000 € a cada um.\nO imposto depende do IRS de cada herdeiro. Simula com os teus números.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o artigo 45.º do Código do IRS. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#maisvalias #heranças #IRS #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-06T14:05:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Casa herdada: a conta da mais-valia entre três irmãos",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "17:10",
+   "scheduledAt_utc": "2027-01-06T17:10:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Obras sem o título exigido: coima de 500 € a 200 000 €",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270106-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Obras sem o título que era exigido: coima de 500 € a 200 000 € para pessoa singular.\nA câmara pode também ordenar o embargo, trabalhos de correção e, em último caso, a demolição.\nSe for possível cumprir as regras, a câmara notifica para legalizar.\nQuanto mais cedo falares com um técnico, mais opções tens.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #licença #legalização #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-06T17:40:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "20:30",
+   "scheduledAt_utc": "2027-01-06T20:30:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: dispensar a declaração de dívidas do condomínio",
+   "fonte": "Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a DECO PROteste.",
+   "ficheiros": [
+    "infoimobiliaria-20270106-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Erro comum: dispensar a declaração de dívidas do condomínio.\nSe prescindires dela na escritura, assumes a responsabilidade por qualquer dívida do vendedor.\nPede a declaração ao administrador: tem 10 dias para a emitir.\nConfirma também as atas e se há obras aprovadas por pagar.\nPergunta quanto tem o fundo de reserva.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a DECO PROteste.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#condomínio #comprarcasa #escritura #errocomum #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270106-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-06T20:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum: dispensar a declaração de dívidas do condomínio",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "10:00",
+   "scheduledAt_utc": "2027-01-07T10:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Obra isenta de licença: o aviso à câmara cinco dias antes",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270107-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Obra isenta de licença? Ainda tens de avisar a câmara.\nDescreve a obra por escrito, com área, altura e distância à rua.\nCompara com os limites nacionais e com o regulamento da tua câmara.\nInforma a câmara até cinco dias antes de começar e afixa o aviso no local.\nAs obras de conservação só no interior ficam dispensadas deste aviso.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #licença #câmaramunicipal #casaevida #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-07T10:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Obra isenta de licença: avisa a câmara cinco dias antes",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "12:30",
+   "scheduledAt_utc": "2027-01-07T12:30:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Vender sem agente: o que passas a fazer",
+   "fonte": "Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD.",
+   "ficheiros": [
+    "infoimobiliaria-20270107-carrossel-1.jpg",
+    "infoimobiliaria-20270107-carrossel-2.jpg",
+    "infoimobiliaria-20270107-carrossel-3.jpg",
+    "infoimobiliaria-20270107-carrossel-4.jpg",
+    "infoimobiliaria-20270107-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vender sem agente: o que passas a fazer tu.\nO preço: compara anúncios e vendas na zona, vê o VPT e fixa o mínimo que aceitas.\nA divulgação: fotografias cuidadas, portais e redes sociais. Conta com pagar publicidade.\nAs visitas: faz-te acompanhar por alguém e não aceites a primeira proposta só por ser a primeira.\nPede a revisão do contrato-promessa a um advogado ou solicitador.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #semagente #dicasdevenda #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T13:00:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T13:12:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T13:24:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T13:36:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T13:48:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "14:30",
+   "scheduledAt_utc": "2027-01-07T14:30:00.000Z",
+   "tipo": "video",
+   "assunto": "IMI Familiar: três casas, três descontos",
+   "fonte": "Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026). Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270107-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "IMI Familiar: a conta com três exemplos.\nIMI = VPT × taxa − dedução fixa.\nUm dependente, VPT de 100 000 € a 0,30%: 300 € menos 30 € dão 270 €.\nDois dependentes, VPT de 150 000 € a 0,30%: 450 € menos 70 € dão 380 €.\nTrês dependentes, VPT de 120 000 € a 0,35%: 420 € menos 140 € dão 280 €.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026). Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMI #IMIFamiliar #VPT #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-07T14:55:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "IMI Familiar: a conta com três exemplos de VPT e taxa",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "16:10",
+   "scheduledAt_utc": "2027-01-07T16:10:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Habilitação de herdeiros: 375 € com registo e 425 € com partilha",
+   "fonte": "Info Imobiliária, «Vender casa herdada» (26/12/2026), com o gov.pt (Habilitação de herdeiros com registo e partilha dos bens).",
+   "ficheiros": [
+    "infoimobiliaria-20270107-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Habilitação de herdeiros, segundo o gov.pt: 375 € com registo e 425 € com partilha e registo.\nMais 50 € se os herdeiros forem casados entre si, e custos adicionais por cada bem a registar.\nO pedido não é obrigatório, mas o gov.pt recomenda começar até ao fim do terceiro mês depois da morte.\nConfirma sempre o preço atual no balcão.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada» (26/12/2026), com o gov.pt (Habilitação de herdeiros com registo e partilha dos bens).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#heranças #herdeiros #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-07T16:40:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "19:20",
+   "scheduledAt_utc": "2027-01-07T19:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Certificado energético: quando não é exigido",
+   "fonte": "Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com o Decreto-Lei n.º 101-D/2020.",
+   "ficheiros": [
+    "infoimobiliaria-20270107-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Certificado energético: quando não é exigido?\nNa doação, no legado ou na herança.\nNo arrendamento da residência habitual do senhorio por menos de quatro meses.\nNum novo contrato com quem já era o inquilino.\nSe o teu caso não é igual a estes, parte do princípio de que é obrigatório.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com o Decreto-Lei n.º 101-D/2020.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#certificadoenergético #vendercasa #arrendar #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270107-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-07T19:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Certificado energético: os casos em que não é exigido",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "09:40",
+   "scheduledAt_utc": "2027-01-08T09:40:00.000Z",
+   "tipo": "video",
+   "assunto": "Quotas de condomínio: 561 € ao sexto mês ultrapassam o IAS de 537,13 €",
+   "fonte": "Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a Portaria n.º 480-A/2025/1. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270108-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Quotas de condomínio em atraso: quando avança a cobrança?\nO administrador deve propor a ação em 90 dias, se a dívida for igual ou superior ao IAS do ano.\nEm 2026, o IAS é de 537,13 €.\nCom uma quota de 93,50 €: cinco meses são 467,50 €, abaixo do IAS.\nAo sexto mês são 561 €, e a dívida ultrapassa o IAS.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026), com a Portaria n.º 480-A/2025/1. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#condomínio #quotasematraso #IAS #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-08T10:05:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Quotas de condomínio em atraso: quando avança a cobrança",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "11:50",
+   "scheduledAt_utc": "2027-01-08T11:50:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Certificado energético: o essencial",
+   "fonte": "Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com a ADENE e o Decreto-Lei n.º 101-D/2020.",
+   "ficheiros": [
+    "infoimobiliaria-20270108-carrossel-1.jpg",
+    "infoimobiliaria-20270108-carrossel-2.jpg",
+    "infoimobiliaria-20270108-carrossel-3.jpg",
+    "infoimobiliaria-20270108-carrossel-4.jpg",
+    "infoimobiliaria-20270108-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Certificado energético: o essencial.\nÉ obrigatório na venda e no arrendamento, e a classe energética tem de constar do anúncio.\nVale 10 anos numa casa de habitação.\nO registo custa de 28 € a 65 €, mais IVA, e somam-se os honorários do perito.\nQuem falha arrisca coimas de 250 € a 3 740 €, se for pessoa singular.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Certificado energético: quando é obrigatório, quanto custa e quanto dura» (22/12/2026), com a ADENE e o Decreto-Lei n.º 101-D/2020.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#certificadoenergético #vendercasa #arrendar #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T12:20:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T12:32:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T12:44:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T12:56:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T13:08:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "14:10",
+   "scheduledAt_utc": "2027-01-08T14:10:00.000Z",
+   "tipo": "video",
+   "assunto": "Herança por partilhar: todos os herdeiros têm de assinar a venda",
+   "fonte": "Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o Código Civil.",
+   "ficheiros": [
+    "infoimobiliaria-20270108-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Herança por partilhar: quem assina a venda da casa?\nTodos os herdeiros, em conjunto.\nNa prática, basta um não assinar para a venda parar.\nPodem estar presentes ou representados por procuração.\nCom a partilha feita e a casa atribuída a um herdeiro, vende esse herdeiro, sozinho.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o Código Civil.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#heranças #herdeiros #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-08T14:35:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Herança por partilhar: quem tem de assinar a venda da casa",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "16:50",
+   "scheduledAt_utc": "2027-01-08T16:50:00.000Z",
+   "tipo": "imagem",
+   "assunto": "IMI Familiar: conta o agregado de 31 de dezembro do ano anterior",
+   "fonte": "Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026), com o Código do IMI.",
+   "ficheiros": [
+    "infoimobiliaria-20270108-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "IMI Familiar: que agregado conta?\nO que existia no último dia do ano anterior àquele a que o imposto respeita.\nO IMI de 2026, pago em 2027, usa o agregado de 31 de dezembro de 2025.\nUm filho que nasça em 2026 só conta no imposto seguinte.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «IMI Familiar: quanto desconto tens por filho e como saber se o teu município aplica» (24/12/2026), com o Código do IMI.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#IMI #IMIFamiliar #impostos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-08T17:20:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "20:00",
+   "scheduledAt_utc": "2027-01-08T20:00:00.000Z",
+   "tipo": "video",
+   "assunto": "Fechar a varanda: não está entre as obras isentas",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270108-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Posso fechar a varanda sem licença?\nNão está entre as obras isentas.\nÉ uma alteração exterior, que exige comunicação prévia ou licença, conforme o caso.\nNum prédio, pode precisar também da autorização do condomínio.\nFala com a câmara antes de encomendares a obra.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #varanda #licença #casaevida #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270108-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-08T20:25:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Fechar a varanda sem licença: o que diz a lei das obras",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "10:20",
+   "scheduledAt_utc": "2027-01-09T10:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender sem agente: certidão, certificado e hipoteca custam isto",
+   "fonte": "Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD (valores de referência de 2022 e 2023).",
+   "ficheiros": [
+    "infoimobiliaria-20270109-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vender sem agente: custos de referência que passam a ser teus.\nCertidão permanente do registo predial: 15 € online ou 20 € presencialmente.\nCertificado energético: de 28 € a 65 €, mais IVA e os honorários do perito.\nCancelar a hipoteca na Conservatória: 50 €, com o distrate do banco gratuito.\nSão valores da CGD de 2022 e 2023. Confirma os atuais.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026), com a CGD (valores de referência de 2022 e 2023).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #documentos #custos #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-09T10:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender sem agente: os custos de referência da papelada",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "12:20",
+   "scheduledAt_utc": "2027-01-09T12:20:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Quota de condomínio: orçamento, permilagem e exceções",
+   "fonte": "Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026).",
+   "ficheiros": [
+    "infoimobiliaria-20270109-carrossel-1.jpg",
+    "infoimobiliaria-20270109-carrossel-2.jpg",
+    "infoimobiliaria-20270109-carrossel-3.jpg",
+    "infoimobiliaria-20270109-carrossel-4.jpg",
+    "infoimobiliaria-20270109-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Como se calcula a quota de condomínio.\nTodos os anos, a assembleia de condóminos aprova o orçamento das despesas comuns.\nEm regra, dividem-se pela permilagem de cada fração. O dobro da permilagem paga o dobro.\nNos elevadores só pagam as frações que eles servem.\nA permilagem está no título constitutivo. Pede-o antes da escritura.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Quota de condomínio: como se calcula e o que é o fundo de reserva» (25/12/2026).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#condomínio #quotas #permilagem #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T12:50:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T13:02:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T13:14:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T13:26:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T13:38:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "13:50",
+   "scheduledAt_utc": "2027-01-09T13:50:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender só a tua quota: 8 dias de preferência aos outros herdeiros",
+   "fonte": "Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com a CGD (Direito de preferência).",
+   "ficheiros": [
+    "infoimobiliaria-20270109-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vais vender só a tua quota de uma casa herdada?\nAvisa os outros comproprietários por carta registada com aviso de receção.\nEles têm 8 dias, salvo acordo diferente, para exercerem a preferência.\nSem aviso, o comproprietário esquecido pode ir a tribunal, em regra em 6 meses.\nSe todos vendem o imóvel em conjunto, não há preferência.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com a CGD (Direito de preferência).\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#heranças #preferência #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-09T14:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender a tua quota de uma casa herdada: o direito de preferência",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "16:00",
+   "scheduledAt_utc": "2027-01-09T16:00:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Pintar ou arranjar o telhado: obras de conservação isentas",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270109-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Pintar a casa ou arranjar o telhado precisa de licença? Não.\nSão obras de conservação, isentas de licença e de comunicação prévia.\nSe forem só no interior, ficam também dispensadas do aviso à câmara.\nEm imóveis classificados e zonas de proteção, confirma sempre.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #conservação #casaevida #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-09T16:30:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "19:50",
+   "scheduledAt_utc": "2027-01-09T19:50:00.000Z",
+   "tipo": "video",
+   "assunto": "Vender sem agente: quando compensa e quando não",
+   "fonte": "Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026). Posição da equipa.",
+   "ficheiros": [
+    "infoimobiliaria-20270109-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Vender sem agente: quando compensa?\nNa nossa opinião, compensa com documentação em ordem, zona com procura, preço fundamentado e tempo para as visitas.\nNão compensa com hipoteca por cancelar, licença de utilização em falta ou dívidas ao condomínio.\nNem numa herança com vários proprietários.\nUm meio-termo é um contrato de mediação sem exclusividade.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa sem agente imobiliário: compensa mesmo?» (27/12/2026). Posição da equipa.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#vendercasa #semagente #mediaçãoimobiliária #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270109-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-09T20:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Vender sem agente: quando compensa e quando é melhor ter agência",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "09:50",
+   "scheduledAt_utc": "2027-01-10T09:50:00.000Z",
+   "tipo": "video",
+   "assunto": "Escritura: tem de constar se a casa tem título urbanístico",
+   "fonte": "Info Imobiliária, «Escritura: desde 1 de outubro tem de constar se a casa tem título urbanístico» (11/11/2026), com o Decreto-Lei n.º 108/2026, via ComparaJá.",
+   "ficheiros": [
+    "infoimobiliaria-20270110-video-1.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Escritura: o que mudou desde 1 de outubro de 2026.\nA escritura de venda de um edifício tem de dizer se há título urbanístico.\nSem essa menção, segundo a ComparaJá, o negócio pode ser anulado.\nNão ter título não torna a casa ilegal, mas tem de ficar registado.\nPede o título ou a licença ao vendedor logo no início.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Escritura: desde 1 de outubro tem de constar se a casa tem título urbanístico» (11/11/2026), com o Decreto-Lei n.º 108/2026, via ComparaJá.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#escritura #comprarcasa #vendercasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-video-1.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-10T10:15:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Escritura: tem de constar se a casa tem título urbanístico",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "11:40",
+   "scheduledAt_utc": "2027-01-10T11:40:00.000Z",
+   "tipo": "carrossel",
+   "assunto": "Antes de começar uma obra: medir, comparar, avisar",
+   "fonte": "Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.",
+   "ficheiros": [
+    "infoimobiliaria-20270110-carrossel-1.jpg",
+    "infoimobiliaria-20270110-carrossel-2.jpg",
+    "infoimobiliaria-20270110-carrossel-3.jpg",
+    "infoimobiliaria-20270110-carrossel-4.jpg",
+    "infoimobiliaria-20270110-carrossel-5.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Antes de começar uma obra em casa: quatro passos.\n1. Descreve a obra por escrito: área, altura e distância à via pública.\n2. Compara com os limites da lei e com o regulamento da tua câmara.\n3. Informa a câmara até cinco dias antes e afixa o aviso no local.\n4. Fixa tudo no contrato de empreitada com o empreiteiro.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Obras em casa sem licença: o que podes fazer e o que arriscas» (23/12/2026), com o Decreto-Lei n.º 108/2026.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#obras #empreitada #licença #casaevida #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-carrossel-1-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T12:10:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-carrossel-2-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T12:22:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-carrossel-3-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T12:34:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-carrossel-4-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T12:46:00.000Z"
+    },
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-carrossel-5-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T12:58:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "14:20",
+   "scheduledAt_utc": "2027-01-10T14:20:00.000Z",
+   "tipo": "video",
+   "assunto": "Venda judicial de uma herança: leilão, seis meses de pausa e remição",
+   "fonte": "Fieldfisher, «Heranças indivisas: novo regime facilita a venda judicial de imóveis», e Info Imobiliária, «Vender casa herdada» (26/12/2026). Decreto-Lei n.º 233/2026. Exemplo calculado por nós.",
+   "ficheiros": [
+    "infoimobiliaria-20270110-video-2.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Venda judicial de uma herança: como corre?\nEm regra, por leilão eletrónico, com um preço-base fixado a partir de avaliações.\nO processo pode ser suspenso seis meses para os herdeiros chegarem a acordo.\nOs herdeiros podem ficar com o imóvel por remição, pelo preço da venda.\nExemplo: casa vendida por 300 000 € e três herdeiros em partes iguais: 100 000 € a cada um, antes de custos e impostos.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Fieldfisher, «Heranças indivisas: novo regime facilita a venda judicial de imóveis», e Info Imobiliária, «Vender casa herdada» (26/12/2026). Decreto-Lei n.º 233/2026. Exemplo calculado por nós.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#heranças #herdeiros #leilão #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-video-2.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-10T14:45:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Venda judicial de herança: leilão, seis meses de pausa e remição",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "16:30",
+   "scheduledAt_utc": "2027-01-10T16:30:00.000Z",
+   "tipo": "imagem",
+   "assunto": "Ficha técnica da habitação: já não é exigida na escritura",
+   "fonte": "Info Imobiliária, «Escritura: desde 1 de outubro tem de constar se a casa tem título urbanístico» (11/11/2026), via ComparaJá.",
+   "ficheiros": [
+    "infoimobiliaria-20270110-imagem.jpg"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Ficha técnica da habitação: desde 1 de janeiro de 2024 deixou de ter de ser apresentada na escritura.\nContinua a existir: o promotor tem de a preparar e guardar.\nDescreve a casa à data da construção e, por si só, não prova que o imóvel está regularizado junto da câmara.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Escritura: desde 1 de outubro tem de constar se a casa tem título urbanístico» (11/11/2026), via ComparaJá.\n\nInfo Imobiliária, by OMNI\n\n#escritura #fichatécnica #comprarcasa #imobiliário #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-imagem-story.jpg"
+     ],
+     "scheduledAt_utc": "2027-01-10T17:00:00.000Z"
+    }
+   ],
+   "estado": "pronto",
+   "stories_estado": "por agendar"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "20:15",
+   "scheduledAt_utc": "2027-01-10T20:15:00.000Z",
+   "tipo": "video",
+   "assunto": "Erro comum: usar o preço que o falecido pagou na mais-valia da casa herdada",
+   "fonte": "Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o artigo 45.º do Código do IRS.",
+   "ficheiros": [
+    "infoimobiliaria-20270110-video-3.mp4"
+   ],
+   "commit": "dc5a80dcc61a264e6f6ed759aac9fb32e28041c5",
+   "legenda": "Erro comum: usar o preço que o falecido pagou como valor de compra.\nNa casa herdada, o valor de aquisição é o da liquidação do Imposto do Selo.\nA data de aquisição é a da abertura da herança, ou seja, a do óbito.\nGuarda a participação do Imposto do Selo: tem o valor que serve de base.\nSimula a mais-valia na calculadora do site.\n\ninfoimobiliaria.com\n(Link também na bio.)\n\nFonte: Info Imobiliária, «Vender casa herdada: o que tratar antes, quem assina e que impostos pagas» (26/12/2026), com o artigo 45.º do Código do IRS.\nInformação geral. Confirma com um advogado ou solicitador.\n\nInfo Imobiliária, by OMNI\n\n#maisvalias #heranças #IRS #errocomum #infoimobiliária",
+   "stories": [
+    {
+     "ficheiros": [
+      "infoimobiliaria-20270110-video-3.mp4"
+     ],
+     "scheduledAt_utc": "2027-01-10T20:40:00.000Z",
+     "nota": "reutiliza o mp4 (info/m/)"
+    }
+   ],
+   "titulo_youtube": "Erro comum: o valor de compra na mais-valia de uma casa herdada",
+   "estado": "pronto",
+   "stories_estado": "por agendar"
   }
  ],
  "nota_stories": "Stories 10-16 Nov agendadas no Planable (FB+IG, nao aprovadas).",
