@@ -3504,6 +3504,383 @@
     "ParuKZ6qcDaTRbD6M",
     "r7MFWGFHkGbqgoYzr"
    ]
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-04T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "radioterapia à pelve: reduzir os gases",
+   "fonte_site": "alimentacao-durante-radioterapia-pelve",
+   "ficheiros": [
+    "img-alimentacao-radioterapia-gases.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Radioterapia à pelve: reduza os gases\nO gás no intestino pode deslocar os órgãos e afetar a precisão do tratamento.\nComa devagar e não salte refeições.\nEvite bebidas com gás, palhinhas e pastilhas elásticas.\nSe a equipa pedir, evite os alimentos que dão gases na semana anterior ao exame de planeamento.\nNão mude a alimentação nem tome medicamentos para o intestino sem falar com a equipa de radioterapia.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #radioterapia #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-04T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "SBRT: 5 sessões em vez de 20",
+   "fonte_site": "radioterapia-estereotaxica-sbrt-cancro-da-prostata",
+   "ficheiros": [
+    "car-tratamento-sbrt-5-sessoes-01.jpg",
+    "car-tratamento-sbrt-5-sessoes-02.jpg",
+    "car-tratamento-sbrt-5-sessoes-03.jpg",
+    "car-tratamento-sbrt-5-sessoes-04.jpg",
+    "car-tratamento-sbrt-5-sessoes-05.jpg",
+    "car-tratamento-sbrt-5-sessoes-06.jpg",
+    "car-tratamento-sbrt-5-sessoes-07.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "SBRT no cancro da próstata: 5 sessões em vez de 20\nNa SBRT, feixes de radiação vindos de muitos ângulos cruzam-se no mesmo ponto.\nNa próstata, o habitual são 5 sessões em 1 a 2 semanas; na radioterapia convencional, cerca de 20.\nAntes, colocam-se marcadores de ouro na próstata e fazem-se um TAC e uma ressonância de planeamento.\nNem todos os homens são candidatos: fale com o urologista e o radio-oncologista.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #radioterapia #SBRT #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-04",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-04T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "PSA: de quanto em quanto tempo repetir",
+   "fonte_site": "rastreio-cancro-da-prostata-portugal",
+   "ficheiros": [
+    "vid-prevencao-psa-quando-repetir.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "PSA: de quanto em quanto tempo repetir?\nA Associação Portuguesa de Urologia propõe repetir o PSA consoante o valor anterior.\nPSA inferior a 1 ng/mL: de 5 em 5 anos.\nPSA entre 1 e 3 ng/mL: de 2 em 2 anos.\nPSA superior a 3 ng/mL: todos os anos.\nEm Portugal não existe rastreio sistemático, apenas rastreio oportunista, com decisão partilhada com o médico.\nFonte: Associação Portuguesa de Urologia.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #psa #rastreio #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-psa-quando-repetir.jpg",
+   "musica": "01-twisterium-piano-beauty-645793.mp3"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-05T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "fertilidade: banco de esperma antes do tratamento",
+   "fonte_site": "fertilidade-cancro-da-prostata-banco-de-esperma",
+   "ficheiros": [
+    "img-tratamento-fertilidade-banco-esperma.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Quer ter filhos? Fale antes do tratamento\nOs tratamentos para o cancro da próstata podem reduzir ou eliminar a capacidade de ter filhos de forma natural.\nO banco de esperma (criopreservação) tem de ser feito antes de o tratamento começar.\nO esperma guardado pode ser usado mais tarde em técnicas de reprodução medicamente assistida.\nSe o tratamento tiver de começar depressa, diga logo à equipa que quer guardar esperma.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #fertilidade #bancodeesperma #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-05T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "como a próstata muda com a idade",
+   "fonte_site": "como-a-prostata-muda-com-a-idade",
+   "ficheiros": [
+    "car-prevencao-prostata-idade-numeros-01.jpg",
+    "car-prevencao-prostata-idade-numeros-02.jpg",
+    "car-prevencao-prostata-idade-numeros-03.jpg",
+    "car-prevencao-prostata-idade-numeros-04.jpg",
+    "car-prevencao-prostata-idade-numeros-05.jpg",
+    "car-prevencao-prostata-idade-numeros-06.jpg",
+    "car-prevencao-prostata-idade-numeros-07.jpg",
+    "car-prevencao-prostata-idade-numeros-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Como a próstata muda com a idade\nA próstata cresce na puberdade e, a partir dos 25 anos, de forma lenta e contínua.\nPor volta dos 60 anos, cerca de metade dos homens tem a próstata aumentada.\nPor volta dos 85 anos, cerca de 90%.\nO aumento benigno não aumenta o risco de cancro da próstata.\nSe não consegue urinar, tem sangue na urina ou febre com dor ao urinar, procure ajuda médica sem esperar.\nFonte: NIDDK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #próstataaumentada #HBP #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-05",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-05T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "diarreia na radioterapia: o que ajuda",
+   "fonte_site": "alimentacao-durante-radioterapia-pelve",
+   "ficheiros": [
+    "vid-alimentacao-radioterapia-diarreia.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Diarreia na radioterapia: o que ajuda\nA diarreia pode começar de poucos dias a 1 ou 2 semanas depois de iniciar a radioterapia à pelve.\nAvise a equipa: pode ser prescrita medicação que ajuda.\nFaça 5 a 6 refeições pequenas e opte por alimentos de baixo resíduo, como pão branco, arroz cozido, batata cozida, frango, peixe e ovos.\nBeba mais líquidos, para repor o que perde.\nNão tome medicamentos para o intestino sem falar com a equipa.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #radioterapia #alimentação #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-radioterapia-diarreia.jpg",
+   "musica": "02-99instrumentals-acoustic-guitar-648253.mp3"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-06T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "análise de urina: recolha a meio do jato",
+   "fonte_site": "analise-de-urina-homem-o-que-mostra",
+   "ficheiros": [
+    "img-prevencao-urina-recolha-jato-medio.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Análise de urina: recolha a meio do jato\nA contaminação é a causa mais comum de resultados que enganam.\nLave as mãos e limpe a ponta do pénis.\nComece a urinar para a sanita, recolha a parte do meio do jato no frasco e termine na sanita.\nEntregue a amostra no laboratório no prazo de 1 a 2 horas.\nSiga sempre as indicações do laboratório ou do seu médico.\nFonte: MedlinePlus.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #análisesdeurina #saúdemasculina #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-06T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "peso e hormonoterapia: como saber se é um problema",
+   "fonte_site": "peso-hormonoterapia-alimentacao",
+   "ficheiros": [
+    "car-alimentacao-peso-hormonoterapia-cintura-01.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-02.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-03.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-04.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-05.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-06.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-07.jpg",
+    "car-alimentacao-peso-hormonoterapia-cintura-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Peso e hormonoterapia: como saber se é um problema\nA hormonoterapia baixa a testosterona e pode causar perda de músculo e ganho de peso à volta da cintura.\nO IMC é uma orientação aproximada: não distingue músculo de gordura.\nCom IMC inferior a 35, divida a cintura pela altura: 0,5 ou mais pode indicar maior risco.\nNão pare a medicação por causa do peso: fale com o oncologista ou com o enfermeiro.\nFonte: Prostate Cancer UK e Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #hormonoterapia #peso #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-06",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-06T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "incontinência: que produtos existem",
+   "fonte_site": "produtos-incontinencia-homem-pensos-urinol",
+   "ficheiros": [
+    "vid-tratamento-incontinencia-produtos.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Perde urina? Há produtos que ajudam\nPensos e cuecas absorventes servem para o dia a dia e para a noite, mas são os que mais deixam passar urina.\nO coletor peniano com saco é boa opção para períodos longos, desporto e viagens.\nNenhum produto serve para tudo: cerca de dois terços dos homens do estudo usaram uma combinação.\nOs produtos controlam as perdas, não as tratam: fale com o médico.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #incontinência #saúdemasculina #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-incontinencia-produtos.jpg",
+   "musica": "03-art_roseman-romantic-evening-jazz-trio-646569.mp3"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-07T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "sopa caseira e sal",
+   "fonte_site": "sopa-de-legumes-com-grao",
+   "ficheiros": [
+    "img-alimentacao-sopa-sal.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Sopa caseira: controle o sal\nCerca de três quartos do sal que comemos vêm de alimentos já feitos, como sopas, pão e molhos.\nFazer a sopa em casa permite controlar o sal.\nO limite de referência é de 6 g de sal por dia, cerca de uma colher de chá.\nLavar o grão de conserva ajuda a tirar o líquido, que costuma levar sal.\nNenhum alimento sozinho trata ou previne doenças da próstata.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #alimentação #sopa #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-07T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "o que cada tratamento faz à fertilidade",
+   "fonte_site": "fertilidade-cancro-da-prostata-banco-de-esperma",
+   "ficheiros": [
+    "car-tratamento-fertilidade-cada-tratamento-01.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-02.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-03.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-04.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-05.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-06.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-07.jpg",
+    "car-tratamento-fertilidade-cada-tratamento-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "O que cada tratamento faz à fertilidade\nCirurgia: depois da prostatectomia não há sémen e o orgasmo é «seco».\nRadioterapia: pode reduzir o sémen e o número de espermatozoides.\nHormonoterapia: pode diminuir o esperma e o sémen.\nQuimioterapia: a produção de esperma pode parar, com recuperação lenta e nem sempre completa.\nMesmo em tratamento, pode ainda haver fertilidade: use contraceção se a parceira puder engravidar.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #fertilidade #tratamento #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-07",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-07T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "história familiar: o que conta",
+   "fonte_site": "historia-familiar-genes-cancro-da-prostata",
+   "ficheiros": [
+    "vid-prevencao-historia-familiar-mama-ovario.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Família e cancro da próstata: o que conta\nTer pai ou irmão com cancro da próstata aumenta o risco: cerca de 2,5 vezes, num dos cálculos.\nO risco pode ser maior se houver mais do que um familiar afetado ou diagnóstico antes dos 60 anos.\nCancro da mama ou do ovário na família também conta: alguns genes, como o BRCA2, estão ligados aos dois tipos de cancro.\nRisco mais alto não é diagnóstico. Se tem história na família, fale com o médico, mesmo sem sintomas.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #históriafamiliar #BRCA #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-historia-familiar-mama-ovario.jpg",
+   "musica": "04-lnplusmusic-upbeat-upbeat-music-649038.mp3"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-08T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "tratamento",
+   "assunto": "SBRT: resultados aos 5 anos",
+   "fonte_site": "radioterapia-estereotaxica-sbrt-cancro-da-prostata",
+   "ficheiros": [
+    "img-tratamento-sbrt-ensaio-pace-b.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "SBRT: resultados aos 5 anos\nNo ensaio PACE-B, em cancro localizado de risco intermédio, 95,8% dos homens tratados com SBRT estavam sem recidiva aos 5 anos.\nCom radioterapia convencional, foram 94,6%.\nOs efeitos urinários de grau 2 ou superior foram mais frequentes com SBRT: 26,9% contra 18,3%.\nOs efeitos intestinais foram semelhantes.\nOs resultados aplicam-se a este grupo de doentes: fale com o urologista e o radio-oncologista sobre o seu caso.\nFonte: Cancer Research UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #radioterapia #SBRT #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-08T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "prevencao",
+   "assunto": "análise de urina: o que inclui",
+   "fonte_site": "analise-de-urina-homem-o-que-mostra",
+   "ficheiros": [
+    "car-prevencao-analise-urina-o-que-inclui-01.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-02.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-03.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-04.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-05.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-06.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-07.jpg",
+    "car-prevencao-analise-urina-o-que-inclui-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Análise de urina: o que inclui\nA análise de urina inclui o exame visual, a tira de teste e a observação ao microscópio.\nA urocultura é um exame à parte: faz crescer as bactérias para escolher o antibiótico que funciona.\nAntibióticos tomados antes podem dar um resultado falso negativo: diga ao médico.\nSe vir a urina vermelha ou com sangue, contacte o médico, mesmo que possa ser da beterraba.\nFonte: MedlinePlus.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #análisesdeurina #infeçãourinária #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-08",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-08T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "alimentacao",
+   "assunto": "fibra na radioterapia",
+   "fonte_site": "alimentacao-durante-radioterapia-pelve",
+   "ficheiros": [
+    "vid-alimentacao-radioterapia-fibra.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Fibra na radioterapia: o que fazer?\nAs equipas de radioterapia não concordam todas sobre a fibra.\nUmas pedem para manter a dieta normal, outras para reduzir a fibra insolúvel enquanto houver diarreia.\nA fibra solúvel encontra-se, por exemplo, na aveia, na banana madura, na maçã sem casca e no arroz branco.\nO mais seguro é perguntar à sua equipa de radioterapia e não mudar por conta própria.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #radioterapia #alimentação #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-alimentacao-radioterapia-fibra.jpg",
+   "musica": "05-audiocopper-morning-649381.mp3"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-09T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "prevencao",
+   "assunto": "próstata grande não é igual a mais sintomas",
+   "fonte_site": "como-a-prostata-muda-com-a-idade",
+   "ficheiros": [
+    "img-prevencao-prostata-tamanho-sintomas.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Próstata grande, muitos sintomas?\nUma próstata grande nem sempre dá muitos sintomas.\nHá homens com a próstata muito aumentada que quase não têm queixas.\nE há homens com um aumento pequeno que sentem muito incómodo.\nOs sintomas dependem de como a próstata aperta a uretra e de como a bexiga reage, não só do tamanho.\nPor isso, o médico avalia os sintomas e o impacto na sua vida.\nFonte: NIDDK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #próstataaumentada #HBP #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-09T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "alimentacao",
+   "assunto": "café, álcool e sintomas urinários",
+   "fonte_site": "cafe-alcool-liquidos-sintomas-urinarios",
+   "ficheiros": [
+    "car-alimentacao-cafe-alcool-urinar-01.jpg",
+    "car-alimentacao-cafe-alcool-urinar-02.jpg",
+    "car-alimentacao-cafe-alcool-urinar-03.jpg",
+    "car-alimentacao-cafe-alcool-urinar-04.jpg",
+    "car-alimentacao-cafe-alcool-urinar-05.jpg",
+    "car-alimentacao-cafe-alcool-urinar-06.jpg",
+    "car-alimentacao-cafe-alcool-urinar-07.jpg",
+    "car-alimentacao-cafe-alcool-urinar-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Café, álcool e sintomas urinários\nA cafeína aumenta a produção de urina e pode irritar a bexiga; o álcool também pode fazer urinar mais vezes.\nBeba menos nas horas antes de dormir ou de sair, mas o suficiente ao longo do dia.\nNão corte demasiado nos líquidos: beber de menos pode causar infeções urinárias.\nRegistar durante 3 dias o que bebe e quando urina ajuda o médico.\nEstas medidas não substituem a avaliação médica.\nFonte: NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #sintomasurinários #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-09",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-09T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "tratamento",
+   "assunto": "cuidar de quem tem cancro da próstata",
+   "fonte_site": "cuidar-de-quem-tem-cancro-da-prostata-parceira-familia",
+   "ficheiros": [
+    "vid-tratamento-cuidar-de-quem-cuida.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Cuidar de quem tem cancro da próstata\nO apoio mais útil é estar presente, ouvir sem pressa e deixar que ele continue a decidir sobre o tratamento.\nIr às consultas, com perguntas escritas e notas, ajuda ambos a perceber o que foi dito.\nOs médicos só partilham informação com a família se ele o autorizar.\nQuem cuida tem risco mais elevado de ansiedade e depressão: aceite ajuda e cuide do sono, da alimentação e do exercício.\nFonte: Prostate Cancer UK.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #cuidadores #apoio #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-tratamento-cuidar-de-quem-cuida.jpg",
+   "musica": "06-echobrainz-happy-mandolin-637052.mp3"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "10:30",
+   "scheduledAt_utc": "2027-01-10T10:30:00.000Z",
+   "tipo": "imagem",
+   "tema": "alimentacao",
+   "assunto": "perder peso: ritmo seguro",
+   "fonte_site": "peso-hormonoterapia-alimentacao",
+   "ficheiros": [
+    "img-alimentacao-perder-peso-ritmo.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Perder peso: devagar é mais seguro\nEvite dietas radicais: uma perda gradual de peso é mais segura e mais fácil de manter.\nMeta sugerida: perder cerca de 0,5 a 1 kg por semana, ou 5 a 10% do peso ao longo de 3 a 6 meses.\nSe a meta for demasiado difícil ou demasiado fácil, peça ao médico ou ao nutricionista que a ajuste.\nMesmo uma perda pequena ajuda, se tem excesso de peso.\nFonte: Macmillan Cancer Support.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #peso #alimentação #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "14:00",
+   "scheduledAt_utc": "2027-01-10T14:00:00.000Z",
+   "tipo": "carrossel",
+   "tema": "tratamento",
+   "assunto": "incontinência: o que mostrou um estudo com 56 homens",
+   "fonte_site": "produtos-incontinencia-homem-pensos-urinol",
+   "ficheiros": [
+    "car-tratamento-incontinencia-produtos-estudo-01.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-02.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-03.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-04.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-05.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-06.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-07.jpg",
+    "car-tratamento-incontinencia-produtos-estudo-08.jpg"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "Incontinência no homem: que produtos escolher?\nUm ensaio testou vários dispositivos em 56 homens com perda de urina há mais de um ano depois do tratamento do cancro da próstata.\nO coletor com saco foi bem avaliado para uso prolongado, golfe e viagens.\nOs pensos foram os melhores para o dia a dia e para a noite, mas os que mais deixam passar urina.\nCerca de dois terços dos homens acabaram por usar uma combinação de produtos.\nFonte: BJU International e NHS.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #incontinência #saúdemasculina #prostatapt",
+   "estado": "pronto"
+  },
+  {
+   "data": "2027-01-10",
+   "hora_lisboa": "19:30",
+   "scheduledAt_utc": "2027-01-10T19:30:00.000Z",
+   "tipo": "video",
+   "tema": "prevencao",
+   "assunto": "a próstata nem sempre cresce",
+   "fonte_site": "como-a-prostata-muda-com-a-idade",
+   "ficheiros": [
+    "vid-prevencao-prostata-nem-sempre-cresce.mp4"
+   ],
+   "commit": "0f91dfd9c90aef43d343ee1aa55db0aceb57320f",
+   "legenda": "A próstata cresce sempre?\nUm estudo acompanhou 278 homens com ressonância magnética, durante cerca de 4 anos em média.\nEm cerca de 62% a próstata cresceu, em cerca de 1% ficou estável e em cerca de 37% diminuiu.\nEm média, o aumento foi de cerca de 2,5% ao ano.\nO crescimento não é igual para todos. Se tem sintomas urinários, fale com o médico.\nFonte: Journal of Urology.\nFaça o teste de sintomas em prostata.pt (link na bio).\nInformação geral. Não substitui a consulta com um médico.\n#próstata #próstataaumentada #HBP #prostatapt",
+   "estado": "pronto",
+   "capa": "capa-prevencao-prostata-nem-sempre-cresce.jpg",
+   "musica": "07-ashot_danielyan-smart-man-dreamy-melodic-documentary-cinematic-piano-642820.mp3"
   }
  ]
 }
