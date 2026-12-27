@@ -23,6 +23,11 @@ def _ordem(D):
             if m:
                 k = m.group(1) + ("v" + m.group(3) if m.group(3) else "c" if "carrossel" in f else "i"); h[k] = p["scheduledAt_utc"]
     except Exception: pass
+    try:
+        import plano_comum as pc; P = getattr(importlib.import_module(mod), "P", {})
+        for k in P:
+            if k not in h: h[k] = pc.utc(P, k)
+    except Exception: pass
     return sorted(D, key=lambda k: (h.get(k, "9"), k))
 if not any("fundo" in v for v in D.values()):
     _ord = _ordem(D); _ult = os.environ.get("FORMATO_ANTERIOR") or None
