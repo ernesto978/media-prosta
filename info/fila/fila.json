@@ -1,6 +1,6 @@
 {
- "nota": "Peças de 10/11 a 20/12 agendadas no Planable (sem aprovar), exceto as entradas marcadas «falhou» (rascunhos sem media por Storage full a 30/11-13/12, ou hora já passada em 2 a 6/12). Reagendado a 7/12/2026. Peças de 21/12 a 03/01 agendadas a 21/12/2026 (sem aprovar).",
- "ultimo_dia_agendado_ate": "2027-01-03",
+ "nota": "Peças de 10/11 a 20/12 agendadas no Planable (sem aprovar), exceto as entradas marcadas «falhou» (rascunhos sem media por Storage full a 30/11-13/12, ou hora já passada em 2 a 6/12). Reagendado a 7/12/2026. Peças de 21/12 a 03/01 agendadas a 21/12/2026 (sem aprovar). Peças de 04 a 10/01/2027 agendadas a 28/12/2026 (sem aprovar), incluindo stories.",
+ "ultimo_dia_agendado_ate": "2027-01-10",
  "pecas": [
   {
    "data": "2026-11-10",
@@ -9275,8 +9275,8 @@
     }
    ],
    "titulo_youtube": "Vender casa sem agente: quanto poupas de comissão",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-04",
@@ -9326,8 +9326,8 @@
      "scheduledAt_utc": "2027-01-04T12:48:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-04",
@@ -9351,8 +9351,8 @@
     }
    ],
    "titulo_youtube": "Quota de condomínio: como se calcula, com um exemplo",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-04",
@@ -9374,8 +9374,8 @@
      "scheduledAt_utc": "2027-01-04T17:10:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-04",
@@ -9399,8 +9399,8 @@
     }
    ],
    "titulo_youtube": "Heranças indivisas: um herdeiro pode pedir a venda do imóvel",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-05",
@@ -9424,8 +9424,8 @@
     }
    ],
    "titulo_youtube": "IMI Familiar: 30, 70 ou 140 € de desconto por dependentes",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-05",
@@ -9475,8 +9475,8 @@
      "scheduledAt_utc": "2027-01-05T13:18:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-05",
@@ -9500,8 +9500,8 @@
     }
    ],
    "titulo_youtube": "Anexo no quintal sem licença: os limites de área e altura",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-05",
@@ -9523,8 +9523,8 @@
      "scheduledAt_utc": "2027-01-05T16:50:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-05",
@@ -9548,8 +9548,8 @@
     }
    ],
    "titulo_youtube": "Erro comum: vender sem agente e esquecer a dedução da comissão",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-06",
@@ -9573,8 +9573,8 @@
     }
    ],
    "titulo_youtube": "Certificado energético: quanto custa o registo, com IVA",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-06",
@@ -9624,8 +9624,8 @@
      "scheduledAt_utc": "2027-01-06T12:28:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-06",
@@ -9649,8 +9649,8 @@
     }
    ],
    "titulo_youtube": "Casa herdada: a conta da mais-valia entre três irmãos",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-06",
@@ -9672,8 +9672,8 @@
      "scheduledAt_utc": "2027-01-06T17:40:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-06",
@@ -9697,8 +9697,8 @@
     }
    ],
    "titulo_youtube": "Erro comum: dispensar a declaração de dívidas do condomínio",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-07",
@@ -9722,8 +9722,8 @@
     }
    ],
    "titulo_youtube": "Obra isenta de licença: avisa a câmara cinco dias antes",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-07",
@@ -9773,8 +9773,8 @@
      "scheduledAt_utc": "2027-01-07T13:48:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-07",
@@ -9798,8 +9798,8 @@
     }
    ],
    "titulo_youtube": "IMI Familiar: a conta com três exemplos de VPT e taxa",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-07",
@@ -9821,8 +9821,8 @@
      "scheduledAt_utc": "2027-01-07T16:40:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-07",
@@ -9846,8 +9846,8 @@
     }
    ],
    "titulo_youtube": "Certificado energético: os casos em que não é exigido",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-08",
@@ -9871,8 +9871,8 @@
     }
    ],
    "titulo_youtube": "Quotas de condomínio em atraso: quando avança a cobrança",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-08",
@@ -9922,8 +9922,8 @@
      "scheduledAt_utc": "2027-01-08T13:08:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-08",
@@ -9947,8 +9947,8 @@
     }
    ],
    "titulo_youtube": "Herança por partilhar: quem tem de assinar a venda da casa",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-08",
@@ -9970,8 +9970,8 @@
      "scheduledAt_utc": "2027-01-08T17:20:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-08",
@@ -9995,8 +9995,8 @@
     }
    ],
    "titulo_youtube": "Fechar a varanda sem licença: o que diz a lei das obras",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-09",
@@ -10020,8 +10020,8 @@
     }
    ],
    "titulo_youtube": "Vender sem agente: os custos de referência da papelada",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-09",
@@ -10071,8 +10071,8 @@
      "scheduledAt_utc": "2027-01-09T13:38:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-09",
@@ -10096,8 +10096,8 @@
     }
    ],
    "titulo_youtube": "Vender a tua quota de uma casa herdada: o direito de preferência",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-09",
@@ -10119,8 +10119,8 @@
      "scheduledAt_utc": "2027-01-09T16:30:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-09",
@@ -10144,8 +10144,8 @@
     }
    ],
    "titulo_youtube": "Vender sem agente: quando compensa e quando é melhor ter agência",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-10",
@@ -10169,8 +10169,8 @@
     }
    ],
    "titulo_youtube": "Escritura: tem de constar se a casa tem título urbanístico",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-10",
@@ -10220,8 +10220,8 @@
      "scheduledAt_utc": "2027-01-10T12:58:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-10",
@@ -10245,8 +10245,8 @@
     }
    ],
    "titulo_youtube": "Venda judicial de herança: leilão, seis meses de pausa e remição",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-10",
@@ -10268,8 +10268,8 @@
      "scheduledAt_utc": "2027-01-10T17:00:00.000Z"
     }
    ],
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   },
   {
    "data": "2027-01-10",
@@ -10293,8 +10293,8 @@
     }
    ],
    "titulo_youtube": "Erro comum: o valor de compra na mais-valia de uma casa herdada",
-   "estado": "pronto",
-   "stories_estado": "por agendar"
+   "estado": "agendado",
+   "stories_estado": "agendado"
   }
  ],
  "nota_stories": "Stories 10-16 Nov agendadas no Planable (FB+IG, nao aprovadas).",
